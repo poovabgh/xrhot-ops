@@ -4,8 +4,19 @@
     <title>X · XR 官方账号</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>MetaVR_Official / PICOXR / htcvive / BigscreenVR / XREAL_Global / RokidGlobal / getVITURE / pimaxofficial / Play_for_dream / PICOXR_Dev / MetaVRDevs / magicleap / VRChat / BeatSaber 的帖子</description>
-    <lastBuildDate>Sun, 29 Nov 2026 00:09:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:07:58 GMT</lastBuildDate>
 
+        <item>
+      <title>Looking for something different to play?</title>
+      <link>https://x.com/PICOXR/status/2127070212134457498</link>
+      <guid isPermaLink="false">2127070212134457498</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:32 GMT</pubDate>
+      <dc:creator>PICOXR</dc:creator>
+      <content:encoded><![CDATA[Looking for something different to play? November's picks have a little exploring, a little competition, and plenty to discover 🎮 Check them out on the PICO Store: https://store-global.picoxr.com/
+
+Cave Crave: @3RGamesSA | Audio Trip: @AudioTripVR
+https://x.com/PICOXR/status/2127070212134457498/video/1]]></content:encoded>
+    </item>
         <item>
       <title>Join the Winx and Epic Roller Coasters on a magical adventure as Bloom races to Cloud Tower to save her friends! 🧚‍♀️</title>
       <link>https://x.com/PICOXR/status/2126768180123115571</link>
@@ -1508,33 +1519,6 @@ At 310 BPM, @cametek's symphonic metal sequel to "Flamewall" is the second faste
 
 Think you can handle it? 🤔
 https://x.com/BeatSaber/status/2122329146915205519/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>PICO CLI 0.7.0 is out.</title>
-      <link>https://x.com/PICOXR_Dev/status/2122242336612896857</link>
-      <guid isPermaLink="false">2122242336612896857</guid>
-      <pubDate>Mon, 16 Nov 2026 08:16:17 GMT</pubDate>
-      <dc:creator>PICOXR_Dev</dc:creator>
-      <content:encoded><![CDATA[PICO CLI 0.7.0 is out.
-Generate 3D assets, then ship your app to PICO Vibe Lab — draft, preview, submit — from your AI agent.
-New: project detect/configure, camera control, accessibility & interact, knowledge pinning, plus Auth/Release/SGS/APS CLIs.
-https://developer.picoxr.com/document/pico-cli/release-notes/
-https://x.com/PICOXR_Dev/status/2122242336612896857/photo/1
-
-PICO Spatial SDK 6.2.8 is out.
-New: scene capture to render texture, dynamic shadows, RawMesh, procedural skeletal animation, 3D accessibility.
-Heads-up: SpatialUI breaking changes; hand / mesh / plane tracking now need user permission.
-https://developer.picoxr.com/document/spatial-sdk/release-notes/
-
-Tooling updates — PICO Spatial Toolkit 6.2.x:
-· Spatial Editor: 3D Gaussian Splatting component, .usdz → .bundle packaging, audio trim / fade
-· PICO Emulator: hand-tracking debug panel, lower memory usage
-· Spatial Plugin: one-click .usdz export to Spatial Editor
-
-Also out today:
-· PICO Unity SDK 6.2.0 — image tracking, Unity dynamic lighting in PICO Spatial
-· PICO Unreal SDK 6.2.1 — image tracking, plus the new PICOUnrealMCP plugin for AI agents
-https://developer.picoxr.com/en/document/pico-unity-release-notes/https://developer.picoxr.com/en/document/pico-unreal-release-notes/]]></content:encoded>
     </item>
   </channel>
 </rss>
