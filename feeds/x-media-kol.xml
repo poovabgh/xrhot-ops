@@ -4,9 +4,146 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Sat, 28 Nov 2026 16:13:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:09:32 GMT</lastBuildDate>
 
+        <item>
+      <title>Honestly, this year still doesn't feel real.</title>
+      <link>https://x.com/Dilmerv/status/2126809630252700079</link>
+      <guid isPermaLink="false">2126809630252700079</guid>
+      <pubDate>Sat, 28 Nov 2026 22:45:04 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Honestly, this year still doesn't feel real.
+
+I got to meet so many incredible devs at GDC, AWE, Unite Tokyo, and Meta Connect 2026. Every conversation taught me something.
+
+I also learned a new way of building through agentic workflows, and my presentation skills have improved dramatically.
+
+The moment I'll never forget is presenting at Meta Connect 2026, on the main stage, in front of the whole world.
+
+Keep putting in the work. You never know where it will take you 💡
+https://x.com/Dilmerv/status/2126809630252700079/photo/1]]></content:encoded>
+    </item>
     <item>
+      <title>Unity XR devs, here’s a simple hands-first wrist menu for Quest and Meta VR Glasses! 👇</title>
+      <link>https://x.com/Dilmerv/status/2126807535671812464</link>
+      <guid isPermaLink="false">2126807535671812464</guid>
+      <pubDate>Sat, 28 Nov 2026 22:36:45 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Unity XR devs, here’s a simple hands-first wrist menu for Quest and Meta VR Glasses! 👇
+
+This demo includes:
+
+• A wrist button that opens a five-icon menu
+• Smooth transitions from MR to VR
+• A timer with start/pause controls
+• VR background color changes
+• A custom 70° × 66° glasses FoV layout preview
+• Reset controls to restore the demo state
+
+Meta’s SDKs provide hand tracking, poke interactions, and passthrough. The timer, color transitions, reset, and FoV preview use custom application code.
+
+Components and prefabs used:
+
+Meta XR Core SDK
+• OVRCameraRig
+• OVRManager
+• OVRPassthroughLayer
+
+Meta Interaction SDK
+• HandRef: access tracked hand joints
+• HandVisual: render the hands
+• HandPokeInteractor prefab / PokeInteractor: finger input
+• HandPokeLimiterVisual: constrain fingertip visuals at button surfaces
+• PlaneSurface + CircleSurface: define each button’s touch surface
+• PokeInteractable: receive poke interactions
+• InteractableUnityEventWrapper: connect interaction events to your C# logic
+
+Have you used any of these components in your own experiences?
+https://x.com/Dilmerv/status/2126807535671812464/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>How to get better results from Codex, Muse, or Claude as an XR dev 👇</title>
+      <link>https://x.com/Dilmerv/status/2126790823824027648</link>
+      <guid isPermaLink="false">2126790823824027648</guid>
+      <pubDate>Sat, 28 Nov 2026 21:30:20 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[How to get better results from Codex, Muse, or Claude as an XR dev 👇
+
+You don't need a longer prompt.
+
+You need the agent to understand your project, and a way to check its own work.
+
+What actually helps:
+
+- Start with one feature, one bug, or one refactor
+- Ask for a plan before it writes code
+- Give it your engine version, target device, and the exact files
+- Let it run the build, the tests, and read the logs
+
+The official tools that make this easier:
+
+- metavr init to set up the Meta VR skills (34 of them) and the metavr MCP server
+- Meta XR Operator / Meta XR Simulator, so it can test without a headset every time
+- Immersive Debugger, when you want to inspect the app on-device
+
+The simple loop:
+
+small task → plan → build → verify → next change.
+
+💡 What's one habit that made your agent more reliable?]]></content:encoded>
+    </item>
+    <item>
+      <title>Hey Devs! Want to get started with Meta VR development?</title>
+      <link>https://x.com/Dilmerv/status/2126753307255328854</link>
+      <guid isPermaLink="false">2126753307255328854</guid>
+      <pubDate>Sat, 28 Nov 2026 19:01:16 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Hey Devs! Want to get started with Meta VR development?
+
+Pick a tech stack, then add the SDKs and tools that fit what you're making. 👇
+https://x.com/Dilmerv/status/2126753307255328854/video/1
+
+The main tech stacks:
+
+- Unity
+- Unreal Engine
+- Meta Spatial SDK, or an existing Android app
+- Web and PWAs, including WebXR and the Immersive Web SDK
+- Native and OpenXR
+
+A few SDKs and tools I like to highlight:
+
+- Meta XR Core SDK, or the Meta XR All-in-One SDK to jumpstart
+- Meta XR Interaction SDK
+- Mixed Reality Utility Kit (MRUK)
+- Meta XR Operator / Meta XR Simulator
+- Meta VR CLI (metavr) and the official agent skills
+- Immersive Debugger
+
+💡 Which path are you starting with?]]></content:encoded>
+    </item>
+    <item>
+      <title>Screenshot Saturday for XR devs!</title>
+      <link>https://x.com/Dilmerv/status/2126730423275344135</link>
+      <guid isPermaLink="false">2126730423275344135</guid>
+      <pubDate>Sat, 28 Nov 2026 17:30:20 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Screenshot Saturday for XR devs!
+
+Drop a screenshot or clip of what you're building this weekend, or tag a dev whose work deserves way more eyes.
+
+I'll check out every reply and share a few favorites 👇]]></content:encoded>
+    </item>
+    <item>
+      <title>When hair is in your face but don’t want to grease up the VR gloves that cost thousands of dollars</title>
+      <link>https://x.com/SadlyItsBradley/status/2126712082175610978</link>
+      <guid isPermaLink="false">2126712082175610978</guid>
+      <pubDate>Sat, 28 Nov 2026 16:17:27 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[When hair is in your face but don’t want to grease up the VR gloves that cost thousands of dollars
+https://x.com/SadlyItsBradley/status/2126712082175610978/video/1]]></content:encoded>
+    </item>
+<item>
       <title>XR devs using Codex, Muse, or Claude for Quest?</title>
       <link>https://x.com/Dilmerv/status/2126707835245408261</link>
       <guid isPermaLink="false">2126707835245408261</guid>
@@ -27,7 +164,7 @@ https://x.com/Dilmerv/status/2126707835245408261/photo/1
 The GitHub repo is available here
 https://github.com/meta-quest/agentic-tools]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>📣 Love this mixed reality koi pond from @8bitbob_dev, part of his Meta VR Start Developer Competition entry.</title>
       <link>https://x.com/Dilmerv/status/2126662568848625776</link>
       <guid isPermaLink="false">2126662568848625776</guid>
@@ -44,7 +181,7 @@ I wanted an intuitive way to create the pond, play with the bioluminescence and 
 What do people think?
 https://x.com/8bitbob_dev/status/2123642777430790531/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>📣 XR devs, have you explored what you can do with Unity’s XR Interaction Toolkit (XRI) &amp; XR Hands?</title>
       <link>https://x.com/Dilmerv/status/2126610831609667988</link>
       <guid isPermaLink="false">2126610831609667988</guid>
@@ -72,7 +209,7 @@ Small improvements to hand interactions can make a HUGE difference in how natura
 https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.7/manual/xr-interaction-simulator-overview.html
 https://docs.unity3d.com/Packages/com.unity.xr.hands@1.10/manual/gestures/gesture-debugger.html]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>The biggest speedup I've had with Codex, Muse, or Claude isn't a better prompt.</title>
       <link>https://x.com/Dilmerv/status/2126568039466328208</link>
       <guid isPermaLink="false">2126568039466328208</guid>
@@ -88,7 +225,7 @@ An agent that can verify is an agent you can trust with bigger tasks.
 
 💡 How are you letting your agent test its changes?]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>A glasses-class device at about 100 grams changes the kinds of experiences worth building.</title>
       <link>https://x.com/Dilmerv/status/2126550410022298038</link>
       <guid isPermaLink="false">2126550410022298038</guid>
@@ -103,7 +240,7 @@ Eyes and hands as the input. A screen wherever you are.
 💡 What would you build for it?
 https://x.com/Dilmerv/status/2126550410022298038/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>📣 Guys, check out another project from the Meta VR Start Developer Competition! 👇</title>
       <link>https://x.com/Dilmerv/status/2126451174521942146</link>
       <guid isPermaLink="false">2126451174521942146</guid>
@@ -127,7 +264,7 @@ https://x.com/Dilmerv/status/2126451174521942146/video/1
 
 📌 Here is @GregMadison submission with a lot more details https://devpost.com/software/sphenomenon]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>One thing I’ve been paying a lot of attention to while developing Hand Skate is how much physical effort hand gestures r</title>
       <link>https://x.com/Dilmerv/status/2126428408917742041</link>
       <guid isPermaLink="false">2126428408917742041</guid>
@@ -144,7 +281,7 @@ I’ve also been thinking about using microgestures in my other MR games, where 
 Honestly, I think comfort is just as important as making an interaction feel natural, especially for hands-first VR/MR experiences!
 https://x.com/Dilmerv/status/2126428408917742041/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>The next few years in XR are going to come in faster than a lot of people think.</title>
       <link>https://x.com/Dilmerv/status/2126383274041749975</link>
       <guid isPermaLink="false">2126383274041749975</guid>
@@ -159,7 +296,7 @@ It sounds like science fiction until you look at how fast the tools, hardware, a
 Really good time to be building. 🚀🕶️
 https://x.com/Dilmerv/status/2126383274041749975/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Love seeing more devs build for Meta VR Glasses! 🕶️</title>
       <link>https://x.com/Dilmerv/status/2126376893016662093</link>
       <guid isPermaLink="false">2126376893016662093</guid>
@@ -176,7 +313,7 @@ Take a look 👇 and show him some love! https://x.com/sergeyglkn/status/2125902
 I wanted it to be a fun, relaxing, almost meditative experience for people of any XR experience level. Whether I managed that is for you to judge.
 https://x.com/sergeyglkn/status/2125902301969752386/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>One thing that makes XR agents a lot better: examples.</title>
       <link>https://x.com/Dilmerv/status/2126353069193490892</link>
       <guid isPermaLink="false">2126353069193490892</guid>
@@ -188,7 +325,7 @@ If your agent only knows generic UI, you'll get generic hand menus and panels. P
 
 Package the taste once. Reuse it on the next project.]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Here’s a question I’ve been thinking about while developing for Meta VR Glasses! 🕶️</title>
       <link>https://x.com/Dilmerv/status/2126300464446624068</link>
       <guid isPermaLink="false">2126300464446624068</guid>
@@ -203,7 +340,7 @@ Imagine designing, coding, and testing your entire game without ever taking the 
 💡Would you actually want to work this way, or is developing inside VR overrated?
 https://x.com/Dilmerv/status/2126300464446624068/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>One thing I’ve really enjoyed while experimenting with Meta VR Glasses is how comfortable it feels to spend more time wo</title>
       <link>https://x.com/Dilmerv/status/2126247190381162935</link>
       <guid isPermaLink="false">2126247190381162935</guid>
@@ -216,7 +353,7 @@ It gets me thinking about what’s possible when designing games, testing hand i
 Honestly, I’m so excited to see how developers explore these kinds of workflows! 🕶️🚀
 https://x.com/Dilmerv/status/2126247190381162935/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>So many incredible submissions to the Meta VR Start Developer Competition! 🤯</title>
       <link>https://x.com/Dilmerv/status/2126165750318571737</link>
       <guid isPermaLink="false">2126165750318571737</guid>
@@ -229,7 +366,7 @@ Honestly, the level of innovation was amazing! Developers really took their idea
 If you worked on one of these projects, share it below! I’d love for the world to see what you’ve created!
 https://x.com/Dilmerv/status/2126165750318571737/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>At Unite Tokyo, I watched people put on Meta VR Glasses for the first time.</title>
       <link>https://x.com/Dilmerv/status/2126150066008129565</link>
       <guid isPermaLink="false">2126150066008129565</guid>
@@ -240,7 +377,7 @@ https://x.com/Dilmerv/status/2126165750318571737/video/1]]></content:encoded>
 I'm so bullish on the hand experiences developers are going to bring into this headset. Eyes and hands as the input. No controllers needed. This is going to be special.
 https://x.com/Dilmerv/status/2126150066008129565/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Guys, three useful Meta VR CLI checks before testing your Quest app! 👇</title>
       <link>https://x.com/Dilmerv/status/2126126411886805144</link>
       <guid isPermaLink="false">2126126411886805144</guid>
@@ -260,7 +397,7 @@ Launches your app and checks recent logs for startup crash signals.
 Very useful for catching setup and launch issues early!
 https://x.com/Dilmerv/status/2126126411886805144/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Someone made it possible to play GTA 6 inside GTA Vice City entirely in VR.</title>
       <link>https://x.com/nathie/status/2126104578647290142</link>
       <guid isPermaLink="false">2126104578647290142</guid>
@@ -271,7 +408,7 @@ https://x.com/nathie/status/2126104578647290142/video/1
 
 Source: https://www.reddit.com/r/virtualreality/s/gVGjpdAzjJ]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>If you're starting a Meta VR Glasses prototype in Unity, start with one tiny interaction before you build the whole game</title>
       <link>https://x.com/Dilmerv/status/2126096239372431852</link>
       <guid isPermaLink="false">2126096239372431852</guid>
@@ -285,7 +422,7 @@ In my getting-started guide, I used a simple coffee cup to test hands-first and 
 https://developers.meta.com/vr/blog/start-building-for-meta-vr-glasses-with-dilmer-valecillos/
 https://x.com/Dilmerv/status/2126096239372431852/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Hand Skate for Meta VR Glasses just got its first NPC 🛹</title>
       <link>https://x.com/Dilmerv/status/2126096153372701104</link>
       <guid isPermaLink="false">2126096153372701104</guid>
@@ -298,7 +435,7 @@ Added a character to the park to give the game more life, so it doesn't feel emp
 I may have the NPC challenge the player, coach the player, or perhaps I may just leave it to keep the game more alive. Thoughts?
 https://x.com/Dilmerv/status/2126096153372701104/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Using Codex, Muse, or Claude for Quest dev? Connect it to the Meta VR CLI's MCP server.</title>
       <link>https://x.com/Dilmerv/status/2126058519543546367</link>
       <guid isPermaLink="false">2126058519543546367</guid>
@@ -336,7 +473,7 @@ metavr asset search "office chair"
 
 Docs: https://developers.meta.com/vr/essentials/metavr-overview/]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>XR devs, if you're using an AI coding agent with Meta XR SDKs, install the official Meta VR agent skills so it has real </title>
       <link>https://x.com/Dilmerv/status/2126013737739911372</link>
       <guid isPermaLink="false">2126013737739911372</guid>
@@ -354,7 +491,7 @@ Docs here: https://developers.meta.com/vr/essentials/agent-skills/
 
 Have you tried this with Muse, Claude, or Codex yet?]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>VR gaming has officially peaked</title>
       <link>https://x.com/nathie/status/2126000134173475057</link>
       <guid isPermaLink="false">2126000134173475057</guid>
@@ -365,7 +502,7 @@ https://x.com/nathie/status/2126000134173475057/video/1
 
 More here! https://www.meta.com/experiences/sock-puppet-superstar/26292615863707429/?srsltid=AYCX9vLYCgcuoxhUAUB3KqJTJu16nzzTBS9SaNszwN6H842SHaHH9FXb]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Came across this mixed reality clip and love the hand interactions!</title>
       <link>https://x.com/Dilmerv/status/2125953232375570693</link>
       <guid isPermaLink="false">2125953232375570693</guid>
@@ -382,7 +519,7 @@ https://x.com/Dilmerv/status/2125953232375570693/video/1
 
 Credit to the devs, u/HebrewPorkSword and their brother. Check out their post here 👉 https://redd.it/1y0b67w]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>This is such a cool crossover of AI agents and Quest 👏</title>
       <link>https://x.com/Dilmerv/status/2125845038898843959</link>
       <guid isPermaLink="false">2125845038898843959</guid>
@@ -400,7 +537,7 @@ AI and VR are a great fit!
 https://x.com/StefanMaier/status/2125603661950886344/video/1
 https://x.com/StefanMaier/status/2125243511830110590]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Here’s a quick Meta VR Glasses / Quest performance tip! 👇</title>
       <link>https://x.com/Dilmerv/status/2125836978537025765</link>
       <guid isPermaLink="false">2125836978537025765</guid>
@@ -413,7 +550,7 @@ If your VR game is stuttering, capture a 10-second Perfetto trace to help invest
 > metavr perf capture --duration 10000
 https://x.com/Dilmerv/status/2125836978537025765/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I’ve been thinking about this quite a bit while polishing my latest MR games.</title>
       <link>https://x.com/Dilmerv/status/2125816855403073832</link>
       <guid isPermaLink="false">2125816855403073832</guid>
@@ -429,7 +566,7 @@ For me, it’s onboarding! Making sure players immediately understand the core m
 
 Curious what everyone thinks!]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Added an optional Comic Look to Hand Skate 🛹</title>
       <link>https://x.com/Dilmerv/status/2125767482640076866</link>
       <guid isPermaLink="false">2125767482640076866</guid>
@@ -442,7 +579,7 @@ Bold colors, ink outlines, and printed shadows, with a toggle to switch it on or
 XR devs, what do you think? Would you play with this enabled, stick with the original, or try another visual style?
 https://x.com/Dilmerv/status/2125767482640076866/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Something I’ve been wondering about lately…</title>
       <link>https://x.com/Dilmerv/status/2125733794116186138</link>
       <guid isPermaLink="false">2125733794116186138</guid>
@@ -457,7 +594,7 @@ I personally think we’re going to see a very interesting mix of all three.
 Curious what everyone thinks, especially those who haven’t built for VR before!
 https://x.com/Dilmerv/status/2125733794116186138/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I just finished a guide on developing VR/MR experiences using Muse Code + Meta VR CLI + Unity CLI! 🛠️</title>
       <link>https://x.com/Dilmerv/status/2125723311925604424</link>
       <guid isPermaLink="false">2125723311925604424</guid>
@@ -469,7 +606,7 @@ Really excited to share it with you all soon on our official Meta developer blog
 
 I kept it practical and easy to follow, with step-by-step instructions, screenshots, videos, and a sample GitHub repository to help you build your own VR/MR projects! 🚀]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>For the next 2–3 weeks, I’m going to be extremely busy!</title>
       <link>https://x.com/Dilmerv/status/2125685976349421768</link>
       <guid isPermaLink="false">2125685976349421768</guid>
@@ -481,7 +618,7 @@ I just wrapped up a new blog post for our VR/MR developers, and next up is Episo
 
 So much to do, but I’m incredibly excited about all of it. This is what makes the work so fun and rewarding!]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Can we just take a moment to appreciate the VR hands in Batman: Arkham Shadow?</title>
       <link>https://x.com/nathie/status/2125682080684134443</link>
       <guid isPermaLink="false">2125682080684134443</guid>
@@ -490,7 +627,7 @@ So much to do, but I’m incredibly excited about all of it. This is what makes 
       <content:encoded><![CDATA[Can we just take a moment to appreciate the VR hands in Batman: Arkham Shadow?
 https://x.com/nathie/status/2125682080684134443/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>We all know AI makes XR better.</title>
       <link>https://x.com/ARealityEvent/status/2125650804950626629</link>
       <guid isPermaLink="false">2125650804950626629</guid>
@@ -508,7 +645,7 @@ June 14–17, 2027 · Long Beach
 #PhAI #XR
 https://x.com/ARealityEvent/status/2125650804950626629/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>All, if you’re working with Meta XR SDKs, you can search our official developer docs directly from your terminal using M</title>
       <link>https://x.com/Dilmerv/status/2125649965460414943</link>
       <guid isPermaLink="false">2125649965460414943</guid>
@@ -527,7 +664,7 @@ This is very useful when working with AI coding agents, as they can look up docu
 
 Are you using this feature? 👇]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>One thing I hope every dev gets to experience: waking up genuinely excited about what they're building.</title>
       <link>https://x.com/Dilmerv/status/2125605830888165521</link>
       <guid isPermaLink="false">2125605830888165521</guid>
@@ -541,7 +678,7 @@ It's such a cool feeling when your work and your passion come together. Don't lo
 
 What are you excited to build right now? 👇]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>You can officially start voting for VR Game of the Year!</title>
       <link>https://x.com/nathie/status/2125587072400384338</link>
       <guid isPermaLink="false">2125587072400384338</guid>
@@ -552,7 +689,7 @@ https://x.com/nathie/status/2125587072400384338/photo/1
 
 Vote here: https://store.steampowered.com/steamawards/nominations/2026?snr=1_4_4__118&snr=1_4_4__118]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Daniel didn’t get enough visibility on this, but honestly, this is INSANELY good! 🤯</title>
       <link>https://x.com/Dilmerv/status/2125501625792147675</link>
       <guid isPermaLink="false">2125501625792147675</guid>
@@ -569,7 +706,7 @@ Had so much fun figuring out tech aspects of reflection and computer vision, onc
 This is my entry to Meta VR Competition, in the productivity track.
 https://x.com/danieloquelis/status/2123402985430519832/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I'm writing a new guide for building VR/MR games with Muse Code + Meta VR CLI + Unity VR CLI 🛠️</title>
       <link>https://x.com/Dilmerv/status/2125337486905717034</link>
       <guid isPermaLink="false">2125337486905717034</guid>
@@ -581,7 +718,7 @@ It'll cover the full setup, the prompts I actually use, and the practices that s
 
 What's one thing you'd want it to]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>XR Devs Tips: Static MRUK occlusion 🛹</title>
       <link>https://x.com/Dilmerv/status/2125316559140700577</link>
       <guid isPermaLink="false">2125316559140700577</guid>
@@ -594,7 +731,7 @@ I added furniture occlusion to Hand Skate’s music visualizers. It’s very use
 - Tests: 5 Meta XR Simulator rooms
 - Video: https://x.com/Dilmerv/status/2125316559140700577/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>My “Spatial Darkroom” app has a Live 3D View feature that ensures both lenses on my Canon stereo camera is set to the co</title>
       <link>https://x.com/SadlyItsBradley/status/2125293622560170322</link>
       <guid isPermaLink="false">2125293622560170322</guid>
@@ -617,7 +754,7 @@ I’ve practically lived in a VR device for YEARS now
 I want to show how empowering these devices are quickly becoming
 https://x.com/SadlyItsBradley/status/2125173193891856768/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Here's a unique behind-the-scenes look at how the NYPD is using VR to train officers to respond to a wide range of calls</title>
       <link>https://x.com/nathie/status/2125289841910813055</link>
       <guid isPermaLink="false">2125289841910813055</guid>
@@ -626,7 +763,7 @@ https://x.com/SadlyItsBradley/status/2125173193891856768/photo/1]]></content:enc
       <content:encoded><![CDATA[Here's a unique behind-the-scenes look at how the NYPD is using VR to train officers to respond to a wide range of calls. VR has proven so effective that it's now integrated into the police training program.
 https://x.com/nathie/status/2125289841910813055/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Awesome to see more detailed hand gestures with Meta Ray-Ban Displays.</title>
       <link>https://x.com/Dilmerv/status/2125247608570679721</link>
       <guid isPermaLink="false">2125247608570679721</guid>
@@ -640,7 +777,7 @@ https://x.com/OscarFalmer/status/2125168079294320718
 Here’s a quick prototype I built with Muse Code to showcase new interaction possibilities for Web Apps on AI glasses
 https://x.com/OscarFalmer/status/2125168079294320718/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I’m recording a YouTube video for a new series that I’ve been envisioning for months</title>
       <link>https://x.com/SadlyItsBradley/status/2125173193891856768</link>
       <guid isPermaLink="false">2125173193891856768</guid>
@@ -658,7 +795,7 @@ https://x.com/SadlyItsBradley/status/2125173193891856768/photo/1
 The deed is done
 https://x.com/SadlyItsBradley/status/2125329975624773897/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>XR devs, super excited to share a new guide I wrote on how to get started with Meta VR Glasses development in Unity! 🚀🕶️</title>
       <link>https://x.com/Dilmerv/status/2125010915313827884</link>
       <guid isPermaLink="false">2125010915313827884</guid>
@@ -685,7 +822,7 @@ I’ve also included sample code, project files, and video walkthroughs so you c
 💡Super curious, what are you already prototyping for Meta VR Glasses?
 https://x.com/Dilmerv/status/2125010915313827884/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Turning ANY desktop surface into a “Spatial Darkroom”</title>
       <link>https://x.com/SadlyItsBradley/status/2124960075135779074</link>
       <guid isPermaLink="false">2124960075135779074</guid>
@@ -698,7 +835,7 @@ Decodes RAW Canon Dual Fisheye files, auto dewarps them, AND shows them in a rea
 All of this runs entirely on headset
 https://x.com/SadlyItsBradley/status/2124960075135779074/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I’m working on two exciting things this week!</title>
       <link>https://x.com/Dilmerv/status/2124883095727767763</link>
       <guid isPermaLink="false">2124883095727767763</guid>
@@ -712,7 +849,7 @@ Second, I’m working on a new YouTube video for my channel covering how to deve
 
 Super excited to share both with you!]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Happy Monday everyone! ☕️</title>
       <link>https://x.com/Dilmerv/status/2124878993841103007</link>
       <guid isPermaLink="false">2124878993841103007</guid>
@@ -726,7 +863,7 @@ Honestly, there’s nothing better than starting a Monday excited about what you
 
 Let’s make it a great week! 🚀🕶️]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Well, one pair of hands and so far 30 ways to interact! 🤯🛹</title>
       <link>https://x.com/Dilmerv/status/2124759765721227728</link>
       <guid isPermaLink="false">2124759765721227728</guid>
@@ -747,7 +884,7 @@ https://x.com/Dilmerv/status/2124759765721227728/video/1
 
 Full list so far: swipe for shuvits, tilt your fingertips for manuals and nose manuals, tilt your palm to drop the skater, two hands to extend the park, plus poke buttons, ray-select, drag sliders and move panels for UI.]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I’m so excited about the possibilities for entertainment on Meta VR Glasses, especially with Mixed Reality! 🕶️🚀</title>
       <link>https://x.com/Dilmerv/status/2124727300780601750</link>
       <guid isPermaLink="false">2124727300780601750</guid>
@@ -767,7 +904,7 @@ https://x.com/Dilmerv/status/2124727300780601750/video/1
 
 📌More details about Roberto’s submission https://devpost.com/software/unframed-mys018]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>There’s nothing like having an idea and being able to bring it to life right away!</title>
       <link>https://x.com/Dilmerv/status/2124578623839518752</link>
       <guid isPermaLink="false">2124578623839518752</guid>
@@ -779,7 +916,7 @@ And when that idea involves Mixed Reality, it’s even more incredible. Seeing s
 
 Honestly, it’s hard to describe until you experience it yourself. This is one of the things I love most about building in MR!]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Capture a quick spatial video of IRL gardens with your headset</title>
       <link>https://x.com/SadlyItsBradley/status/2124576503702946227</link>
       <guid isPermaLink="false">2124576503702946227</guid>
@@ -792,7 +929,7 @@ Train that recording into a 3D Gaussian Splat entirely on device
 And now those fancy shrubs are virtual Bonsai cutting experiences you can keep forever!
 https://x.com/SadlyItsBradley/status/2124576503702946227/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>One thing I keep thinking about with Meta VR Glasses is how much the form factor could change the experiences we build.</title>
       <link>https://x.com/Dilmerv/status/2124340557078032645</link>
       <guid isPermaLink="false">2124340557078032645</guid>
@@ -807,7 +944,7 @@ There’s so much room for devs to experiment here!
 💡What features or experiences are you most excited to see on Meta VR Glasses? 👇
 https://x.com/Dilmerv/status/2124340557078032645/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>With Hand Skate, I’ve spent a lot of time experimenting with gestures, and it keeps reminding me how important it is to </title>
       <link>https://x.com/Dilmerv/status/2124300999653233099</link>
       <guid isPermaLink="false">2124300999653233099</guid>
@@ -820,7 +957,7 @@ People will grab differently, move at different speeds, and try things you didn�
 I want players to spend their time enjoying the game, and figuring out those little details is such an interesting part of building with hands! 🛹🕶️
 https://x.com/Dilmerv/status/2124300999653233099/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>This Zelda: Ocarina of Time VR mod looks absolutely insane.</title>
       <link>https://x.com/nathie/status/2124257333731786887</link>
       <guid isPermaLink="false">2124257333731786887</guid>
@@ -831,7 +968,7 @@ https://x.com/nathie/status/2124257333731786887/video/1
 
 Source: https://www.reddit.com/r/virtualreality/s/ETntaMQJVm]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>XR devs, here’s a small test worth trying with your next demo! 👇</title>
       <link>https://x.com/Dilmerv/status/2124239952581919229</link>
       <guid isPermaLink="false">2124239952581919229</guid>
@@ -845,7 +982,7 @@ Watch what they reach for, what they expect to happen, and where they get stuck.
 
 You might find that the interaction you’ve been testing for hours needs a little more guidance or feedback. Those are useful things to learn early and exactly what I did when developing all my latest VR/MR games.]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>People already got a sneak peek at a potential first-person VR mod without even knowing it.</title>
       <link>https://x.com/nathie/status/2124151464733835739</link>
       <guid isPermaLink="false">2124151464733835739</guid>
@@ -861,7 +998,7 @@ Aproveitem antes que a Rockstar corrija o método
 Muito foda.
 https://x.com/SirDunkaREAL/status/2123553806336110772/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I’ve been discovering so many interesting projects from devs participating in the Meta VR Start Developer Competition!</title>
       <link>https://x.com/Dilmerv/status/2124094675485364351</link>
       <guid isPermaLink="false">2124094675485364351</guid>
@@ -874,7 +1011,7 @@ Check out what “Tejas Shroff” built for Meta VR Glasses and Quest! 🕶️
 It is awesome to see developers experiment with new hands-first interactions.
 https://x.com/Dilmerv/status/2124094675485364351/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>You agree?</title>
       <link>https://x.com/nathie/status/2123945466383753670</link>
       <guid isPermaLink="false">2123945466383753670</guid>
@@ -885,7 +1022,7 @@ https://x.com/PaulTassi/status/2122737867365536191
 
 引用 @PaulTassi：no offense but I'm not sure we need Best VR Game anymore]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Letting your toddler interact with your little CV enabled Christmas tree lights is cute 🥹</title>
       <link>https://x.com/SadlyItsBradley/status/2123871085892620743</link>
       <guid isPermaLink="false">2123871085892620743</guid>
@@ -894,7 +1031,7 @@ https://x.com/PaulTassi/status/2122737867365536191
       <content:encoded><![CDATA[Letting your toddler interact with your little CV enabled Christmas tree lights is cute 🥹
 https://x.com/SadlyItsBradley/status/2123871085892620743/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>This VR app turns vacuuming into a video game.</title>
       <link>https://x.com/nathie/status/2123860708870021372</link>
       <guid isPermaLink="false">2123860708870021372</guid>
@@ -905,7 +1042,7 @@ https://x.com/nathie/status/2123860708870021372/video/1
 
 Check out the game here! https://www.meta.com/en-gb/experiences/dusty-mixed-reality-cleaning/1379505045251374/]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Step two is complete! Inviting friends from all over the world to interact with my tree</title>
       <link>https://x.com/SadlyItsBradley/status/2123832203306221870</link>
       <guid isPermaLink="false">2123832203306221870</guid>
@@ -924,7 +1061,7 @@ https://x.com/SadlyItsBradley/status/2122983246816325717
 We are only getting started
 https://x.com/SadlyItsBradley/status/2122983246816325717/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Very impressed by all the Meta Start Competition submissions I’m seeing</title>
       <link>https://x.com/SadlyItsBradley/status/2123534916025511973</link>
       <guid isPermaLink="false">2123534916025511973</guid>
@@ -936,7 +1073,7 @@ It feels like the tools that exist now have empowered a ton of people who “get
 
 Super bullish on the near term of XR]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Finally back home after such an inspiring trip to Tokyo! 🇯🇵</title>
       <link>https://x.com/Dilmerv/status/2123512111540080852</link>
       <guid isPermaLink="false">2123512111540080852</guid>
@@ -950,7 +1087,7 @@ Thank Honestly, experiences like this remind me why I love working in XR and bei
 
 So excited for what’s ahead! 🕶️🚀]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>You can now take a photo on your phone and instantly bring it into VR.</title>
       <link>https://x.com/nathie/status/2123481440104907056</link>
       <guid isPermaLink="false">2123481440104907056</guid>
@@ -959,7 +1096,7 @@ So excited for what’s ahead! 🕶️🚀]]></content:encoded>
       <content:encoded><![CDATA[You can now take a photo on your phone and instantly bring it into VR. This is the first form of spatial airdropping.
 https://x.com/xbh_artist/status/2123366946624127067/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>With the way that game decomps/recomps have been going</title>
       <link>https://x.com/SadlyItsBradley/status/2123467399664107864</link>
       <guid isPermaLink="false">2123467399664107864</guid>
@@ -975,7 +1112,7 @@ https://x.com/lucas_martinic/status/2123285511615946782
 引用 @lucas_martinic：Guys, hear me out
 https://x.com/lucas_martinic/status/2123285511615946782/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>A year ago, if you asked me how long it would take to ideate, build, test, and submit a VR/MR game to the store, I would</title>
       <link>https://x.com/Dilmerv/status/2123348430684586250</link>
       <guid isPermaLink="false">2123348430684586250</guid>
@@ -989,7 +1126,7 @@ It’s incredible how much faster we can build today. I believe developers can n
 
 Curious, how long did it take you to build your latest VR/MR game or app?]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>🤯 Seeing all the incredible submissions to the Meta VR Start Developer Competition makes me even more excited about Meta</title>
       <link>https://x.com/Dilmerv/status/2123319106656989445</link>
       <guid isPermaLink="false">2123319106656989445</guid>
@@ -1002,7 +1139,7 @@ It’s amazing to see the quality and creativity coming from small teams buildin
 I can’t wait to see these experiences reach users when the device launches! 🚀 🕶️
 https://x.com/Dilmerv/status/2123319106656989445/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Fun to use a gaussian splat as a makeshift alignment debugger</title>
       <link>https://x.com/SadlyItsBradley/status/2123281801817051516</link>
       <guid isPermaLink="false">2123281801817051516</guid>
@@ -1018,7 +1155,7 @@ We are only getting started
 https://x.com/SadlyItsBradley/status/2122983246816325717/video/1
 https://x.com/SadlyItsBradley/status/2122912338483257751]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>👏Huge congrats to @targostories for their well-deserved Emmy! 🏆</title>
       <link>https://x.com/Dilmerv/status/2123277400771567792</link>
       <guid isPermaLink="false">2123277400771567792</guid>
@@ -1035,7 +1172,7 @@ Learn from their development journey 👉  https://developers.meta.com/vr/discov
 #VR #MetaQuest
 https://x.com/MetaVRDevs/status/2123187217376174242/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I have so much respect for developers building traditional games and apps, and I’ve spent years doing exactly that!</title>
       <link>https://x.com/Dilmerv/status/2123234841676100005</link>
       <guid isPermaLink="false">2123234841676100005</guid>
@@ -1047,7 +1184,7 @@ But trust me, building for VR/MR is a whole different level of fun!
 
 There’s something incredibly exciting about bringing your creations into the real world, letting virtual content adapt to your physical environment, and interacting with it using your own hands.]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Honestly, I’m blown away by the number and quality of submissions being built for Meta VR Glasses and Quest in the Meta </title>
       <link>https://x.com/Dilmerv/status/2123208850996109429</link>
       <guid isPermaLink="false">2123208850996109429</guid>
@@ -1062,7 +1199,7 @@ Over 7,240 developers registered, and the creativity coming from this community 
 I’m so excited to be part of the judging process and can’t wait to see what everyone creates!
 https://x.com/Dilmerv/status/2123208850996109429/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>This is so cool!</title>
       <link>https://x.com/Dilmerv/status/2123186161002934390</link>
       <guid isPermaLink="false">2123186161002934390</guid>
@@ -1091,7 +1228,7 @@ Huge shoutout to Xavier Dussart and Quentin Decharneux for their work!
 TouchSurface should be released soon, stay tuned!
 https://x.com/ValemVR/status/2123161548051124283/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Greg submitted his mind-blowing VR/MR experience to the Meta VR Start Competition! 🤯</title>
       <link>https://x.com/Dilmerv/status/2123167830585864380</link>
       <guid isPermaLink="false">2123167830585864380</guid>
@@ -1102,7 +1239,7 @@ https://x.com/GregMadison/status/2123165466894176548
 
 引用 @GregMadison：@Dilmerv I made a Quest version of Sphenomenon for the competition. You can try it without the sphere and still see the idea come to life. And the invite still stands if you want to come by and feel it for yourself! 🔮https://www.youtube.com/watch?v=NJx843F03I8]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Unfortunately, I got sick halfway through my Japan trip 🇯🇵, but honestly, I had such an amazing time!</title>
       <link>https://x.com/Dilmerv/status/2123149605218975806</link>
       <guid isPermaLink="false">2123149605218975806</guid>
@@ -1115,7 +1252,7 @@ I met so many great devs, reconnected with people I’ve always admired in the X
 Already looking forward to coming back next year. Until next time, Japan!
 https://x.com/Dilmerv/status/2123149605218975806/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>🎬 That was AWE USA 2026.</title>
       <link>https://x.com/ARealityEvent/status/2123114149723124208</link>
       <guid isPermaLink="false">2123114149723124208</guid>
@@ -1131,7 +1268,7 @@ Next year, we’re back for the 18th edition. June 14–17, 2027, Long Beach, Ca
 #AWE2027 #XR #AR #VR
 https://x.com/ARealityEvent/status/2123114149723124208/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Take a look at this work of art by Robi 🤯 this is incredible!</title>
       <link>https://x.com/Dilmerv/status/2123073735666385171</link>
       <guid isPermaLink="false">2123073735666385171</guid>
@@ -1147,7 +1284,7 @@ This is Unframed. A concept for what cinema on the Meta VR Glasses should look l
 The idea is simple: Immersion packs can be selected in the same straightforward way as subtitles, to experience a movie in a completely new way.
 https://x.com/xrdevrob/status/2123066129052795340/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Step one is complete</title>
       <link>https://x.com/SadlyItsBradley/status/2122983246816325717</link>
       <guid isPermaLink="false">2122983246816325717</guid>
@@ -1162,7 +1299,7 @@ https://x.com/SadlyItsBradley/status/2122912338483257751
 引用 @SadlyItsBradley：We heckin’ love stereo view CV in this house
 https://x.com/SadlyItsBradley/status/2122912338483257751/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Some of the Meta VR Start Developer Competition submissions I've seen are wild! 🕶️</title>
       <link>https://x.com/Dilmerv/status/2122937962174575027</link>
       <guid isPermaLink="false">2122937962174575027</guid>
@@ -1175,7 +1312,7 @@ Hands-first interactions, totally new ideas for Meta VR Glasses, things I've nev
 If you've entered: reply with a clip, link, or screenshot of yours 👇 I want to see them all!
 https://x.com/Dilmerv/status/2122937962174575027/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Looking forward to testing Puzzleform!</title>
       <link>https://x.com/Dilmerv/status/2122930855438057722</link>
       <guid isPermaLink="false">2122930855438057722</guid>
@@ -1187,7 +1324,7 @@ https://x.com/dannyaroslavski/status/2122860983307874806
 引用 @dannyaroslavski：Just submitted my game for the Meta VR Start competition! Puzzleform: the puzzles of the future, today!
 https://x.com/dannyaroslavski/status/2122860983307874806/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>We heckin’ love stereo view CV in this house</title>
       <link>https://x.com/SadlyItsBradley/status/2122912338483257751</link>
       <guid isPermaLink="false">2122912338483257751</guid>
@@ -1196,7 +1333,7 @@ https://x.com/dannyaroslavski/status/2122860983307874806/video/1]]></content:enc
       <content:encoded><![CDATA[We heckin’ love stereo view CV in this house
 https://x.com/SadlyItsBradley/status/2122912338483257751/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>A couple of my coworkers at Meta, and honestly, some very inspiring friends!</title>
       <link>https://x.com/Dilmerv/status/2122910259853594833</link>
       <guid isPermaLink="false">2122910259853594833</guid>
@@ -1212,7 +1349,7 @@ I absolutely love being part of this!
 🇯🇵🚀🕶️
 https://x.com/Dilmerv/status/2122910259853594833/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I interviewed a couple of people yesterday at Unity Unite Tokyo 🇯🇵 after they tried Meta VR Glasses for the first time, </title>
       <link>https://x.com/Dilmerv/status/2122880029013004659</link>
       <guid isPermaLink="false">2122880029013004659</guid>
@@ -1227,7 +1364,7 @@ I couldn’t agree more. This is what so many of us in XR have been waiting for,
 XR devs: what's the first thing you'd build for them?
 https://x.com/Dilmerv/status/2122880029013004659/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>These are the nominees for VR Game of the Year.</title>
       <link>https://x.com/nathie/status/2122800548990910562</link>
       <guid isPermaLink="false">2122800548990910562</guid>
@@ -1244,7 +1381,7 @@ https://x.com/nathie/status/2122800548990910562/photo/1
 
 Vote here! https://thegameawards.com/categories/best-vr-ar]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>A true abomination of nature has just arrived at my door</title>
       <link>https://x.com/SadlyItsBradley/status/2122769069229346868</link>
       <guid isPermaLink="false">2122769069229346868</guid>
@@ -1259,7 +1396,7 @@ https://x.com/SadlyItsBradley/status/2122769069229346868/photo/1
 
 Stay Tuned 🥹]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>In 2020, Ori Inbar “traveled back from 2030” on the AWE stage to predict SPAI: spatial computing + AI, intertwined. 🎥</title>
       <link>https://x.com/ARealityEvent/status/2122721508086976575</link>
       <guid isPermaLink="false">2122721508086976575</guid>
@@ -1277,7 +1414,7 @@ Let’s get XR and physical AI in the same room.
 #PhysicalAI #AWE2027
 https://x.com/ARealityEvent/status/2122721508086976575/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Gentle Monster just dropped a short film starring Joaquin Phoenix to show off its new smart glasses.</title>
       <link>https://x.com/nathie/status/2122699884767957370</link>
       <guid isPermaLink="false">2122699884767957370</guid>
@@ -1286,7 +1423,7 @@ https://x.com/ARealityEvent/status/2122721508086976575/video/1]]></content:encod
       <content:encoded><![CDATA[Gentle Monster just dropped a short film starring Joaquin Phoenix to show off its new smart glasses.
 https://x.com/nathie/status/2122699884767957370/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Working on something really crazy</title>
       <link>https://x.com/SadlyItsBradley/status/2122497980120850807</link>
       <guid isPermaLink="false">2122497980120850807</guid>
@@ -1297,7 +1434,7 @@ https://x.com/nathie/status/2122699884767957370/video/1]]></content:encoded>
 Stay Tuned 🥹
 https://x.com/SadlyItsBradley/status/2122497980120850807/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>You can now play Zelda: Ocarina of Time in VR.</title>
       <link>https://x.com/nathie/status/2122377254613434769</link>
       <guid isPermaLink="false">2122377254613434769</guid>
@@ -1308,7 +1445,7 @@ https://x.com/nathie/status/2122377254613434769/video/1
 
 Source: https://www.reddit.com/r/pcmasterrace/comments/1xwevhf/people_are_making_vr_mods_for_ocarina_of_time/]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>If you could redesign ONE app or game you've built for Meta VR Glasses, which would it be?</title>
       <link>https://x.com/Dilmerv/status/2122200536132821374</link>
       <guid isPermaLink="false">2122200536132821374</guid>
@@ -1321,7 +1458,7 @@ I've been doing this with some of my older games, and the experience changes com
 Tell me yours 👇
 https://x.com/Dilmerv/status/2122200536132821374/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>You don't need VR experience to build for Meta VR Glasses.</title>
       <link>https://x.com/Dilmerv/status/2122105069483270207</link>
       <guid isPermaLink="false">2122105069483270207</guid>
@@ -1334,7 +1471,7 @@ If you know Android, Unity, Unreal, Godot, or web dev, you're already halfway th
 What's your background, and what would you build first? 👇
 https://x.com/Dilmerv/status/2122105069483270207/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Apple's upcoming smart glasses will reportedly run a version of visionOS and be powered by a custom chip based on Apple </title>
       <link>https://x.com/nathie/status/2122003944838762897</link>
       <guid isPermaLink="false">2122003944838762897</guid>
@@ -1347,7 +1484,7 @@ https://x.com/nathie/status/2122003944838762897/photo/1
 
 Learn more here! https://www.iclarified.com/103539/apple-smart-glasses-prototypes-reportedly-run-visionos-28]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I just tested the latest version of “HandSkate” with a bunch of new improvements, shaders, tricks, environments, and wow</title>
       <link>https://x.com/Dilmerv/status/2121895188209836160</link>
       <guid isPermaLink="false">2121895188209836160</guid>
@@ -1355,7 +1492,7 @@ Learn more here! https://www.iclarified.com/103539/apple-smart-glasses-prototype
       <dc:creator>Dilmerv</dc:creator>
       <content:encoded><![CDATA[I just tested the latest version of “HandSkate” with a bunch of new improvements, shaders, tricks, environments, and wow, it looks incredible! I will share it later today.]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>I don’t know if I ever shared these photos, but this was the day I rehearsed for my live demo at Meta Connect.</title>
       <link>https://x.com/Dilmerv/status/2121857936418889905</link>
       <guid isPermaLink="false">2121857936418889905</guid>
@@ -1378,7 +1515,7 @@ You never know where all that hard work will take you. I certainly didn’t!
 🚀🕶️
 https://x.com/Dilmerv/status/2121857936418889905/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>To everyone spending countless hours figuring out new interactions, optimizing performance, and building experiences for</title>
       <link>https://x.com/Dilmerv/status/2121854138447167780</link>
       <guid isPermaLink="false">2121854138447167780</guid>
@@ -1390,7 +1527,7 @@ It’s not easy building for something new, especially when there are so many un
 
 But honestly, that’s also what makes being an XR developer so special. We get to explore possibilities before most people even know they exist!]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>To everyone building for the next generation of VR/MR devices, keep going!</title>
       <link>https://x.com/Dilmerv/status/2121763034540474856</link>
       <guid isPermaLink="false">2121763034540474856</guid>
@@ -1404,7 +1541,7 @@ The experiences you’re experimenting with today could help shape how people us
 
 Honestly, I can’t wait to see what you all build!]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Here's a screenshot of my YouTube channel from 10 years ago.</title>
       <link>https://x.com/nathie/status/2121672773257035943</link>
       <guid isPermaLink="false">2121672773257035943</guid>
@@ -1414,93 +1551,6 @@ Honestly, I can’t wait to see what you all build!]]></content:encoded>
 
 So grateful for everyone who's supported me along the way. It's been quite a journey and at the same time, it feels like we're just getting started!
 https://x.com/nathie/status/2121672773257035943/photo/1]]></content:encoded>
-    </item>
-    <item>
-      <title>How common is this?</title>
-      <link>https://x.com/SadlyItsBradley/status/2121618547604672746</link>
-      <guid isPermaLink="false">2121618547604672746</guid>
-      <pubDate>Sat, 14 Nov 2026 14:57:34 GMT</pubDate>
-      <dc:creator>SadlyItsBradley</dc:creator>
-      <content:encoded><![CDATA[How common is this?
-
-Is this a general perception of Quest games these days?
-
-Or just an audience demographics thing?
-https://x.com/martydudeVR/status/2121311080924291283
-
-引用 @martydudeVR：This is the funniest response to people asking if H3VR2 is free 😂😂
-https://x.com/martydudeVR/status/2121311080924291283/photo/1]]></content:encoded>
-    </item>
-    <item>
-      <title>I’ve been reading through the replies to my latest Meta VR Glasses post, and honestly, I love seeing all the different p</title>
-      <link>https://x.com/Dilmerv/status/2121499633079787732</link>
-      <guid isPermaLink="false">2121499633079787732</guid>
-      <pubDate>Sat, 14 Nov 2026 07:05:02 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[I’ve been reading through the replies to my latest Meta VR Glasses post, and honestly, I love seeing all the different perspectives!
-
-A few things keep coming up: excitement around the lighter form factor for longer sessions, questions about pricing, and new use cases like sports training, tabletop games, and experiences beyond traditional VR.
-
-Super curious, what excites you most about this next wave of XR devices? What concerns do you still have?
-https://x.com/Dilmerv/status/2121499633079787732/photo/1]]></content:encoded>
-    </item>
-    <item>
-      <title>Personal take: Most XR developers are still underestimating how big Meta VR Glasses could be for the industry.</title>
-      <link>https://x.com/Dilmerv/status/2121430048804585886</link>
-      <guid isPermaLink="false">2121430048804585886</guid>
-      <pubDate>Sat, 14 Nov 2026 02:28:32 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Personal take: Most XR developers are still underestimating how big Meta VR Glasses could be for the industry.
-
-Not because the hardware is perfect right now, but because the form factor removes one of the biggest barriers that has held VR back for years.
-
-If experiences can work well on both Quest and Glasses with the same core interactions, the potential audience gets a lot bigger.
-
-Do you think Glasses will actually move the needle for indie developers in the next 18 months, or is it still too early?
-
-Curious what people are actually building for them right now.
-https://x.com/Dilmerv/status/2121430048804585886/video/1]]></content:encoded>
-    </item>
-    <item>
-      <title>I spend a lot of time experimenting with AI tools and VR/MR development, and I’m curious how much others are using AI in</title>
-      <link>https://x.com/Dilmerv/status/2121419120281583758</link>
-      <guid isPermaLink="false">2121419120281583758</guid>
-      <pubDate>Sat, 14 Nov 2026 01:45:06 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[I spend a lot of time experimenting with AI tools and VR/MR development, and I’m curious how much others are using AI in their XR workflows.
-
-💡Are you using AI for VR/MR development today?
-
-Share your favorite tools in the replies!]]></content:encoded>
-    </item>
-    <item>
-      <title>I honestly can’t imagine doing anything else.</title>
-      <link>https://x.com/Dilmerv/status/2121416659160248770</link>
-      <guid isPermaLink="false">2121416659160248770</guid>
-      <pubDate>Sat, 14 Nov 2026 01:35:20 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[I honestly can’t imagine doing anything else. I really love XR, and here’s why!
-
-There’s something magical about building an experience that goes beyond a screen and becomes part of the world around you.
-
-What blows my mind even more is taking a game that originally ran on a 2D screen and bringing it into Mixed Reality!
-
-I’ve now converted several of my small iOS games into fully playable MR experiences, and honestly, it’s crazy how different they feel when you can interact with them in your own environment.
-
-After all these years of developing VR/MR games and teaching XR development on YouTube, I still get excited every time I put on a headset and interact with something I created.
-
-That feeling never goes away, and I honestly believe we’re just scratching the surface of what’s possible!]]></content:encoded>
-    </item>
-    <item>
-      <title>Razer just announced a gaming chair with built-in haptic feedback.</title>
-      <link>https://x.com/nathie/status/2121383921552416861</link>
-      <guid isPermaLink="false">2121383921552416861</guid>
-      <pubDate>Fri, 13 Nov 2026 23:25:14 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[Razer just announced a gaming chair with built-in haptic feedback. You can actually feel explosions, impacts, and other in-game effects while playing.
-
-I wonder how well this would work with VR games.
-https://x.com/nathie/status/2121383921552416861/photo/1]]></content:encoded>
     </item>
   </channel>
 </rss>
