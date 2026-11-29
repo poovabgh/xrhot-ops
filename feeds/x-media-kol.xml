@@ -4,9 +4,43 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Sun, 29 Nov 2026 00:09:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:05:07 GMT</lastBuildDate>
 
-        <item>
+            <item>
+      <title>Well, I got the studio ready to shoot a new XR video tomorrow.</title>
+      <link>https://x.com/Dilmerv/status/2126874706036863321</link>
+      <guid isPermaLink="false">2126874706036863321</guid>
+      <pubDate>Sun, 29 Nov 2026 03:03:39 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Well, I got the studio ready to shoot a new XR video tomorrow. The camera, mic, recorder, and lighting are all good to go. Honestly, it feels strange to be recording again since it’s been more than two months. 😅
+https://x.com/Dilmerv/status/2126874706036863321/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>If you're learning XR dev and it feels hard right now, that's a good sign.</title>
+      <link>https://x.com/Dilmerv/status/2126866258842792118</link>
+      <guid isPermaLink="false">2126866258842792118</guid>
+      <pubDate>Sun, 29 Nov 2026 02:30:06 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[If you're learning XR dev and it feels hard right now, that's a good sign.
+
+It means you're building skills most people never try.
+
+Keep showing up. One small feature a day adds up faster than you think 💡]]></content:encoded>
+    </item>
+    <item>
+      <title>It’s been a while since I made a YouTube video, but I’m excited to record a recap of the VR/XR dev tools we launched thi</title>
+      <link>https://x.com/Dilmerv/status/2126855057291259964</link>
+      <guid isPermaLink="false">2126855057291259964</guid>
+      <pubDate>Sun, 29 Nov 2026 01:45:35 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[It’s been a while since I made a YouTube video, but I’m excited to record a recap of the VR/XR dev tools we launched this year for our Meta for Developers YouTube channel. I’ll also talk about Meta VR Glasses and share a few things I’ve learned from developers who are doing well on our platform.
+
+I’ve got all the demos done and the script updated. I will wake up very early tomorrow to shoot all the videos.
+
+📌 The video is from our previous episode, which launched on YouTube a few months ago.
+https://x.com/Dilmerv/status/2126855057291259964/video/1]]></content:encoded>
+    </item>
+<item>
       <title>Honestly, this year still doesn't feel real.</title>
       <link>https://x.com/Dilmerv/status/2126809630252700079</link>
       <guid isPermaLink="false">2126809630252700079</guid>
@@ -23,7 +57,7 @@ The moment I'll never forget is presenting at Meta Connect 2026, on the main sta
 Keep putting in the work. You never know where it will take you 💡
 https://x.com/Dilmerv/status/2126809630252700079/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Unity XR devs, here’s a simple hands-first wrist menu for Quest and Meta VR Glasses! 👇</title>
       <link>https://x.com/Dilmerv/status/2126807535671812464</link>
       <guid isPermaLink="false">2126807535671812464</guid>
@@ -61,7 +95,7 @@ Meta Interaction SDK
 Have you used any of these components in your own experiences?
 https://x.com/Dilmerv/status/2126807535671812464/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>How to get better results from Codex, Muse, or Claude as an XR dev 👇</title>
       <link>https://x.com/Dilmerv/status/2126790823824027648</link>
       <guid isPermaLink="false">2126790823824027648</guid>
@@ -92,7 +126,7 @@ small task → plan → build → verify → next change.
 
 💡 What's one habit that made your agent more reliable?]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Hey Devs! Want to get started with Meta VR development?</title>
       <link>https://x.com/Dilmerv/status/2126753307255328854</link>
       <guid isPermaLink="false">2126753307255328854</guid>
@@ -122,7 +156,7 @@ A few SDKs and tools I like to highlight:
 
 💡 Which path are you starting with?]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Screenshot Saturday for XR devs!</title>
       <link>https://x.com/Dilmerv/status/2126730423275344135</link>
       <guid isPermaLink="false">2126730423275344135</guid>
@@ -134,7 +168,7 @@ Drop a screenshot or clip of what you're building this weekend, or tag a dev who
 
 I'll check out every reply and share a few favorites 👇]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>When hair is in your face but don’t want to grease up the VR gloves that cost thousands of dollars</title>
       <link>https://x.com/SadlyItsBradley/status/2126712082175610978</link>
       <guid isPermaLink="false">2126712082175610978</guid>
@@ -1514,43 +1548,6 @@ You never know where all that hard work will take you. I certainly didn’t!
 
 🚀🕶️
 https://x.com/Dilmerv/status/2121857936418889905/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>To everyone spending countless hours figuring out new interactions, optimizing performance, and building experiences for</title>
-      <link>https://x.com/Dilmerv/status/2121854138447167780</link>
-      <guid isPermaLink="false">2121854138447167780</guid>
-      <pubDate>Sun, 15 Nov 2026 06:33:43 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[To everyone spending countless hours figuring out new interactions, optimizing performance, and building experiences for devices that haven’t even launched yet, I have so much respect for you!
-
-It’s not easy building for something new, especially when there are so many unknowns.
-
-But honestly, that’s also what makes being an XR developer so special. We get to explore possibilities before most people even know they exist!]]></content:encoded>
-    </item>
-<item>
-      <title>To everyone building for the next generation of VR/MR devices, keep going!</title>
-      <link>https://x.com/Dilmerv/status/2121763034540474856</link>
-      <guid isPermaLink="false">2121763034540474856</guid>
-      <pubDate>Sun, 15 Nov 2026 00:31:42 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[To everyone building for the next generation of VR/MR devices, keep going!
-
-We’re entering such an exciting time for this technology, with new hardware, more natural interactions, and powerful tools that allow us to bring ideas to life faster than ever.
-
-The experiences you’re experimenting with today could help shape how people use these devices tomorrow.
-
-Honestly, I can’t wait to see what you all build!]]></content:encoded>
-    </item>
-<item>
-      <title>Here's a screenshot of my YouTube channel from 10 years ago.</title>
-      <link>https://x.com/nathie/status/2121672773257035943</link>
-      <guid isPermaLink="false">2121672773257035943</guid>
-      <pubDate>Sat, 14 Nov 2026 18:33:02 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[Here's a screenshot of my YouTube channel from 10 years ago. Crazy to think I've been part of the VR scene for over a decade.
-
-So grateful for everyone who's supported me along the way. It's been quite a journey and at the same time, it feels like we're just getting started!
-https://x.com/nathie/status/2121672773257035943/photo/1]]></content:encoded>
     </item>
   </channel>
 </rss>
