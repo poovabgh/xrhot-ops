@@ -4,7 +4,45 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Mon, 30 Nov 2026 08:11:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:14:20 GMT</lastBuildDate>
+    <item>
+      <title>XR Devs, here’s another great tip!</title>
+      <link>https://x.com/Dilmerv/status/2127402547166015652</link>
+      <guid isPermaLink="false">2127402547166015652</guid>
+      <pubDate>Mon, 30 Nov 2026 14:01:07 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[XR Devs, here’s another great tip!
+
+Want your virtual objects to appear in the same physical location every time you launch your MR app?
+
+Use Meta’s Spatial Anchors and persist them with:
+
+var result = await anchor.SaveAnchorAsync();
+
+Once saved successfully, store the anchor’s UUID and use it to load and localize the anchor in your next session.
+
+Very useful for persistent Mixed Reality experiences!
+https://x.com/Dilmerv/status/2127402547166015652/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>📣 XR Devs, here’s a great tip! 🕶️</title>
+      <link>https://x.com/Dilmerv/status/2127377137178980521</link>
+      <guid isPermaLink="false">2127377137178980521</guid>
+      <pubDate>Mon, 30 Nov 2026 12:20:08 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[📣 XR Devs, here’s a great tip! 🕶️
+
+Did you know you can place virtual content on real-world surfaces using live depth without requiring a Scene Model scan?
+
+Simply add the EnvironmentRaycastManager component and use:
+
+if (raycastManager.Raycast(ray, out var hit))
+
+Then use hit.point and hit.normal to position and align your prefab with the real-world surface.
+
+Super useful when building dynamic Mixed Reality experiences!
+https://x.com/Dilmerv/status/2127377137178980521/video/1]]></content:encoded>
+    </item>
     <item>
       <title>Bringing home a little keepsake from Prague</title>
       <link>https://x.com/SadlyItsBradley/status/2127307693186482534</link>
@@ -1523,38 +1561,6 @@ We had developers and business professionals stopping by our booth, where we gav
 I absolutely love being part of this! 
 🇯🇵🚀🕶️
 https://x.com/Dilmerv/status/2122910259853594833/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>I interviewed a couple of people yesterday at Unity Unite Tokyo 🇯🇵 after they tried Meta VR Glasses for the first time, </title>
-      <link>https://x.com/Dilmerv/status/2122880029013004659</link>
-      <guid isPermaLink="false">2122880029013004659</guid>
-      <pubDate>Wed, 18 Nov 2026 02:30:14 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[I interviewed a couple of people yesterday at Unity Unite Tokyo 🇯🇵 after they tried Meta VR Glasses for the first time, and honestly, their faces said it all!
-
-They were blown away. Many said, “This is what we’ve been waiting for!”
-
-I couldn’t agree more. This is what so many of us in XR have been waiting for, for years! 🚀🕶️
-
-XR devs: what's the first thing you'd build for them?
-https://x.com/Dilmerv/status/2122880029013004659/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>These are the nominees for VR Game of the Year.</title>
-      <link>https://x.com/nathie/status/2122800548990910562</link>
-      <guid isPermaLink="false">2122800548990910562</guid>
-      <pubDate>Tue, 17 Nov 2026 21:14:25 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[These are the nominees for VR Game of the Year. Which one are you voting for? 
-
-🏆 Forefront 
-🏆 Into the Radius 2
-🏆 Little Nightmares VR
-🏆 Teenage Mutant Ninja Turtles VR
-🏆 Thief VR: Legacy of Shadow
-https://x.com/nathie/status/2122800548990910562/photo/1
-
-Vote here! https://thegameawards.com/categories/best-vr-ar]]></content:encoded>
     </item>
   </channel>
 </rss>
