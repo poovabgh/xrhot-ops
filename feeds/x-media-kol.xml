@@ -4,9 +4,82 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Sun, 29 Nov 2026 12:12:08 GMT</lastBuildDate>
-
+    <lastBuildDate>Mon, 30 Nov 2026 00:06:41 GMT</lastBuildDate>
     <item>
+      <title>Hey guys, quick XR agent setup tip 💡</title>
+      <link>https://x.com/Dilmerv/status/2127175806531039653</link>
+      <guid isPermaLink="false">2127175806531039653</guid>
+      <pubDate>Sun, 29 Nov 2026 23:00:07 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Hey guys, quick XR agent setup tip 💡
+
+Before your first prompt, run these two:
+
+>  unity setup claude (or codex) gives your agent Unity's official plugin
+>  metavr init gives it the Meta VR skills
+
+Now it knows your engine and your headset from the very first prompt.
+
+Which agent are you pairing them with? 👇]]></content:encoded>
+    </item>
+    <item>
+      <title>This VR game lets you go fishing on your table</title>
+      <link>https://x.com/nathie/status/2127159474695917691</link>
+      <guid isPermaLink="false">2127159474695917691</guid>
+      <pubDate>Sun, 29 Nov 2026 21:55:14 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[This VR game lets you go fishing on your table
+https://x.com/nathie/status/2127159474695917691/video/1
+
+Learn more here: https://www.linkedin.com/posts/robin-pultera_jewelrydesignerdesk-gamedesignerdesk-ugcPost-7531397895095279618-Z5-9/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABAjfqABWNmYe9_DTlmkArg_8t7O0DtIme4]]></content:encoded>
+    </item>
+    <item>
+      <title>Honestly, the most fun I've had with Muse Code wasn't a brand new idea.</title>
+      <link>https://x.com/Dilmerv/status/2127130682337964348</link>
+      <guid isPermaLink="false">2127130682337964348</guid>
+      <pubDate>Sun, 29 Nov 2026 20:00:49 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Honestly, the most fun I've had with Muse Code wasn't a brand new idea.
+
+It was bringing a game I built years ago back as a mixed reality tabletop.
+
+The tools I used were Muse Code, Unity CLI, Meta VR CLI, and the Meta SDKs. The part that mattered most was still my taste: what should stay, what should feel like a tabletop, and when it was good enough to test on a headset.
+
+If you've got an old prototype in a folder, this is a great time to give it another life.
+
+💡 What old project would you want to bring into MR?
+https://x.com/Dilmerv/status/2127130682337964348/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Honestly, after seeing so many Meta VR Start Developer Competition submissions and videos here, I'm so inspired!</title>
+      <link>https://x.com/Dilmerv/status/2127103884690604115</link>
+      <guid isPermaLink="false">2127103884690604115</guid>
+      <pubDate>Sun, 29 Nov 2026 18:14:20 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Honestly, after seeing so many Meta VR Start Developer Competition submissions and videos here, I'm so inspired!
+
+So many incredible ideas: hands-first games, creative tools, and experiences I wouldn't have thought of.
+
+👏To everyone who built something: you should be proud 🏆 Winners will be announced on December 11!
+https://x.com/Dilmerv/status/2127103884690604115/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Honestly, Unity CLI and Meta VR CLI do different jobs, and I still see XR devs mix them up.</title>
+      <link>https://x.com/Dilmerv/status/2127077682756178057</link>
+      <guid isPermaLink="false">2127077682756178057</guid>
+      <pubDate>Sun, 29 Nov 2026 16:30:13 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Honestly, Unity CLI and Meta VR CLI do different jobs, and I still see XR devs mix them up.
+
+Unity CLI talks to the editor. Play mode, builds, project commands.
+
+Meta VR CLI talks to the headset, Meta XR Operator / Meta XR Simulator, and the official agent skills.
+
+Codex, Muse, or Claude gets a lot more useful when it can use both. One drives the project. The other can install a build, launch it, and check the result.
+
+💡 Which one did you set up first?]]></content:encoded>
+    </item>
+<item>
       <title>Game dev tip for XR devs 👇</title>
       <link>https://x.com/Dilmerv/status/2126964514859983357</link>
       <guid isPermaLink="false">2126964514859983357</guid>
@@ -22,8 +95,7 @@ For my last 5 prototypes, that's been my flow. A very rough scene, all focus on 
 
 The key is building the fun first, because that's the reason people come back to your game.]]></content:encoded>
     </item>
-
-            <item>
+<item>
       <title>Well, I got the studio ready to shoot a new XR video tomorrow.</title>
       <link>https://x.com/Dilmerv/status/2126874706036863321</link>
       <guid isPermaLink="false">2126874706036863321</guid>
@@ -32,7 +104,7 @@ The key is building the fun first, because that's the reason people come back to
       <content:encoded><![CDATA[Well, I got the studio ready to shoot a new XR video tomorrow. The camera, mic, recorder, and lighting are all good to go. Honestly, it feels strange to be recording again since it’s been more than two months. 😅
 https://x.com/Dilmerv/status/2126874706036863321/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>If you're learning XR dev and it feels hard right now, that's a good sign.</title>
       <link>https://x.com/Dilmerv/status/2126866258842792118</link>
       <guid isPermaLink="false">2126866258842792118</guid>
@@ -44,7 +116,7 @@ It means you're building skills most people never try.
 
 Keep showing up. One small feature a day adds up faster than you think 💡]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>It’s been a while since I made a YouTube video, but I’m excited to record a recap of the VR/XR dev tools we launched thi</title>
       <link>https://x.com/Dilmerv/status/2126855057291259964</link>
       <guid isPermaLink="false">2126855057291259964</guid>
@@ -1484,64 +1556,6 @@ https://x.com/nathie/status/2122699884767957370/video/1]]></content:encoded>
 
 Stay Tuned 🥹
 https://x.com/SadlyItsBradley/status/2122497980120850807/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>You can now play Zelda: Ocarina of Time in VR.</title>
-      <link>https://x.com/nathie/status/2122377254613434769</link>
-      <guid isPermaLink="false">2122377254613434769</guid>
-      <pubDate>Mon, 16 Nov 2026 17:12:24 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[You can now play Zelda: Ocarina of Time in VR. What a time to be alive.
-https://x.com/nathie/status/2122377254613434769/video/1
-
-Source: https://www.reddit.com/r/pcmasterrace/comments/1xwevhf/people_are_making_vr_mods_for_ocarina_of_time/]]></content:encoded>
-    </item>
-<item>
-      <title>If you could redesign ONE app or game you've built for Meta VR Glasses, which would it be?</title>
-      <link>https://x.com/Dilmerv/status/2122200536132821374</link>
-      <guid isPermaLink="false">2122200536132821374</guid>
-      <pubDate>Mon, 16 Nov 2026 05:30:11 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[If you could redesign ONE app or game you've built for Meta VR Glasses, which would it be?
-
-I've been doing this with some of my older games, and the experience changes completely.
-
-Tell me yours 👇
-https://x.com/Dilmerv/status/2122200536132821374/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>You don't need VR experience to build for Meta VR Glasses.</title>
-      <link>https://x.com/Dilmerv/status/2122105069483270207</link>
-      <guid isPermaLink="false">2122105069483270207</guid>
-      <pubDate>Sun, 15 Nov 2026 23:10:50 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[You don't need VR experience to build for Meta VR Glasses.
-
-If you know Android, Unity, Unreal, Godot, or web dev, you're already halfway there.
-
-What's your background, and what would you build first? 👇
-https://x.com/Dilmerv/status/2122105069483270207/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>Apple's upcoming smart glasses will reportedly run a version of visionOS and be powered by a custom chip based on Apple </title>
-      <link>https://x.com/nathie/status/2122003944838762897</link>
-      <guid isPermaLink="false">2122003944838762897</guid>
-      <pubDate>Sun, 15 Nov 2026 16:29:00 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[Apple's upcoming smart glasses will reportedly run a version of visionOS and be powered by a custom chip based on Apple Watch technology.
-
-Always knew Apple Vision Pro was just the start of something much bigger.
-https://x.com/nathie/status/2122003944838762897/photo/1
-
-Learn more here! https://www.iclarified.com/103539/apple-smart-glasses-prototypes-reportedly-run-visionos-28]]></content:encoded>
-    </item>
-<item>
-      <title>I just tested the latest version of “HandSkate” with a bunch of new improvements, shaders, tricks, environments, and wow</title>
-      <link>https://x.com/Dilmerv/status/2121895188209836160</link>
-      <guid isPermaLink="false">2121895188209836160</guid>
-      <pubDate>Sun, 15 Nov 2026 09:16:50 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[I just tested the latest version of “HandSkate” with a bunch of new improvements, shaders, tricks, environments, and wow, it looks incredible! I will share it later today.]]></content:encoded>
     </item>
   </channel>
 </rss>
