@@ -4,7 +4,30 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Mon, 30 Nov 2026 04:05:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:11:10 GMT</lastBuildDate>
+    <item>
+      <title>Bringing home a little keepsake from Prague</title>
+      <link>https://x.com/SadlyItsBradley/status/2127307693186482534</link>
+      <guid isPermaLink="false">2127307693186482534</guid>
+      <pubDate>Mon, 30 Nov 2026 07:44:12 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[Bringing home a little keepsake from Prague
+https://x.com/SadlyItsBradley/status/2127307693186482534/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Hey guys, you can set Meta XR Operator / Meta XR Simulator as the OpenXR runtime from the terminal (Meta VR CLI 1.7+):</title>
+      <link>https://x.com/Dilmerv/status/2127281565927391514</link>
+      <guid isPermaLink="false">2127281565927391514</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:22 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Hey guys, you can set Meta XR Operator / Meta XR Simulator as the OpenXR runtime from the terminal (Meta VR CLI 1.7+):
+
+metavr xrsim runtime activate
+metavr xrsim runtime status
+
+Super useful for iterating without a headset.
+https://x.com/Dilmerv/status/2127281565927391514/photo/1]]></content:encoded>
+    </item>
     <item>
       <title>Honestly, I've been browsing through the Meta VR Start project gallery today, and the projects are 🤯</title>
       <link>https://x.com/Dilmerv/status/2127245801235869939</link>
@@ -1532,39 +1555,6 @@ https://x.com/Dilmerv/status/2122880029013004659/photo/1]]></content:encoded>
 https://x.com/nathie/status/2122800548990910562/photo/1
 
 Vote here! https://thegameawards.com/categories/best-vr-ar]]></content:encoded>
-    </item>
-<item>
-      <title>A true abomination of nature has just arrived at my door</title>
-      <link>https://x.com/SadlyItsBradley/status/2122769069229346868</link>
-      <guid isPermaLink="false">2122769069229346868</guid>
-      <pubDate>Tue, 17 Nov 2026 19:09:19 GMT</pubDate>
-      <dc:creator>SadlyItsBradley</dc:creator>
-      <content:encoded><![CDATA[A true abomination of nature has just arrived at my door
-
-Now the real fun can begin
-https://x.com/SadlyItsBradley/status/2122769069229346868/photo/1
-
-引用 @SadlyItsBradley：Working on something really crazy
-
-Stay Tuned 🥹]]></content:encoded>
-    </item>
-<item>
-      <title>In 2020, Ori Inbar “traveled back from 2030” on the AWE stage to predict SPAI: spatial computing + AI, intertwined. 🎥</title>
-      <link>https://x.com/ARealityEvent/status/2122721508086976575</link>
-      <guid isPermaLink="false">2122721508086976575</guid>
-      <pubDate>Tue, 17 Nov 2026 16:00:20 GMT</pubDate>
-      <dc:creator>ARealityEvent</dc:creator>
-      <content:encoded><![CDATA[In 2020, Ori Inbar “traveled back from 2030” on the AWE stage to predict SPAI: spatial computing + AI, intertwined. 🎥
-
-Now it’s happening.
-
-Let’s get XR and physical AI in the same room.
-
-🗓 June 14–17, 2027 · Long Beach
-👉 https://phai.world/manifesto?utm_campaign=395898569-PHAI%20World%2027&utm_content=481533684&utm_medium=social&utm_source=twitter&hss_channel=tw-106035107
-
-#PhysicalAI #AWE2027
-https://x.com/ARealityEvent/status/2122721508086976575/video/1]]></content:encoded>
     </item>
   </channel>
 </rss>
