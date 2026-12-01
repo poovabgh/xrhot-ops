@@ -4,7 +4,37 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Mon, 30 Nov 2026 16:14:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:05:37 GMT</lastBuildDate>
+    <item>
+      <title>Been testing a pretty sick piece of tech lately.</title>
+      <link>https://x.com/nathie/status/2127438180995760215</link>
+      <guid isPermaLink="false">2127438180995760215</guid>
+      <pubDate>Mon, 30 Nov 2026 16:22:42 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[Been testing a pretty sick piece of tech lately. Hoping to share a video with you all this week!]]></content:encoded>
+    </item>
+    <item>
+      <title>📣 A quick reminder that Arcade Hoops is a VR/MR hands-first game I built &amp; shipped a few months ago entirely with agenti</title>
+      <link>https://x.com/Dilmerv/status/2127436911484850477</link>
+      <guid isPermaLink="false">2127436911484850477</guid>
+      <pubDate>Mon, 30 Nov 2026 16:17:40 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[📣 A quick reminder that Arcade Hoops is a VR/MR hands-first game I built & shipped a few months ago entirely with agentic workflows. NOT with a single prompt, but by taking a feature-based approach, building, testing, and refining one feature at a time!
+
+📌 Here’s the tech stack I used:
+
+• Unity + a variety of Meta XR SDKs
+• Claude + Muse Code
+• Meta VR CLI
+• Agent skills to create and upload all the required metadata to our Developer Portal
+
+One thing I’ve learned from building with AI agents is that breaking down your ideas into smaller features gives you so much more control over the quality of the experience.
+
+AI can help you move incredibly fast, but your vision, taste, and attention to detail are still extremely important!
+https://x.com/Dilmerv/status/2127436911484850477/video/1
+
+🏀 Try it completely for free from here https://www.meta.com/experiences/arcade-hoops/27787222314211289]]></content:encoded>
+    </item>
     <item>
       <title>XR Devs, here’s another great tip!</title>
       <link>https://x.com/Dilmerv/status/2127402547166015652</link>
@@ -1536,31 +1566,6 @@ https://x.com/dannyaroslavski/status/2122860983307874806
 
 引用 @dannyaroslavski：Just submitted my game for the Meta VR Start competition! Puzzleform: the puzzles of the future, today!
 https://x.com/dannyaroslavski/status/2122860983307874806/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>We heckin’ love stereo view CV in this house</title>
-      <link>https://x.com/SadlyItsBradley/status/2122912338483257751</link>
-      <guid isPermaLink="false">2122912338483257751</guid>
-      <pubDate>Wed, 18 Nov 2026 04:38:37 GMT</pubDate>
-      <dc:creator>SadlyItsBradley</dc:creator>
-      <content:encoded><![CDATA[We heckin’ love stereo view CV in this house
-https://x.com/SadlyItsBradley/status/2122912338483257751/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>A couple of my coworkers at Meta, and honestly, some very inspiring friends!</title>
-      <link>https://x.com/Dilmerv/status/2122910259853594833</link>
-      <guid isPermaLink="false">2122910259853594833</guid>
-      <pubDate>Wed, 18 Nov 2026 04:30:22 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[A couple of my coworkers at Meta, and honestly, some very inspiring friends!
-
-Yesterday was awesome! The reception to Meta VR Glasses has been incredible.
-
-We had developers and business professionals stopping by our booth, where we gave them hands-on guidance on how to build for Meta VR Glasses using our various SDKs and simulation tools.
-
-I absolutely love being part of this! 
-🇯🇵🚀🕶️
-https://x.com/Dilmerv/status/2122910259853594833/video/1]]></content:encoded>
     </item>
   </channel>
 </rss>
