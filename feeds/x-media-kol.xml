@@ -4,7 +4,28 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Tue, 01 Dec 2026 00:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:14:47 GMT</lastBuildDate>
+    <item>
+      <title>📣 Hey all, I’ve officially retired all courses at Learn XR.</title>
+      <link>https://x.com/Dilmerv/status/2127780714884301187</link>
+      <guid isPermaLink="false">2127780714884301187</guid>
+      <pubDate>Tue, 01 Dec 2026 15:03:49 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[📣 Hey all, I’ve officially retired all courses at Learn XR. I went from offering paid courses before joining Meta, to making them free, to now no longer offering them at all.
+
+This decision is really about staying focused on my goals and removing any distractions.
+
+What’s crazy is that I also did all of this work agentically! I had an AI agent handle the entire migration:
+
+- Migrating content to a new hosting provider where my blog was already hosted.
+- Preserving all my content pages on http://LearnXR.io, including my blog.
+- Updating DNS configurations.
+- Canceling my LMS hosting service.
+
+This will also save me quite a bit of money, as all my courses have been free for the past two years, and hosting the LMS wasn’t cheap!
+
+Super grateful to everyone who has taken my courses over the years. I’ll continue sharing my knowledge and passion for XR with the developer community!]]></content:encoded>
+    </item>
     <item>
       <title>Been testing a pretty sick piece of tech lately.</title>
       <link>https://x.com/nathie/status/2127438180995760215</link>
@@ -1554,18 +1575,6 @@ Hands-first interactions, totally new ideas for Meta VR Glasses, things I've nev
 
 If you've entered: reply with a clip, link, or screenshot of yours 👇 I want to see them all!
 https://x.com/Dilmerv/status/2122937962174575027/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>Looking forward to testing Puzzleform!</title>
-      <link>https://x.com/Dilmerv/status/2122930855438057722</link>
-      <guid isPermaLink="false">2122930855438057722</guid>
-      <pubDate>Wed, 18 Nov 2026 05:52:12 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Looking forward to testing Puzzleform! A beautiful minimalistic VR/MR game by Danny, who worked for years as part of the Interaction SDK team! 👇
-https://x.com/dannyaroslavski/status/2122860983307874806
-
-引用 @dannyaroslavski：Just submitted my game for the Meta VR Start competition! Puzzleform: the puzzles of the future, today!
-https://x.com/dannyaroslavski/status/2122860983307874806/video/1]]></content:encoded>
     </item>
   </channel>
 </rss>
