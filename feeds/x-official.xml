@@ -4,8 +4,146 @@
     <title>X · XR 官方账号</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>MetaVR_Official / PICOXR / htcvive / BigscreenVR / XREAL_Global / RokidGlobal / getVITURE / pimaxofficial / Play_for_dream / PICOXR_Dev / MetaVRDevs / magicleap / VRChat / BeatSaber 的帖子</description>
-    <lastBuildDate>Tue, 01 Dec 2026 16:14:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:14:42 GMT</lastBuildDate>
+        <item>
+      <title>You know that one pair of glasses you actually reach for?</title>
+      <link>https://x.com/htcvive/status/2127885366485037174</link>
+      <guid isPermaLink="false">2127885366485037174</guid>
+      <pubDate>Tue, 01 Dec 2026 21:59:40 GMT</pubDate>
+      <dc:creator>htcvive</dc:creator>
+      <content:encoded><![CDATA[You know that one pair of glasses you actually reach for? These turn into that.
+
+Open-ear speakers so you still hear everything around you, ZEISS UV400 lenses, and a camera you'll forget is there until you want it.
+
+$349.99, down from $499. https://x.com/htcvive/status/2127885366485037174/photo/1]]></content:encoded>
+    </item>
     <item>
+      <title>Who else is still thinking about the Dancing with the Stars finale? 🥹😭</title>
+      <link>https://x.com/BeatSaber/status/2127866912587600199</link>
+      <guid isPermaLink="false">2127866912587600199</guid>
+      <pubDate>Tue, 01 Dec 2026 20:46:20 GMT</pubDate>
+      <dc:creator>BeatSaber</dc:creator>
+      <content:encoded><![CDATA[Who else is still thinking about the Dancing with the Stars finale? 🥹😭 
+Time to hop back into "Numb" by Linkin Park! https://x.com/BeatSaber/status/2127866912587600199/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Where are players leaving your in-app purchase (IAP) flow?</title>
+      <link>https://x.com/MetaVRDevs/status/2127832063617511895</link>
+      <guid isPermaLink="false">2127832063617511895</guid>
+      <pubDate>Tue, 01 Dec 2026 18:27:51 GMT</pubDate>
+      <dc:creator>MetaVRDevs</dc:creator>
+      <content:encoded><![CDATA[Where are players leaving your in-app purchase (IAP) flow?
+
+Completed sales tell only part of the story. Our new guide on instrumenting IAP shows how to measure the purchase journey in your VR app to spot drop-off and check that players receive what they bought.
+
+Read the full guide here 👉 https://developers.meta.com/vr/blog/instrumenting-in-app-purchases-iap-measure-your-funnel/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=InstrumentingInAppPurchases
+
+Below, we walk through the four moments to record in your app's analytics. 👇🧵
+
+1/8
+
+Moment 1 | The player sees an offer 🔎
+In your app code, call IAP.GetProductsBySKU() to fetch the item and its localized price before displaying the offer. Use the returned price rather than hard-coding one.
+
+When the app shows the offer, have it record an "offer viewed" event in your own analytics. Include the SKU (item ID), where the offer appeared and the app version.
+
+This counts how often the offer was shown, giving you a starting point to compare with checkout starts.
+
+2/8
+https://x.com/MetaVRDevs/status/2127832212980785264/photo/1
+
+Moment 2 | The player starts checkout 🛒
+When the player chooses to buy, the app calls IAP.LaunchCheckoutFlow(sku) to open Meta checkout. Add a "checkout started" event at that point in your app code.
+
+Record it in your own analytics with the same SKU and offer placement as before. Comparing offer views with checkout starts helps locate drop-off before checkout.
+
+3/8
+https://x.com/MetaVRDevs/status/2127832298750193911/photo/1
+
+Moment 3 | Checkout ends 💳
+The SDK returns the purchase result through the LaunchCheckoutFlow callback. Add code to that handler so the app records a "purchase result" event in your own analytics.
+
+Record success, cancellation or failure, including the error category when applicable. Keeping those outcomes separate shows how checkout attempts ended, rather than counting only the successful purchases.
+
+4/8
+https://x.com/MetaVRDevs/status/2127832400059421021/photo/1
+
+Moment 4 | The app delivers the item 🛍️
+Use IAP.GetViewerPurchases() in your app to confirm ownership at startup and after purchase. When the app grants the item, have it record an "item granted" event in your own analytics.
+
+This records in-app delivery separately from payment success. Use IAP.ConsumePurchase() only for consumables.
+
+5/8
+https://x.com/MetaVRDevs/status/2127832540941828596/photo/1
+
+Now that you know which events to record in your app, how do you check that the purchase flow and analytics work before launch? 🤔
+
+First, use test users with the payment test cards described in our Testing Add-ons documentation. One card simulates a successful purchase; the other simulates a failed payment. Check that your app handles each outcome and records the matching analytics events.
+
+Then grant and revoke entitlements in the Developer Dashboard to test how the app behaves when a player owns an item and when they don't.
+
+6/8
+https://x.com/MetaVRDevs/status/2127832629508759896/photo/1
+
+Once the flow is tested, you can read the results in two places. 👀
+
+In your own analytics, compare offer views, checkout starts and purchase results to spot where players drop off and guide further investigation. Check item-granted events to confirm in-app delivery.
+
+In Add-on content analytics, review revenue and entitlements, filtered to in-app purchases.
+
+Together, these show where players leave the purchase flow and what completed purchases earn.
+
+7/8
+https://x.com/MetaVRDevs/status/2127832773826331033/photo/1
+
+Our new guide, "Instrumenting In-App Purchases: Measure Your Funnel, From Offer to Delivery" shows where to add analytics events in your app and how to test the purchase flow before launch.
+
+If you sell add-ons or plan to, use it to spot where players drop off and check that purchased items reach them. You'll also find SDK guidance and links to implementation documentation for Unity, Android and WebXR PWAs.
+
+Get the guide 👉 https://developers.meta.com/vr/blog/instrumenting-in-app-purchases-iap-measure-your-funnel/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=InstrumentingInAppPurchases
+
+8/8 #MetaVR #MetaVRGlasses #VRDev]]></content:encoded>
+    </item>
+    <item>
+      <title>Have a shoutout you'd like to make in our New Year's 2027 world?</title>
+      <link>https://x.com/VRChat/status/2127825107712344359</link>
+      <guid isPermaLink="false">2127825107712344359</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:13 GMT</pubDate>
+      <dc:creator>VRChat</dc:creator>
+      <content:encoded><![CDATA[Have a shoutout you'd like to make in our New Year's 2027 world?
+
+Remember to submit your posters, music venue logos, and videos for NYE2027! 
+
+Submissions close this Friday at 12pm (NOON) PT! Forms and Content Guidelines below! https://x.com/VRChat/status/2127825107712344359/photo/1
+
+Content Guidelines: https://docs.google.com/presentation/d/e/2PACX-1vQT-vHYBv3pzKT2CHDLiajezkmvpuF5H6FpxL65_UcXxd2mw1CXDdrWVSKZ5AuDQFos5YDW1eNX_KdE/pub?slide=id.p
+Posters: https://forms.gle/JLQKNCKHbvMQyAuw9
+Music Venue Logos: https://forms.gle/KiGiTCWSFhKhr3rQ9
+Videos: https://forms.gle/Nk7NRAqCwaDCg1cq6]]></content:encoded>
+    </item>
+    <item>
+      <title>🎮 3 VR games worth checking out!</title>
+      <link>https://x.com/Play_for_dream/status/2127825058198425869</link>
+      <guid isPermaLink="false">2127825058198425869</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:01 GMT</pubDate>
+      <dc:creator>Play_for_dream</dc:creator>
+      <content:encoded><![CDATA[🎮 3 VR games worth checking out!
+🔫 PAYDAY: Aces High
+🏎️ FlatOut 4: Total Insanity VR
+🎯 Gunman Contracts – Stand Alone
+Heists, racing, or tactical action. What's your pick?
+
+#PlayForDream #VRGaming #SteamVR https://x.com/Play_for_dream/status/2127825058198425869/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Catch up with Quest this holiday season!</title>
+      <link>https://x.com/MetaVR_Official/status/2127815751189090418</link>
+      <guid isPermaLink="false">2127815751189090418</guid>
+      <pubDate>Tue, 01 Dec 2026 17:23:02 GMT</pubDate>
+      <dc:creator>MetaVR_Official</dc:creator>
+      <content:encoded><![CDATA[Catch up with Quest this holiday season! https://x.com/MetaVR_Official/status/2127815751189090418/photo/1]]></content:encoded>
+    </item>
+<item>
       <title>⚔️ 5 TGA nominations deserve more than a small screen.</title>
       <link>https://x.com/getVITURE/status/2127794876611698818</link>
       <guid isPermaLink="false">2127794876611698818</guid>
@@ -23,7 +161,7 @@ The ultimate loadout for Phantom Blade Zero. Gear up for the hunt! 🔥
 
 #PhantomBladeZero #TGA2026]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Big news: We’re expanding in Texas with a new 167,000 sq. ft. headquarters and advanced waveguide manufacturing facility</title>
       <link>https://x.com/magicleap/status/2127750814337040542</link>
       <guid isPermaLink="false">2127750814337040542</guid>
@@ -34,7 +172,7 @@ The ultimate loadout for Phantom Blade Zero. Gear up for the hunt! 🔥
 Purpose-built with an annual capacity of 8–10M waveguides to power the future of AI display glasses. 
 Full release: : https://www.magicleap.com/newsroom/magic-leap-moves-headquarters-to-texas]]></content:encoded>
     </item>
-        <item>
+<item>
       <title>⏳ An app that freezes time, built end to end by Claude Code + Opus 5.5.</title>
       <link>https://x.com/PICOXR_Dev/status/2127698546845798783</link>
       <guid isPermaLink="false">2127698546845798783</guid>
@@ -45,7 +183,7 @@ Full release: : https://www.magicleap.com/newsroom/magic-leap-moves-headquarters
 👉 https://pico-space-program.devpost.com/?utm_source=pico&utm_medium=social&utm_campaign=picospaceprogram26&utm_content=x #PICOSpaceProgram
 🎥 Video: https://x.com/PICOXR_Dev/status/2127698546845798783/video/1]]></content:encoded>
     </item>
-        <item>
+<item>
       <title>What if the world around you became part of your instrument? 🎵</title>
       <link>https://x.com/XREAL_Global/status/2127614426672967999</link>
       <guid isPermaLink="false">2127614426672967999</guid>
@@ -66,7 +204,7 @@ What would you make with it?
 Android XR is a trademark of Google LLC.
 https://x.com/XREAL_Global/status/2127614426672967999/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Meet OpenMR — A Community for VR Enthusiasts</title>
       <link>https://x.com/pimaxofficial/status/2127585821687726174</link>
       <guid isPermaLink="false">2127585821687726174</guid>
@@ -1401,86 +1539,6 @@ TARGO designed "Crafting Crimes" around paid episodes and audience voting to kee
 Learn from their development journey 👉  https://developers.meta.com/vr/discover/success-stories/targo/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=CraftingCrimes
 #VR #MetaQuest
 https://x.com/MetaVRDevs/status/2123187217376174242/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>"VITURE Beast raised the bar for premium immersion with ... an ultra-wide, stable display that pulls you into your games</title>
-      <link>https://x.com/getVITURE/status/2123136157890253100</link>
-      <guid isPermaLink="false">2123136157890253100</guid>
-      <pubDate>Wed, 18 Nov 2026 19:28:00 GMT</pubDate>
-      <dc:creator>getVITURE</dc:creator>
-      <content:encoded><![CDATA["VITURE Beast raised the bar for premium immersion with ... an ultra-wide, stable display that pulls you into your games wherever you are."
-
-Big thanks to Olivia at @tomsguide for naming The Beast one of the best gifts for die-hard tech enthusiasts! 😎
-https://www.tomsguide.com/tech/9-best-tech-gifts-of-2026-gadgets-that-blew-us-away]]></content:encoded>
-    </item>
-<item>
-      <title>🚨 We're live in the lobbies!</title>
-      <link>https://x.com/BeatSaber/status/2123099089004900650</link>
-      <guid isPermaLink="false">2123099089004900650</guid>
-      <pubDate>Wed, 18 Nov 2026 17:00:42 GMT</pubDate>
-      <dc:creator>BeatSaber</dc:creator>
-      <content:encoded><![CDATA[🚨 We're live in the lobbies!
-
-Play With Us is on right now until 8 PM CET / 11 AM PT. Join a public multiplayer lobby on Meta Quest or Steam and come play with us.
-
-LET’S GOOOO
-https://x.com/BeatSaber/status/2123099089004900650/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>Black Friday starts tomorrow.</title>
-      <link>https://x.com/RokidGlobal/status/2123068728716013871</link>
-      <guid isPermaLink="false">2123068728716013871</guid>
-      <pubDate>Wed, 18 Nov 2026 15:00:04 GMT</pubDate>
-      <dc:creator>RokidGlobal</dc:creator>
-      <content:encoded><![CDATA[Black Friday starts tomorrow.
-
-Lowest prices of the year on Rokid AR and AI glasses — from Nov 19.
-
-#BlackFriday #Rokid
-https://x.com/RokidGlobal/status/2123068728716013871/photo/1
-
-Deals page 👉 https://global.rokid.com/pages/rokid-bfcm-2026?utm_source=x&utm_medium=social&utm_campaign=bf2026]]></content:encoded>
-    </item>
-<item>
-      <title>Different AR eyewear styles don't always need different waveguide designs.</title>
-      <link>https://x.com/magicleap/status/2123040022811304411</link>
-      <guid isPermaLink="false">2123040022811304411</guid>
-      <pubDate>Wed, 18 Nov 2026 13:06:00 GMT</pubDate>
-      <dc:creator>magicleap</dc:creator>
-      <content:encoded><![CDATA[Different AR eyewear styles don't always need different waveguide designs.
-A common optical design can support multiple eyepiece shapes, giving partners more creative freedom while reducing duplicated engineering work.
-https://www.magicleap.com/stories/one-waveguide-design-many-eyepiece-shapes
-https://x.com/magicleap/status/2123040022811304411/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>You can play GTA VI in VR (technically),</title>
-      <link>https://x.com/BigscreenVR/status/2122994472913150331</link>
-      <guid isPermaLink="false">2122994472913150331</guid>
-      <pubDate>Wed, 18 Nov 2026 10:05:00 GMT</pubDate>
-      <dc:creator>BigscreenVR</dc:creator>
-      <content:encoded><![CDATA[You can play GTA VI in VR (technically),
-
-Here's how.
-
-https://store.bigscreenvr.com/blogs/beyond/play-gta-6-in-vr
-https://x.com/BigscreenVR/status/2122994472913150331/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>Proud to back the first Z-Axis Award by @MeshyAI 🏆</title>
-      <link>https://x.com/getVITURE/status/2122956121896022457</link>
-      <guid isPermaLink="false">2122956121896022457</guid>
-      <pubDate>Wed, 18 Nov 2026 07:32:36 GMT</pubDate>
-      <dc:creator>getVITURE</dc:creator>
-      <content:encoded><![CDATA[Proud to back the first Z-Axis Award by @MeshyAI 🏆
-Top creators win VITURE Luma Ultra.
-And soon, the 3D you create won’t stay on a flat screen. Something’s coming 👀 #ZAxisAward
-https://x.com/MeshyAI/status/2122946850491949139
-
-引用 @MeshyAI：AI is changing what 3D creators can imagine, make and share.
-$300,000 in prizes across 6 tracks.
-That’s what we’re putting behind them with Z-Axis Awards, the world’s largest awards for excellence in 3D.
-Thank you to OpenAI, ElevenLabs and more for standing with us.
-https://x.com/MeshyAI/status/2122946850491949139/video/1]]></content:encoded>
     </item>
   </channel>
 </rss>

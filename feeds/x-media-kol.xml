@@ -4,8 +4,22 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Tue, 01 Dec 2026 16:14:47 GMT</lastBuildDate>
-    <item>
+    <lastBuildDate>Wed, 02 Dec 2026 00:14:42 GMT</lastBuildDate>
+        <item>
+      <title>I’ve been noticing a lot more people jumping into XR!</title>
+      <link>https://x.com/Dilmerv/status/2127801876708032735</link>
+      <guid isPermaLink="false">2127801876708032735</guid>
+      <pubDate>Tue, 01 Dec 2026 16:27:54 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[I’ve been noticing a lot more people jumping into XR! Some are coding using traditional development tools, while others have never coded in their lives but have such great taste that what they’re building with AI is incredible!
+
+All I have to say is: WELCOME! 👏
+
+I truly believe this could be one of the best moves in your career.
+
+I’m incredibly bullish on XR, not because I work at Meta, but because I’ve felt this way for a very long time. I truly believe next year is going to be incredible and bigger than ever for XR! 🚀🕶️]]></content:encoded>
+    </item>
+<item>
       <title>📣 Hey all, I’ve officially retired all courses at Learn XR.</title>
       <link>https://x.com/Dilmerv/status/2127780714884301187</link>
       <guid isPermaLink="false">2127780714884301187</guid>
@@ -26,7 +40,7 @@ This will also save me quite a bit of money, as all my courses have been free fo
 
 Super grateful to everyone who has taken my courses over the years. I’ll continue sharing my knowledge and passion for XR with the developer community!]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Been testing a pretty sick piece of tech lately.</title>
       <link>https://x.com/nathie/status/2127438180995760215</link>
       <guid isPermaLink="false">2127438180995760215</guid>
@@ -34,7 +48,7 @@ Super grateful to everyone who has taken my courses over the years. I’ll conti
       <dc:creator>nathie</dc:creator>
       <content:encoded><![CDATA[Been testing a pretty sick piece of tech lately. Hoping to share a video with you all this week!]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>📣 A quick reminder that Arcade Hoops is a VR/MR hands-first game I built &amp; shipped a few months ago entirely with agenti</title>
       <link>https://x.com/Dilmerv/status/2127436911484850477</link>
       <guid isPermaLink="false">2127436911484850477</guid>
@@ -56,7 +70,7 @@ https://x.com/Dilmerv/status/2127436911484850477/video/1
 
 🏀 Try it completely for free from here https://www.meta.com/experiences/arcade-hoops/27787222314211289]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>XR Devs, here’s another great tip!</title>
       <link>https://x.com/Dilmerv/status/2127402547166015652</link>
       <guid isPermaLink="false">2127402547166015652</guid>
@@ -75,7 +89,7 @@ Once saved successfully, store the anchor’s UUID and use it to load and locali
 Very useful for persistent Mixed Reality experiences!
 https://x.com/Dilmerv/status/2127402547166015652/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>📣 XR Devs, here’s a great tip! 🕶️</title>
       <link>https://x.com/Dilmerv/status/2127377137178980521</link>
       <guid isPermaLink="false">2127377137178980521</guid>
@@ -94,7 +108,7 @@ Then use hit.point and hit.normal to position and align your prefab with the rea
 Super useful when building dynamic Mixed Reality experiences!
 https://x.com/Dilmerv/status/2127377137178980521/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Bringing home a little keepsake from Prague</title>
       <link>https://x.com/SadlyItsBradley/status/2127307693186482534</link>
       <guid isPermaLink="false">2127307693186482534</guid>
@@ -103,7 +117,7 @@ https://x.com/Dilmerv/status/2127377137178980521/video/1]]></content:encoded>
       <content:encoded><![CDATA[Bringing home a little keepsake from Prague
 https://x.com/SadlyItsBradley/status/2127307693186482534/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Hey guys, you can set Meta XR Operator / Meta XR Simulator as the OpenXR runtime from the terminal (Meta VR CLI 1.7+):</title>
       <link>https://x.com/Dilmerv/status/2127281565927391514</link>
       <guid isPermaLink="false">2127281565927391514</guid>
@@ -117,7 +131,7 @@ metavr xrsim runtime status
 Super useful for iterating without a headset.
 https://x.com/Dilmerv/status/2127281565927391514/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Honestly, I've been browsing through the Meta VR Start project gallery today, and the projects are 🤯</title>
       <link>https://x.com/Dilmerv/status/2127245801235869939</link>
       <guid isPermaLink="false">2127245801235869939</guid>
@@ -134,7 +148,7 @@ https://x.com/Dilmerv/status/2127245801235869939/photo/1
 
 📌 Curious to learn more about the projects? The project gallery is now open. https://start-developer-competition-26.devpost.com/project-gallery]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Honestly, the best thing you can do this week is ship something small.</title>
       <link>https://x.com/Dilmerv/status/2127224879527153665</link>
       <guid isPermaLink="false">2127224879527153665</guid>
@@ -146,7 +160,7 @@ Not the dream project. Just one scene, one interaction, one short video.
 
 Small builds turn into big ones, and every one teaches you something that you can’t learn by just planning! 😉]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Hey guys, quick XR agent setup tip 💡</title>
       <link>https://x.com/Dilmerv/status/2127175806531039653</link>
       <guid isPermaLink="false">2127175806531039653</guid>
@@ -163,7 +177,7 @@ Now it knows your engine and your headset from the very first prompt.
 
 Which agent are you pairing them with? 👇]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>This VR game lets you go fishing on your table</title>
       <link>https://x.com/nathie/status/2127159474695917691</link>
       <guid isPermaLink="false">2127159474695917691</guid>
@@ -174,7 +188,7 @@ https://x.com/nathie/status/2127159474695917691/video/1
 
 Learn more here: https://www.linkedin.com/posts/robin-pultera_jewelrydesignerdesk-gamedesignerdesk-ugcPost-7531397895095279618-Z5-9/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABAjfqABWNmYe9_DTlmkArg_8t7O0DtIme4]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Honestly, the most fun I've had with Muse Code wasn't a brand new idea.</title>
       <link>https://x.com/Dilmerv/status/2127130682337964348</link>
       <guid isPermaLink="false">2127130682337964348</guid>
@@ -191,7 +205,7 @@ If you've got an old prototype in a folder, this is a great time to give it anot
 💡 What old project would you want to bring into MR?
 https://x.com/Dilmerv/status/2127130682337964348/video/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Honestly, after seeing so many Meta VR Start Developer Competition submissions and videos here, I'm so inspired!</title>
       <link>https://x.com/Dilmerv/status/2127103884690604115</link>
       <guid isPermaLink="false">2127103884690604115</guid>
@@ -204,7 +218,7 @@ So many incredible ideas: hands-first games, creative tools, and experiences I w
 👏To everyone who built something: you should be proud 🏆 Winners will be announced on December 11!
 https://x.com/Dilmerv/status/2127103884690604115/photo/1]]></content:encoded>
     </item>
-    <item>
+<item>
       <title>Honestly, Unity CLI and Meta VR CLI do different jobs, and I still see XR devs mix them up.</title>
       <link>https://x.com/Dilmerv/status/2127077682756178057</link>
       <guid isPermaLink="false">2127077682756178057</guid>
@@ -1562,19 +1576,6 @@ https://x.com/SadlyItsBradley/status/2122912338483257751
 
 引用 @SadlyItsBradley：We heckin’ love stereo view CV in this house
 https://x.com/SadlyItsBradley/status/2122912338483257751/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>Some of the Meta VR Start Developer Competition submissions I've seen are wild! 🕶️</title>
-      <link>https://x.com/Dilmerv/status/2122937962174575027</link>
-      <guid isPermaLink="false">2122937962174575027</guid>
-      <pubDate>Wed, 18 Nov 2026 06:20:27 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Some of the Meta VR Start Developer Competition submissions I've seen are wild! 🕶️
-
-Hands-first interactions, totally new ideas for Meta VR Glasses, things I've never seen in XR before.
-
-If you've entered: reply with a clip, link, or screenshot of yours 👇 I want to see them all!
-https://x.com/Dilmerv/status/2122937962174575027/photo/1]]></content:encoded>
     </item>
   </channel>
 </rss>
