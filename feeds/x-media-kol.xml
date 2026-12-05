@@ -4,7 +4,20 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Sat, 05 Dec 2026 00:09:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:04:25 GMT</lastBuildDate>
+    <item>
+      <title>Notable update to the OpenVR (SteamVR) SDK</title>
+      <link>https://x.com/SadlyItsBradley/status/2129023096208195756</link>
+      <guid isPermaLink="false">2129023096208195756</guid>
+      <pubDate>Sat, 05 Dec 2026 01:20:36 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[Notable update to the OpenVR (SteamVR) SDK
+
+Especially if you’re using this SDK for eye tracked social features
+
+https://github.com/ValveSoftware/openvr/commit/197a192f96ffc51b13058d0019db1e23e5c8a3b7
+https://x.com/SadlyItsBradley/status/2129023096208195756/photo/1]]></content:encoded>
+    </item>
     <item>
       <title>I appreciate everyone's kindness and enthusiasm regarding my latest video!</title>
       <link>https://x.com/SadlyItsBradley/status/2129001813923836007</link>
@@ -1529,20 +1542,6 @@ https://x.com/lucas_martinic/status/2123285511615946782
 
 引用 @lucas_martinic：Guys, hear me out
 https://x.com/lucas_martinic/status/2123285511615946782/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>A year ago, if you asked me how long it would take to ideate, build, test, and submit a VR/MR game to the store, I would</title>
-      <link>https://x.com/Dilmerv/status/2123348430684586250</link>
-      <guid isPermaLink="false">2123348430684586250</guid>
-      <pubDate>Thu, 19 Nov 2026 09:31:30 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[A year ago, if you asked me how long it would take to ideate, build, test, and submit a VR/MR game to the store, I would’ve said at least 6 months.
-
-With AI and agentic tools, I’ve managed to do that with 3 games in just 3 months, and a fourth is nearly done!
-
-It’s incredible how much faster we can build today. I believe developers can now create robust prototypes in weeks and get them into alpha/beta testing.
-
-Curious, how long did it take you to build your latest VR/MR game or app?]]></content:encoded>
     </item>
   </channel>
 </rss>
