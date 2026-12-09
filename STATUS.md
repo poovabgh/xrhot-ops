@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-08 04:02 PST（例行 20:00 BJT 2026-12-08）。
+最后在本文件手工更新：2026-12-08 16:10 PST（例行 08:00 BJT 2026-12-09）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Tue, 08 Dec 2026 12:02:43 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Tue, 08 Dec 2026 00:17:23 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Wed, 09 Dec 2026 00:09:16 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Wed, 09 Dec 2026 00:09:16 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -16,14 +16,20 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-offic
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
 
-## 本轮：2026-12-08 20:00 BJT
+## 本轮：2026-12-09 08:00 BJT
 
-- 预检 18 账号；最新 id 高于上一轮（16:00 BJT 2026-12-08）watermark 且本轮已拉时间线：RokidGlobal。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
-- RokidGlobal most_recent 2128314713671131138 → 2130239908870869490。该最新帖是根帖 2130239408196690158 的自回复（What's one test we're missing?）。conversation 2130239408196690158 内 Rokid 自有帖共 9 条：根帖原创 2130239408196690158（2026-12-08T09:53:47.000Z）“Last week we asked what would make you reach for AI glasses every morning.” + 8 条自回复（2130239566481395836、2130239740159131826、2130239766511993241、2130239804910813493、2130239821666984388、2130239839320916469、2130239866713907459、2130239908870869490）。内容为 Rokid Glasses / AI 眼镜能做什么与后续测试，XR 初筛留下，按「自己的串帖合成一条」合成入库 1 条（guid=根帖 2130239408196690158）。各条 edit_history 仅自身，无作者编辑。
-- **official 100→100（+1/−1 cap）：** RokidGlobal AI glasses thread 2130239408196690158。丢掉最旧 1 条：BeatSaber 2124546961587966204 🍍 "One of Us" by @pineappleCITI…
-- **media-kol 100 不变**，lastBuildDate 仍为 Tue, 08 Dec 2026 00:17:23 GMT。
-- top guid 抽查：official 现为 RokidGlobal 2130239408196690158 / BeatSaber 2129994410825830764 / getVITURE 2129984288741372388；media-kol 现为 nathie 2130052508165001515 / Dilmerv 2129974989264941176 / SadlyItsBradley 2129431248510861680。
-- 上一有变更档：2026-12-08 08:00 BJT official +2、media-kol +2（efbfd50）。12:00 与 16:00 BJT 2026-12-08 无变更、未 commit。
+- 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-09）watermark 且本轮已拉时间线：MetaVRDevs、getVITURE、Play_for_dream、magicleap、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、VRChat、BeatSaber、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
+- MetaVRDevs most_recent 2128606762936979515 → 2130433632309551117，最新帖是转发 Dilmerv 2130423335813357715；since_id 后 exclude replies+retweets result_count 0；不入库。
+- getVITURE most_recent 2130315755178566124 → 2130420603056492926，最新帖是回复 @Cyber_Phoenix01；exclude replies+retweets result_count 0；不入库。
+- nathie most_recent 2130052508165001515 → 2130384775060058593，最新帖是回复 @Camouflaj；exclude replies+retweets result_count 0；不入库。
+- SadlyItsBradley most_recent 2130314229949288520 → 2130439108170600868，最新帖是转发 @NoahVerrier 油画；exclude replies+retweets 得到原创 2130384807259713626（2026-12-08T19:31:33.000Z）“Steam is THIS QUICK to start moving to post-quantum cryptography..”，内容为 Steam 后量子密码，非 XR；初筛丢弃。
+- Play_for_dream most_recent 2127825058198425869 → 2130361776189407380，原创（2026-12-08T18:00:02.000Z）VRChat 友谊/社区，XR 初筛留下。edit_history 仅自身。
+- magicleap most_recent 2127750814337040542 → 2130392130216395098，原创（2026-12-08T20:00:39.000Z）CES / AR glasses，XR 初筛留下。edit_history 仅自身。
+- Dilmerv most_recent 2130010786403889248 → 2130431219598803249。exclude replies+retweets 得到：原创根帖 2130423335813357715（2026-12-08T22:04:39.000Z）Meta VR Start Developer Competition 2026 + 自回复 2130423339609125064（Tune in December 11），以及原创 2130365827392385098（2026-12-08T18:16:08.000Z）Meta VR Glasses Spring 2027。最新 2130431219598803249 是回复 @SOwashington26，不并入串帖。根帖+自回复按「自己的串帖合成一条」合成入库 1 条（guid=根帖 2130423335813357715）；另一条原创单独入库。各条 edit_history 仅自身，无作者编辑。
+- **official 100→100（+2/−2 cap）：** magicleap CES AR glasses 2130392130216395098；Play_for_dream VRChat 2130361776189407380。丢掉最旧 2 条：pimaxofficial 2124782743481356412 “Meet the Pimax team (and our headsets) at booth #20954, Las Vegas, Jan 6–9.”；BigscreenVR 2124642491962159137 “Tomorrow.”
+- **media-kol 100→100（+2/−2 cap）：** Dilmerv Meta VR Start thread 2130423335813357715；Dilmerv Meta VR Glasses Spring 2027 2130365827392385098。丢掉最旧 2 条：SadlyItsBradley 2123871085892620743 “Letting your toddler interact with your little CV enabled Christmas tree lights is cute 🥹”；nathie 2123860708870021372 “This VR app turns vacuuming into a video game.”
+- top guid 抽查：official 现为 magicleap 2130392130216395098 / Play_for_dream 2130361776189407380 / RokidGlobal 2130239408196690158；media-kol 现为 Dilmerv 2130423335813357715 / Dilmerv 2130365827392385098 / nathie 2130052508165001515。
+- 上一有变更档：2026-12-08 20:00 BJT official +1（965500c）。00:00 BJT 2026-12-09 无变更、未 commit。
 
 ## 定时更新
 
@@ -34,7 +40,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 | 旧规范「每 30 分钟」 | **已废止** |
 | 省 token | 见 `scripts/cheap_check_plan.md` |
 
-下一例行节点（北京时间）：2026-12-09 **00:00**。
+下一例行节点（北京时间）：2026-12-09 **12:00**。
 
 ## 待办
 
