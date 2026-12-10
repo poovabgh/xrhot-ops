@@ -4,8 +4,77 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Wed, 09 Dec 2026 16:03:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:11:17 GMT</lastBuildDate>
     
+    <item>
+      <title>Muse Code + Unity CLI + Meta VR CLI blog post will be available soon on our official blog.</title>
+      <link>https://x.com/Dilmerv/status/2130780236879163584</link>
+      <guid isPermaLink="false">2130780236879163584</guid>
+      <pubDate>Wed, 09 Dec 2026 21:42:51 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Muse Code + Unity CLI + Meta VR CLI blog post will be available soon on our official blog. This will cover everything you need to know to get started with VR/MR development, and I wrote it in a way that it is very practical and easy to get started.]]></content:encoded>
+    </item>
+    <item>
+      <title>I have a lot of interesting hardware coming to the channel</title>
+      <link>https://x.com/SadlyItsBradley/status/2130756065830596821</link>
+      <guid isPermaLink="false">2130756065830596821</guid>
+      <pubDate>Wed, 09 Dec 2026 20:06:48 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[I have a lot of interesting hardware coming to the channel
+
+Some of them aren’t even headsets, but are so important for the future of the medium, it will be super fun to nerd out about them together
+
+Stay Tuned 🥹]]></content:encoded>
+    </item>
+    <item>
+      <title>Liminal af</title>
+      <link>https://x.com/SadlyItsBradley/status/2130748915423281501</link>
+      <guid isPermaLink="false">2130748915423281501</guid>
+      <pubDate>Wed, 09 Dec 2026 19:38:23 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[Liminal af
+
+(Super cool) https://x.com/satofishi/status/2130724571464822904
+
+引用 @satofishi：Apple Vision Pro is good for polar use because:
+- You can keep the battery warm in your pocket.
+- It can recognize your hand gestures with gloves. https://x.com/satofishi/status/2130724571464822904/photo/1 https://x.com/satofishi/status/2130696920939327918]]></content:encoded>
+    </item>
+    <item>
+      <title>🎉 Today marks 2 years at Meta! 🤯</title>
+      <link>https://x.com/Dilmerv/status/2130731501419479232</link>
+      <guid isPermaLink="false">2130731501419479232</guid>
+      <pubDate>Wed, 09 Dec 2026 18:29:11 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[🎉 Today marks 2 years at Meta! 🤯
+
+I never thought I’d be sharing this message. Looking back at all the conferences, talks, and opportunities I’ve had to share my passion for programming and VR/MR technology, I’m incredibly grateful for all the amazing people I’ve worked with along the way.
+
+I’m excited to finish this year strong by announcing the winners of our biggest VR developer hackathon yet, along with a new blog post and video launching on our official Meta developer channels!
+
+And I can’t wait to start the new year with a ton of energy, especially with so many exciting things ahead, including Meta VR Glasses coming in spring 2027!
+
+So much to look forward to! 🚀🕶️ https://x.com/Dilmerv/status/2130731501419479232/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>The funny thing is that this has been a thing since the Galaxy XR headset released</title>
+      <link>https://x.com/SadlyItsBradley/status/2130713551631249462</link>
+      <guid isPermaLink="false">2130713551631249462</guid>
+      <pubDate>Wed, 09 Dec 2026 17:17:52 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[The funny thing is that this has been a thing since the Galaxy XR headset released
+
+All my recent YT uploads were MV-HEVC
+
+There are still many problems not noted in their documentation
+
+For example: You must use 8-Bit color. Attempting 10-Bit or HDR will screw it all up https://x.com/flatpanels/status/2130607518133207343
+
+引用 @Flatpanels：YouTube adds support for modern 3D video with MV-HEVC
+
+Moving beyond legacy side-by-side and top-bottom 3D. "This includes spatial videos recorded on iPhone or Apple Vision Pro, or videos exported from specialized third-party editing tools," explained Google. Read👇🏼
+https://www.flatpanelshd.com/news.php?subaction=showfull&id=1796807765]]></content:encoded>
+    </item>
     <item>
       <title>Pretty surreal to hear from employees at Meta Lab stores that they use my smart glasses videos to train their staff and even recommend them to customers who walk in.</title>
       <link>https://x.com/nathie/status/2130678987395616848</link>
@@ -1483,73 +1552,6 @@ There’s so much room for devs to experiment here!
 
 💡What features or experiences are you most excited to see on Meta VR Glasses? 👇
 https://x.com/Dilmerv/status/2124340557078032645/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>With Hand Skate, I’ve spent a lot of time experimenting with gestures, and it keeps reminding me how important it is to </title>
-      <link>https://x.com/Dilmerv/status/2124300999653233099</link>
-      <guid isPermaLink="false">2124300999653233099</guid>
-      <pubDate>Sun, 22 Nov 2026 00:36:40 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[With Hand Skate, I’ve spent a lot of time experimenting with gestures, and it keeps reminding me how important it is to make interactions forgiving.
-
-People will grab differently, move at different speeds, and try things you didn’t expect.
-
-I want players to spend their time enjoying the game, and figuring out those little details is such an interesting part of building with hands! 🛹🕶️
-https://x.com/Dilmerv/status/2124300999653233099/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>This Zelda: Ocarina of Time VR mod looks absolutely insane.</title>
-      <link>https://x.com/nathie/status/2124257333731786887</link>
-      <guid isPermaLink="false">2124257333731786887</guid>
-      <pubDate>Sat, 21 Nov 2026 21:43:09 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[This Zelda: Ocarina of Time VR mod looks absolutely insane.
-https://x.com/nathie/status/2124257333731786887/video/1
-
-Source: https://www.reddit.com/r/virtualreality/s/ETntaMQJVm]]></content:encoded>
-    </item>
-<item>
-      <title>XR devs, here’s a small test worth trying with your next demo! 👇</title>
-      <link>https://x.com/Dilmerv/status/2124239952581919229</link>
-      <guid isPermaLink="false">2124239952581919229</guid>
-      <pubDate>Sat, 21 Nov 2026 20:34:05 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[XR devs, here’s a small test worth trying with your next demo! 👇
-
-Let someone try it before you explain the controls.
-
-Watch what they reach for, what they expect to happen, and where they get stuck. Then ask them what felt confusing.
-
-You might find that the interaction you’ve been testing for hours needs a little more guidance or feedback. Those are useful things to learn early and exactly what I did when developing all my latest VR/MR games.]]></content:encoded>
-    </item>
-<item>
-      <title>People already got a sneak peek at a potential first-person VR mod without even knowing it.</title>
-      <link>https://x.com/nathie/status/2124151464733835739</link>
-      <guid isPermaLink="false">2124151464733835739</guid>
-      <pubDate>Sat, 21 Nov 2026 14:42:28 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[People already got a sneak peek at a potential first-person VR mod without even knowing it.
-https://x.com/SirDunkaREAL/status/2123553806336110772
-
-引用 @SirDunkaREAL：Não deu nem 1 dia e um cara já descobriu um glitch de jogar em PRIMEIRA PESSOA
-
-Aproveitem antes que a Rockstar corrija o método
-
-Muito foda.
-https://x.com/SirDunkaREAL/status/2123553806336110772/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>I’ve been discovering so many interesting projects from devs participating in the Meta VR Start Developer Competition!</title>
-      <link>https://x.com/Dilmerv/status/2124094675485364351</link>
-      <guid isPermaLink="false">2124094675485364351</guid>
-      <pubDate>Sat, 21 Nov 2026 10:56:49 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[I’ve been discovering so many interesting projects from devs participating in the Meta VR Start Developer Competition!
-
-Check out what “Tejas Shroff” built for Meta VR Glasses and Quest! 🕶️
-
-It is awesome to see developers experiment with new hands-first interactions.
-https://x.com/Dilmerv/status/2124094675485364351/video/1]]></content:encoded>
     </item>
 
 
