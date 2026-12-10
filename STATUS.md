@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-09 20:11 PST（例行 12:00 BJT 2026-12-10）。
+最后在本文件手工更新：2026-12-10 04:13 PST（例行 20:00 BJT 2026-12-10）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 10 Dec 2026 00:11:17 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Thu, 10 Dec 2026 12:13:01 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Thu, 10 Dec 2026 04:10:40 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -16,7 +16,18 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-offic
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
 
-## 本轮：2026-12-10 12:00 BJT
+## 本轮：2026-12-10 20:00 BJT
+
+- 预检 18 账号；最新 id 高于上一轮（16:00 BJT 2026-12-10）watermark 且本轮已核查：XREAL_Global、pimaxofficial、BeatSaber。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、Play_for_dream、magicleap、VRChat、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。16:00 BJT 2026-12-10 档无内容变化，未 commit。
+- pimaxofficial most_recent 2129855808498282976 → 2130978642239115310。since_id 后原创 1 条：2130978642239115310（2026-12-10T10:51:14.000Z）“Face tracking is here for Pimax Dream Air, Dream Air SE, and the Crystal series.”，Paper_Tracker 为 Pimax 头显推出面部追踪套件，XR 设备/追踪内容，初筛留下。会话内无自回复。edit_history 仅自身，无作者编辑。博客 t.co 换成 store.pimax.com 真实地址，附图换成 /photo/1。
+- XREAL_Global most_recent 2130552866255614232 → 2130947187932869076。账号时间线 since_id 后 result_count 0（自 2026-12-10T00:00:00Z 起亦为 0），搜索 from:XREAL_Global 也未返回该帖；按 id 取到原创 2130947187932869076（2026-12-10T08:46:15.000Z）“Powered by Android XR, XREAL AURA combines millions of your favorite apps from Google Play, over 100 experiences made for XR, and real-time help from Gemini in one portable experience.”，公开可嵌入，卡片落地链带 utm_medium=cpc 与 TwitterAds。正文讲 Android XR 与 XREAL AURA，XR 内容；规则为拿不准留下、不因宣传/广告丢掉，故收录。edit_history 仅自身。标题按 120 字截断。
+- BeatSaber most_recent 2130727352149663862 → 2130993009495875908。该最新 id 是回复 @BeatToDeath1 “Happy happy 🥰”，回复别人不收；since_id 后无其他帖。
+- **official 100→100（+2/−2 cap）：** pimaxofficial Paper_Tracker 面部追踪 2130978642239115310；XREAL_Global Android XR / XREAL AURA 2130947187932869076。丢掉最旧 2 条：MetaVR_Official 2124977157596381527 “Simple design. Big impression.”；MetaVRDevs 2124954802350407798 “Follow @Dilmerv through a Unity build for Meta VR Glasses. 🕶️🛠️”。
+- **media-kol 100 不变**，lastBuildDate 仍为 Thu, 10 Dec 2026 04:10:40 GMT。
+- top guid 抽查：official 现为 pimaxofficial 2130978642239115310 / XREAL_Global 2130947187932869076 / MetaVRDevs 2130739696011776405；media-kol 现为 SadlyItsBradley 2130872843898667290 / Dilmerv 2130780236879163584 / SadlyItsBradley 2130756065830596821。
+- 上一有变更档：2026-12-10 12:00 BJT media-kol +1（4384af3）。其后 16:00 BJT 2026-12-10 无内容变化，未 commit。
+
+## 上一轮有记录：2026-12-10 12:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（08:00 BJT 2026-12-10）watermark 且本轮已拉时间线：RokidGlobal、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie。无 most_recent 低于 watermark，未做删帖核对。
 - RokidGlobal most_recent 2130679109135327409 → 2130866009859088858。since_id 后（含回复/转发）2 条均为回复别人（2130866009859088858 回复 @DutchMartin、2130860994507501858 回复 @HamakosSupay），exclude replies+retweets 后 result_count 0，不收。
@@ -27,7 +38,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 - top guid 抽查：official 现为 MetaVRDevs 2130739696011776405 / BeatSaber 2130717674934046900 / BigscreenVR 2130709559811383711；media-kol 现为 SadlyItsBradley 2130872843898667290 / Dilmerv 2130780236879163584 / SadlyItsBradley 2130756065830596821。
 - 上一有变更档：2026-12-10 08:00 BJT official +3、media-kol +5（70edb54）。
 
-## 上一轮有记录：2026-12-10 08:00 BJT
+## 更早有记录：2026-12-10 08:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-10）watermark 且本轮已拉时间线：MetaVRDevs、PICOXR、BigscreenVR、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR_Dev、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
 - MetaVRDevs most_recent 2130433632309551117 → 2130739696011776405。since_id 后原创 1 条：2130739696011776405（2026-12-09T19:01:45.000Z）“Next stop: London 🇬🇧”，Meta VR 的 Android 开发带到 droidcon London，涉及 Meta Quest / Meta VR Glasses，XR 初筛留下。edit_history 仅自身，无作者编辑。正文 5 个 bit.ly 换成 developers.meta.com 真实地址，附图换成 /photo/1。
@@ -43,17 +54,6 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 - top guid 抽查：official 现为 MetaVRDevs 2130739696011776405 / BeatSaber 2130717674934046900 / BigscreenVR 2130709559811383711；media-kol 现为 Dilmerv 2130780236879163584 / SadlyItsBradley 2130756065830596821 / SadlyItsBradley 2130748915423281501。
 - 上一有变更档：2026-12-10 00:00 BJT official +2、media-kol +1（c8e4283）。
 
-## 更早有记录：2026-12-10 00:00 BJT
-
-- 预检 18 账号；最新 id 高于上一轮（20:00 BJT 2026-12-09）watermark 且本轮已拉时间线：RokidGlobal、BeatSaber、nathie。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、ARealityEvent、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
-- RokidGlobal most_recent 2130239908870869490 → 2130679109135327409。since_id 后原创 1 条：2130679109135327409（2026-12-09T15:01:00.000Z）“Rokid Color is coming soon to Kickstarter. 🌈”，全彩显示 AI 眼镜即将上 Kickstarter，XR 初筛留下。edit_history 仅自身，无作者编辑。t.co 换成商店页真实地址，附图换成 /photo/1。
-- BeatSaber most_recent 2129994410825830764 → 2130669267326730715。该最新 id 是转发 @MetaQuestJapan 的 Rock Mixtape 2，纯转发不收。since_id 后原创 1 条：2130664968945074384（2026-12-09T14:04:49.000Z）“Are you ready to ⚡ROCK⚡ - Part Two?!”，Beat Saber Rock Mixtape 2: Heavy Hitters 已上线，XR 游戏内容，初筛留下。edit_history 仅自身。正文 “Buy now” 的 t.co 换成 https://linktr.ee/beatsaber，并附视频 /video/1。
-- nathie most_recent 2130384775060058593 → 2130678987395616848。since_id 后共 3 条：2 条是回复别人（2130659091622003198、2130656206771646857），不收；原创 1 条 2130678987395616848（2026-12-09T15:00:31.000Z）“Pretty surreal to hear from employees at Meta Lab stores that they use my smart glasses videos…”，讲 Meta Lab 门店用其智能眼镜视频培训员工并推荐给顾客，涉及 smart glasses，拿不准偏留。edit_history 仅自身。
-- **official 100→100（+2/−2 cap）：** RokidGlobal Rokid Color Kickstarter 2130679109135327409；BeatSaber Rock Mixtape 2 已上线 2130664968945074384。丢掉最旧 2 条：MetaVRDevs 2124919669169754306 “What changes in VR development when eyes and hands become the primary input? 👀”；magicleap 2124905061793030381 “A waveguide may meet specifications, but a supplier’s expertise, process, and reliability are also crucial to producing”。
-- **media-kol 100→100（+1/−1 cap）：** nathie Meta Lab smart glasses 2130678987395616848。丢掉最旧 1 条：nathie 2123945466383753670 “You agree?”。
-- top guid 抽查：official 现为 RokidGlobal 2130679109135327409 / BeatSaber 2130664968945074384 / PICOXR_Dev 2130500321889972729；media-kol 现为 nathie 2130678987395616848 / Dilmerv 2130423335813357715 / Dilmerv 2130365827392385098。
-- 上一有变更档：2026-12-09 12:00 BJT official +1（d3125a6）。其后 16:00、20:00 BJT 2026-12-09 无内容变化，未 commit。
-
 ## 定时更新
 
 | 项 | 状态 |
@@ -63,7 +63,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 | 旧规范「每 30 分钟」 | **已废止** |
 | 省 token | 见 `scripts/cheap_check_plan.md` |
 
-下一例行节点（北京时间）：2026-12-10 **16:00**。
+下一例行节点（北京时间）：2026-12-11 **00:00**。
 
 ## 待办
 
