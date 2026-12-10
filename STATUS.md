@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-09 16:12 PST（例行 08:00 BJT 2026-12-10）。
+最后在本文件手工更新：2026-12-09 20:11 PST（例行 12:00 BJT 2026-12-10）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Thu, 10 Dec 2026 00:11:17 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 10 Dec 2026 00:11:17 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Thu, 10 Dec 2026 04:10:40 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -16,7 +16,18 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-offic
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
 
-## 本轮：2026-12-10 08:00 BJT
+## 本轮：2026-12-10 12:00 BJT
+
+- 预检 18 账号；最新 id 高于上一轮（08:00 BJT 2026-12-10）watermark 且本轮已拉时间线：RokidGlobal、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie。无 most_recent 低于 watermark，未做删帖核对。
+- RokidGlobal most_recent 2130679109135327409 → 2130866009859088858。since_id 后（含回复/转发）2 条均为回复别人（2130866009859088858 回复 @DutchMartin、2130860994507501858 回复 @HamakosSupay），exclude replies+retweets 后 result_count 0，不收。
+- Dilmerv most_recent 2130784227511980221 → 2130854687524143249。该最新 id 是回复 @rpnickson。since_id 后（含回复/转发）6 条均为回复或转发（含转发自己的 2130423335813357715、转发 @ValemVR），exclude replies+retweets 后 result_count 0，不收。
+- SadlyItsBradley most_recent 2130793719355843057 → 2130872843898667290。since_id 后原创 1 条：2130872843898667290（2026-12-10T03:50:50.000Z）“Working on a very strange project that connects my headset’s SLAM space to my robot vacuum/mop’ LiDAR mapping and live state..”，把自己头显的 SLAM 空间与扫地机器人 LiDAR 建图和实时状态连起来的项目，涉及头显空间定位，XR 初筛留下。edit_history 仅自身，无作者编辑。视频 t.co 换成 /video/1。标题按 120 字截断。
+- **official 100 不变**，lastBuildDate 仍为 Thu, 10 Dec 2026 00:11:17 GMT。
+- **media-kol 100→100（+1/−1 cap）：** SadlyItsBradley 头显 SLAM × 扫地机器人 LiDAR 项目 2130872843898667290。丢掉最旧 1 条：Dilmerv 2124340557078032645 “One thing I keep thinking about with Meta VR Glasses is how much the form factor could change the experiences we build.”
+- top guid 抽查：official 现为 MetaVRDevs 2130739696011776405 / BeatSaber 2130717674934046900 / BigscreenVR 2130709559811383711；media-kol 现为 SadlyItsBradley 2130872843898667290 / Dilmerv 2130780236879163584 / SadlyItsBradley 2130756065830596821。
+- 上一有变更档：2026-12-10 08:00 BJT official +3、media-kol +5（70edb54）。
+
+## 上一轮有记录：2026-12-10 08:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-10）watermark 且本轮已拉时间线：MetaVRDevs、PICOXR、BigscreenVR、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR_Dev、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
 - MetaVRDevs most_recent 2130433632309551117 → 2130739696011776405。since_id 后原创 1 条：2130739696011776405（2026-12-09T19:01:45.000Z）“Next stop: London 🇬🇧”，Meta VR 的 Android 开发带到 droidcon London，涉及 Meta Quest / Meta VR Glasses，XR 初筛留下。edit_history 仅自身，无作者编辑。正文 5 个 bit.ly 换成 developers.meta.com 真实地址，附图换成 /photo/1。
@@ -32,7 +43,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 - top guid 抽查：official 现为 MetaVRDevs 2130739696011776405 / BeatSaber 2130717674934046900 / BigscreenVR 2130709559811383711；media-kol 现为 Dilmerv 2130780236879163584 / SadlyItsBradley 2130756065830596821 / SadlyItsBradley 2130748915423281501。
 - 上一有变更档：2026-12-10 00:00 BJT official +2、media-kol +1（c8e4283）。
 
-## 上一轮有记录：2026-12-10 00:00 BJT
+## 更早有记录：2026-12-10 00:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（20:00 BJT 2026-12-09）watermark 且本轮已拉时间线：RokidGlobal、BeatSaber、nathie。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、ARealityEvent、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - RokidGlobal most_recent 2130239908870869490 → 2130679109135327409。since_id 后原创 1 条：2130679109135327409（2026-12-09T15:01:00.000Z）“Rokid Color is coming soon to Kickstarter. 🌈”，全彩显示 AI 眼镜即将上 Kickstarter，XR 初筛留下。edit_history 仅自身，无作者编辑。t.co 换成商店页真实地址，附图换成 /photo/1。
@@ -43,15 +54,6 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 - top guid 抽查：official 现为 RokidGlobal 2130679109135327409 / BeatSaber 2130664968945074384 / PICOXR_Dev 2130500321889972729；media-kol 现为 nathie 2130678987395616848 / Dilmerv 2130423335813357715 / Dilmerv 2130365827392385098。
 - 上一有变更档：2026-12-09 12:00 BJT official +1（d3125a6）。其后 16:00、20:00 BJT 2026-12-09 无内容变化，未 commit。
 
-## 更早有记录：2026-12-09 12:00 BJT
-
-- 预检 18 账号；最新 id 高于上一轮（08:00 BJT 2026-12-09）watermark 且本轮已拉时间线：PICOXR_Dev。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
-- PICOXR_Dev most_recent 2129463837795717125 → 2130500321889972729。since_id 2129463837795717125 后（含回复/转发）result_count 1，即该最新帖本身：原创引用帖（2026-12-09T03:10:34.000Z）“One developer freezes time. Another brings the past into the present. ⏳”，引用 @xbh_artist 在 PICO Space Pro 上做的时间重叠视频，XR 初筛留下。edit_history 仅自身，无作者编辑。按引用帖格式：t.co 换成被引帖地址，正文末附「引用 @xbh_artist：」+ 被引全文（被引视频链接换成 /video/1）。
-- **official 100→100（+1/−1 cap）：** PICOXR_Dev 引用 xbh_artist PICO Space Pro 2130500321889972729。丢掉最旧 1 条：RokidGlobal 2124880667506823225 “Welcome to Rokid City 🌴 6 everyday missions, all easier with Rokid glasses.”
-- **media-kol 100 不变**，lastBuildDate 仍为 Wed, 09 Dec 2026 00:09:16 GMT。
-- top guid 抽查：official 现为 PICOXR_Dev 2130500321889972729 / magicleap 2130392130216395098 / Play_for_dream 2130361776189407380；media-kol 现为 Dilmerv 2130423335813357715 / Dilmerv 2130365827392385098 / nathie 2130052508165001515。
-- 上一有变更档：2026-12-09 08:00 BJT official +2、media-kol +2（543ab38）。
-
 ## 定时更新
 
 | 项 | 状态 |
@@ -61,7 +63,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 | 旧规范「每 30 分钟」 | **已废止** |
 | 省 token | 见 `scripts/cheap_check_plan.md` |
 
-下一例行节点（北京时间）：2026-12-10 **12:00**。
+下一例行节点（北京时间）：2026-12-10 **16:00**。
 
 ## 待办
 
