@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-11 04:06 PST（例行 20:00 BJT 2026-12-11）。
+最后在本文件手工更新：2026-12-11 08:08 PST（例行 00:00 BJT 2026-12-12）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Fri, 11 Dec 2026 12:05:48 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Fri, 11 Dec 2026 04:02:26 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Fri, 11 Dec 2026 16:08:21 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,18 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-11 20:00 BJT
+## 本轮：2026-12-12 00:00 BJT
+
+- 预检 18 账号；最新 id 高于上一轮（20:00 BJT 2026-12-11）watermark 且本轮已拉时间线：BeatSaber、nathie、Dilmerv。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、ARealityEvent、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
+- BeatSaber most_recent 2131345717931184204 → 2131416619960152330。since_id 后共 3 条：回复 @codethewulf 2 条（2131416619960152330、2131392107977802070），转发 @codethewulf 2131144228864753841 1 条（2131392135811215836），无原创，入库 0。
+- nathie most_recent 2131197938693026055 → 2131403686400360789。since_id 后原创 1 条：2131403686400360789（2026-12-11T15:00:13.000Z）“I might have taken my love for Bioshock a little too far.”，视频为 Bioshock 实体雕像/收藏展示，非 XR，丢弃。入库 0。
+- Dilmerv most_recent 2131257742518284636 → 2131419274761670951。since_id 后共 4 条。原创 1 条：2131419274761670951（2026-12-11T16:02:09.000Z）“📣 It’s almost time! 🏆🚀”，Meta VR Start Developer Competition 2026 获奖公布直播预告，Meta VR Glasses / Quest 开发者竞赛，初筛留下。会话内无自回复。edit_history 仅自身，无作者编辑。t.co 换成 https://www.youtube.com/live/1fAgPmChcwY。其余为转发 2 条（2131417508838342968 转发 @tevfikufuk、2131399007041892781 转发自己的 2131215398972649980）和回复 @iamabdull_h 1 条（2131398818424098904），不收。
+- **official 100 不变**，lastBuildDate 仍为 Fri, 11 Dec 2026 12:05:48 GMT。
+- **media-kol 100→100（+1/−1 cap）：** Dilmerv Meta VR Start Developer Competition 2026 获奖公布直播预告 2131419274761670951。丢掉最旧 1 条：Dilmerv 2124883095727767763 “I’m working on two exciting things this week!”。lastBuildDate 更新为 Fri, 11 Dec 2026 16:08:21 GMT。
+- top guid 抽查：official 现为 pimaxofficial 2131301231654023438 / MetaVRDevs 2131155638806028411 / MetaVR_Official 2131080290139529641；media-kol 现为 Dilmerv 2131419274761670951 / Dilmerv 2131215398972649980 / SadlyItsBradley 2131170549414105256。
+- 上一有变更档：2026-12-11 20:00 BJT official +1（44249e0）。
+
+## 上一轮有记录：2026-12-11 20:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（16:00 BJT 2026-12-11）watermark 且本轮已拉时间线：pimaxofficial、BeatSaber。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、Play_for_dream、magicleap、VRChat、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - pimaxofficial most_recent 2130978642239115310 → 2131301231654023438。since_id 后原创 1 条：2131301231654023438（2026-12-11T08:13:05.000Z）“Field of view has two numbers.”，Pimax Explained #02 讲 Crystal Super Ultrawide 光学引擎 140° 视场与 50 PPD，XR 头显技术，初筛留下。会话内回复 2 条均来自他人（@sturae229、@NoynSuNilz），无自回复。edit_history 仅自身，无作者编辑。附图 t.co 换成 /photo/1。
@@ -25,7 +36,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 - top guid 抽查：official 现为 pimaxofficial 2131301231654023438 / MetaVRDevs 2131155638806028411 / MetaVR_Official 2131080290139529641；media-kol 现为 Dilmerv 2131215398972649980 / SadlyItsBradley 2131170549414105256 / nathie 2131095107474510323。
 - 上一有变更档：2026-12-11 12:00 BJT media-kol +1（a68e05f）。16:00 BJT 2026-12-11 无变化，未提交。
 
-## 上一轮有记录：2026-12-11 12:00 BJT
+## 更早有记录：2026-12-11 12:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（08:00 BJT 2026-12-11）watermark 且本轮已拉时间线：getVITURE、nathie、Dilmerv。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - getVITURE most_recent 2131122214758207567 → 2131213595497447525。该最新 id 是转发 @thegameawards 的 Best Action Game / Phantom Blade Zero，纯转发不收；since_id 后无其他帖，入库 0。
@@ -36,7 +47,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 - top guid 抽查：official 现为 MetaVRDevs 2131155638806028411 / MetaVR_Official 2131080290139529641 / VRChat 2131071784569213380；media-kol 现为 Dilmerv 2131215398972649980 / SadlyItsBradley 2131170549414105256 / nathie 2131095107474510323。
 - 上一有变更档：2026-12-11 08:00 BJT official +3、media-kol +4（826cfe6）。
 
-## 更早有记录：2026-12-11 08:00 BJT
+## 再早有记录：2026-12-11 08:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-11）watermark 且本轮已拉时间线：MetaVR_Official、getVITURE、MetaVRDevs、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、magicleap、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
 - MetaVR_Official most_recent 2129003242264891708 → 2131080290139529641。since_id 后原创 1 条：2131080290139529641（2026-12-10T17:35:09.000Z）“AMC+ is now on Meta Quest!”，AMC+ 登陆 Meta Quest，Meta Quest 应用内容，初筛留下。会话内无自回复。edit_history 仅自身，无作者编辑。bit.ly 换成 meta.com 真实地址，附图换成 /photo/1。
@@ -60,7 +71,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 | 旧规范「每 30 分钟」 | **已废止** |
 | 省 token | 见 `scripts/cheap_check_plan.md` |
 
-下一例行节点（北京时间）：2026-12-12 **00:00**。
+下一例行节点（北京时间）：2026-12-12 **08:00**。
 
 ## 待办
 
