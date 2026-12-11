@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-10 20:03 PST（例行 12:00 BJT 2026-12-11）。
+最后在本文件手工更新：2026-12-11 04:06 PST（例行 20:00 BJT 2026-12-11）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 11 Dec 2026 00:06:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Fri, 11 Dec 2026 12:05:48 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Fri, 11 Dec 2026 04:02:26 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,7 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-11 12:00 BJT
+## 本轮：2026-12-11 20:00 BJT
+
+- 预检 18 账号；最新 id 高于上一轮（16:00 BJT 2026-12-11）watermark 且本轮已拉时间线：pimaxofficial、BeatSaber。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、Play_for_dream、magicleap、VRChat、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
+- pimaxofficial most_recent 2130978642239115310 → 2131301231654023438。since_id 后原创 1 条：2131301231654023438（2026-12-11T08:13:05.000Z）“Field of view has two numbers.”，Pimax Explained #02 讲 Crystal Super Ultrawide 光学引擎 140° 视场与 50 PPD，XR 头显技术，初筛留下。会话内回复 2 条均来自他人（@sturae229、@NoynSuNilz），无自回复。edit_history 仅自身，无作者编辑。附图 t.co 换成 /photo/1。
+- BeatSaber most_recent 2131025727214526651 → 2131345717931184204。该最新 id 是转发 @OneNarwall 的 Nu metal 曲包帖，纯转发不收；exclude=replies,retweets 后 result_count 0，入库 0。
+- **official 100→100（+1/−1 cap）：** pimaxofficial Pimax Explained #02 视场角 2131301231654023438。丢掉最旧 1 条：XREAL_Global 2125487936162676954 “A better view shouldn’t mean taking your eyes off the patient.”。lastBuildDate 更新为 Fri, 11 Dec 2026 12:05:48 GMT。
+- **media-kol 100 不变**，lastBuildDate 仍为 Fri, 11 Dec 2026 04:02:26 GMT。
+- top guid 抽查：official 现为 pimaxofficial 2131301231654023438 / MetaVRDevs 2131155638806028411 / MetaVR_Official 2131080290139529641；media-kol 现为 Dilmerv 2131215398972649980 / SadlyItsBradley 2131170549414105256 / nathie 2131095107474510323。
+- 上一有变更档：2026-12-11 12:00 BJT media-kol +1（a68e05f）。16:00 BJT 2026-12-11 无变化，未提交。
+
+## 上一轮有记录：2026-12-11 12:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（08:00 BJT 2026-12-11）watermark 且本轮已拉时间线：getVITURE、nathie、Dilmerv。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - getVITURE most_recent 2131122214758207567 → 2131213595497447525。该最新 id 是转发 @thegameawards 的 Best Action Game / Phantom Blade Zero，纯转发不收；since_id 后无其他帖，入库 0。
@@ -26,7 +36,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 - top guid 抽查：official 现为 MetaVRDevs 2131155638806028411 / MetaVR_Official 2131080290139529641 / VRChat 2131071784569213380；media-kol 现为 Dilmerv 2131215398972649980 / SadlyItsBradley 2131170549414105256 / nathie 2131095107474510323。
 - 上一有变更档：2026-12-11 08:00 BJT official +3、media-kol +4（826cfe6）。
 
-## 上一轮有记录：2026-12-11 08:00 BJT
+## 更早有记录：2026-12-11 08:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-11）watermark 且本轮已拉时间线：MetaVR_Official、getVITURE、MetaVRDevs、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、magicleap、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
 - MetaVR_Official most_recent 2129003242264891708 → 2131080290139529641。since_id 后原创 1 条：2131080290139529641（2026-12-10T17:35:09.000Z）“AMC+ is now on Meta Quest!”，AMC+ 登陆 Meta Quest，Meta Quest 应用内容，初筛留下。会话内无自回复。edit_history 仅自身，无作者编辑。bit.ly 换成 meta.com 真实地址，附图换成 /photo/1。
@@ -41,20 +51,6 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 - top guid 抽查：official 现为 MetaVRDevs 2131155638806028411 / MetaVR_Official 2131080290139529641 / VRChat 2131071784569213380；media-kol 现为 SadlyItsBradley 2131170549414105256 / nathie 2131095107474510323 / SadlyItsBradley 2131084552219095302。
 - 上一有变更档：2026-12-11 00:00 BJT official +4（fc5b501）。
 
-## 更早有记录：2026-12-11 00:00 BJT
-
-- 预检 18 账号；最新 id 高于上一轮（20:00 BJT 2026-12-10）watermark 且本轮已拉时间线：RokidGlobal、getVITURE、VRChat、BeatSaber、nathie、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、pimaxofficial、Play_for_dream、magicleap、ARealityEvent、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
-- RokidGlobal most_recent 2130866009859088858 → 2131041252187525520。since_id 后原创 1 条：2131041252187525520（2026-12-10T15:00:02.000Z）“Gift the future. 🎁”，Rokid glasses 节日季最高 60% 折扣至 12 月 23 日，XR 眼镜促销，初筛留下。edit_history 仅自身，无作者编辑。t.co 换成 global.rokid.com 真实地址，附图换成 /photo/1。
-- getVITURE most_recent 2130420603056492926 → 2131054697461039227。该最新 id 是回复 @TheChrissyHQ（仅动图），不收。since_id 后共 5 条：原创 1 条 2131026151262900290（2026-12-10T14:00:01.000Z）“Upgrade your Kiroshis, choom!”，VITURE Luma Cyber Ultra × Cyberpunk: Edgerunners 2 Collector's Edition 开售、$599，XR/AR 眼镜产品，初筛留下；其自回复 2131028471098864023（收藏套装内容）合成进该条。其余 3 条均为回复别人（2131054697461039227 回复 @TheChrissyHQ、2131054475586474046 回复 @CapsLockKeyon、2131053906067128736 回复 @CobeagaJavier），不收。edit_history 仅自身。链接 t.co 换成 cyberpunk.viture.com，视频换成 /video/1，自回复附图换成 /photo/1。
-- VRChat most_recent 2130709647862423571 → 2131035189400723708。since_id 后原创 1 条：2131035189400723708（2026-12-10T14:35:56.000Z）“Get your free Santa Hat Accessory in VRChat!”，VRChat 免费圣诞帽配饰至 12 月 30 日，VRChat 应用内容，初筛留下。edit_history 仅自身。视频 t.co 换成 /video/1。
-- BeatSaber most_recent 2130993009495875908 → 2131025727214526651。since_id 后原创 1 条：2131025727214526651（2026-12-10T13:58:20.000Z）“The music video for Duality features dozens of Slipknot fans destroying the house around them.”，借 Slipknot MV 提醒玩 Rock Mixtape 2: Heavy Hitters 时注意周围环境，Beat Saber 曲包内容，初筛留下。edit_history 仅自身。视频 t.co 换成 /video/1。
-- nathie most_recent 2130812799790247973 → 2131039465074499798。该最新 id 是回复 @izadi_shahram “Lets go!”，回复别人不收；since_id 后无其他帖。
-- SadlyItsBradley most_recent 2130904128800862438 → 2131024710997770579。该最新 id 是回复 @GlitchyMagic_ “It’s getting close”（在头显 SLAM × LiDAR 帖会话内），回复别人不收；since_id 后无其他帖。
-- **official 100→100（+4/−4 cap）：** RokidGlobal 节日季 Rokid glasses 折扣 2131041252187525520；VRChat 免费圣诞帽配饰 2131035189400723708；getVITURE Luma Cyber Ultra × Cyberpunk Edgerunners 2 收藏版 2131026151262900290（合成自回复 2131028471098864023）；BeatSaber Duality MV / Rock Mixtape 2 2131025727214526651。丢掉最旧 4 条：getVITURE 2125286785030947309 “Vice City, but private. 🌴”；XREAL_Global 2125182442470531128 “For Nikk, "what if?" is a reason to start building.”；XREAL_Global 2125130454999146957 “New York got hands-on with XREAL AURA. 🗽”；VRChat 2125008814835446137 “Bigscreen has a Black Friday sale!”。
-- **media-kol 100 不变**，lastBuildDate 仍为 Thu, 10 Dec 2026 04:10:40 GMT。
-- top guid 抽查：official 现为 RokidGlobal 2131041252187525520 / VRChat 2131035189400723708 / getVITURE 2131026151262900290；media-kol 现为 SadlyItsBradley 2130872843898667290 / Dilmerv 2130780236879163584 / SadlyItsBradley 2130756065830596821。
-- 上一有变更档：2026-12-10 20:00 BJT official +2（c5fc23d）。
-
 ## 定时更新
 
 | 项 | 状态 |
@@ -64,7 +60,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 | 旧规范「每 30 分钟」 | **已废止** |
 | 省 token | 见 `scripts/cheap_check_plan.md` |
 
-下一例行节点（北京时间）：2026-12-11 **16:00**。
+下一例行节点（北京时间）：2026-12-12 **00:00**。
 
 ## 待办
 
