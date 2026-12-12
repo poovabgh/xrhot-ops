@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-11 16:14 PST（例行 08:00 BJT 2026-12-12）。
+最后在本文件手工更新：2026-12-11 20:06 PST（例行 12:00 BJT 2026-12-12）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sat, 12 Dec 2026 00:14:05 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Sat, 12 Dec 2026 04:06:01 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Sat, 12 Dec 2026 00:14:05 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,7 +15,19 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-12 08:00 BJT
+## 本轮：2026-12-12 12:00 BJT
+
+- 预检 18 账号；最新 id 高于上一轮（08:00 BJT 2026-12-12）watermark 且本轮已拉时间线：MetaVRDevs、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
+- MetaVRDevs most_recent 2131492118912958873 → 2131547347666755845。since_id 后原创串帖 1 条：根帖 2131547340578459723（2026-12-12T00:31:02.000Z）“🏆 The Meta VR Start Developer Competition 2026 winners are in!”，Meta VR Start Developer Competition 2026 获奖名单，XR 开发者竞赛/活动，初筛留下。自回复 2/ 2131547342482669773、3/ 2131547344244244493、4/ 2131547346081321090、5/ 2131547347666755845 合成进该条。五条 edit_history 仅自身，无作者编辑。bit.ly 换成 developers.meta.com 与 devpost.com 真实地址；根帖视频换成 /video/1。
+- nathie most_recent 2131511410446549284 → 2131559993304293824。该最新 id 是回复 @HNNightmares（“Yes please!!!”），回复别人不收。since_id 后无新原创（exclude 结果仅已判定的 Bioshock 非 XR 帖及其自回复，以及已合成的 HoloLens 自回复），入库 0。
+- Dilmerv most_recent 2131536288218268007 → 2131573835866788240。since_id 后共 4 条：回复别人 3 条（2131573835866788240 回复 @IshiyamaTokina、2131543894349304124 回复 @dannyaroslavski、2131543790687047981 回复 @Aidan_Wolf），转发 @MetaforDevs 1 条（2131562048425255171，Meta VR Start Developer Competition 2026 winners），无原创，入库 0。
+- SadlyItsBradley most_recent 2131174758461079988 → 2131543854197490003。该最新 id 是转发 @Yeove_ 回复他的 Blender VR 视口帖，纯转发不收；exclude=replies,retweets 后 result_count 0，入库 0。
+- **official 100→100（+1/−1 cap）：** MetaVRDevs Meta VR Start Developer Competition 2026 获奖名单 2131547340578459723（合成自回复 2/–5/）。丢掉最旧 1 条：MetaVR_Official 2125674090594029966 “Courtside seats that fit in your carry on.”。lastBuildDate 更新为 Sat, 12 Dec 2026 04:06:01 GMT。
+- **media-kol 100 不变**，lastBuildDate 仍为 Sat, 12 Dec 2026 00:14:05 GMT。
+- top guid 抽查：official 现为 MetaVRDevs 2131547340578459723 / VRChat 2131535754262388739 / MetaVR_Official 2131502459042574712；media-kol 现为 Dilmerv 2131486734743400515 / Dilmerv 2131470544415637834 / Dilmerv 2131419274761670951。
+- 上一有变更档：2026-12-12 08:00 BJT official +9、media-kol +2（01d79f4）。
+
+## 上一轮有记录：2026-12-12 08:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-12）watermark 且本轮已拉时间线：MetaVR_Official、MetaVRDevs、getVITURE、VRChat、BeatSaber、nathie、Dilmerv。equal-watermark 跳过：PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、magicleap、ARealityEvent、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - MetaVR_Official most_recent 2131080290139529641 → 2131502459042574712。since_id 后原创 1 条：2131502459042574712（2026-12-11T21:32:42.000Z）“HBO Max is now on Meta Quest! 🍿”，HBO Max 登陆 Meta Quest，XR 应用内容，初筛留下。会话内回复均来自他人，无自回复。edit_history 仅自身。附图 t.co 换成 /photo/1。
@@ -86,7 +98,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 | 旧规范「每 30 分钟」 | **已废止** |
 | 省 token | 见 `scripts/cheap_check_plan.md` |
 
-下一例行节点（北京时间）：2026-12-12 **12:00**。
+下一例行节点（北京时间）：2026-12-12 **16:00**。
 
 ## 待办
 
