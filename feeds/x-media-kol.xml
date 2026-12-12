@@ -4,8 +4,44 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Fri, 11 Dec 2026 16:08:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:14:05 GMT</lastBuildDate>
     
+    <item>
+      <title>Who would’ve thought I’d be doing the winner announcement for the Meta VR Start Developer Competition alongside someone</title>
+      <link>https://x.com/Dilmerv/status/2131486734743400515</link>
+      <guid isPermaLink="false">2131486734743400515</guid>
+      <pubDate>Fri, 11 Dec 2026 20:30:13 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Who would’ve thought I’d be doing the winner announcement for the Meta VR Start Developer Competition alongside someone I’ve admired for years, @ValemVR (Quentin), who has helped educate so many VR/MR developers around the world! 🤯
+
+Quentin and I worked together on this announcement with an incredible production team at Meta, and honestly, it was such an amazing experience!
+
+But what makes me even more excited is seeing what this developer community has accomplished.
+
+To all the winners, runners-up, and every single developer who participated, THANK YOU! Thank you for all your hard work, creativity, and for bringing your ideas to life.
+
+I’m incredibly proud of this community, and I can’t wait to play more of your games and apps and see what you bring to Meta VR Glasses and Quest! 🚀🕶️ https://x.com/Dilmerv/status/2131486734743400515/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>What an incredible way to wrap up the Meta VR Start Developer Competition 2026! 🏆🚀</title>
+      <link>https://x.com/Dilmerv/status/2131470544415637834</link>
+      <guid isPermaLink="false">2131470544415637834</guid>
+      <pubDate>Fri, 11 Dec 2026 19:25:53 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[What an incredible way to wrap up the Meta VR Start Developer Competition 2026! 🏆🚀
+
+To all the winners, runners-up, and every single developer who participated, THANK YOU!
+
+Honestly, I’m blown away by the amount of talent, creativity, and innovation this community has shown across gaming, entertainment, and productivity.
+
+Seeing so many incredible ideas come to life for Meta VR Glasses and Quest has been such an inspiring experience.
+
+You should ALL be incredibly proud of what you’ve accomplished, regardless of the results!
+
+I’m so proud to be part of this community, and I can’t wait to see where you take these projects next!
+
+Thank you for all your hard work and for continuing to push what’s possible with VR/MR! 🙌❤️ https://x.com/Dilmerv/status/2131470544415637834/video/1]]></content:encoded>
+    </item>
     <item>
       <title>📣 It’s almost time! 🏆🚀</title>
       <link>https://x.com/Dilmerv/status/2131419274761670951</link>
@@ -1487,46 +1523,6 @@ https://x.com/SadlyItsBradley/status/2125173193891856768/photo/1
 
 The deed is done
 https://x.com/SadlyItsBradley/status/2125329975624773897/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>XR devs, super excited to share a new guide I wrote on how to get started with Meta VR Glasses development in Unity! 🚀🕶️</title>
-      <link>https://x.com/Dilmerv/status/2125010915313827884</link>
-      <guid isPermaLink="false">2125010915313827884</guid>
-      <pubDate>Mon, 23 Nov 2026 23:37:37 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[XR devs, super excited to share a new guide I wrote on how to get started with Meta VR Glasses development in Unity! 🚀🕶️
-
-📖 Read the full guide here: https://developers.meta.com/vr/blog/start-building-for-meta-vr-glasses-with-dilmer-valecillos
-
-I put together a simple coffee cup experience to showcase how you can build and test hands-first and gaze interactions using the latest developer tools.
-
-Here’s a breakdown of what I cover:
-
-- Setting up your Unity project for Meta VR Glasses.
-- Building hand and gaze interactions with Meta XR SDKs & Building Blocks.
-- Designing intuitive interactions, menus, and visual feedback.
-- Using Muse Code to extend the experience with AI agents while keeping everything editable in Unity.
-- Testing and iterating with Meta XR Simulator and FoV simulation before validating on the actual hardware.
-
-One thing I love about building small prototypes like this is that you can really focus on what makes an interaction feel natural before applying it to an entire game or app.
-
-I’ve also included sample code, project files, and video walkthroughs so you can follow along and start experimenting on your own!
-
-💡Super curious, what are you already prototyping for Meta VR Glasses?
-https://x.com/Dilmerv/status/2125010915313827884/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>Turning ANY desktop surface into a “Spatial Darkroom”</title>
-      <link>https://x.com/SadlyItsBradley/status/2124960075135779074</link>
-      <guid isPermaLink="false">2124960075135779074</guid>
-      <pubDate>Mon, 23 Nov 2026 20:15:36 GMT</pubDate>
-      <dc:creator>SadlyItsBradley</dc:creator>
-      <content:encoded><![CDATA[Turning ANY desktop surface into a “Spatial Darkroom”
-
-Decodes RAW Canon Dual Fisheye files, auto dewarps them, AND shows them in a realtime spatial/immersive preview for quick and easy color grading/exports
-
-All of this runs entirely on headset
-https://x.com/SadlyItsBradley/status/2124960075135779074/video/1]]></content:encoded>
     </item>
 
 

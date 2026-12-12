@@ -4,7 +4,184 @@
     <title>X · XR 官方账号</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>MetaVR_Official / PICOXR / htcvive / BigscreenVR / XREAL_Global / RokidGlobal / getVITURE / pimaxofficial / Play_for_dream / PICOXR_Dev / MetaVRDevs / magicleap / VRChat / BeatSaber 的帖子</description>
-    <lastBuildDate>Fri, 11 Dec 2026 12:05:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:14:05 GMT</lastBuildDate>
+    <item>
+      <title>Reminder: you can watch free Hatsune Miku performances on VRChat in 15 minutes! #HatsuneMikuYOZORA</title>
+      <link>https://x.com/VRChat/status/2131535754262388739</link>
+      <guid isPermaLink="false">2131535754262388739</guid>
+      <pubDate>Fri, 11 Dec 2026 23:45:00 GMT</pubDate>
+      <dc:creator>VRChat</dc:creator>
+      <content:encoded><![CDATA[Reminder: you can watch free Hatsune Miku performances on VRChat in 15 minutes! #HatsuneMikuYOZORA
+
+To join for free, search Worlds for “HATSUNE MIKU YOZORA PROGRAM 2026” in VRChat. Open the world and select Join on an instance at 4pm PT today!
+
+There will be multiple performances, check this site for additional times: https://www.discovervr.chat/miku/playback/
+https://x.com/VRChat/status/2131535754262388739/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>HBO Max is now on Meta Quest! 🍿</title>
+      <link>https://x.com/MetaVR_Official/status/2131502459042574712</link>
+      <guid isPermaLink="false">2131502459042574712</guid>
+      <pubDate>Fri, 11 Dec 2026 21:32:42 GMT</pubDate>
+      <dc:creator>MetaVR_Official</dc:creator>
+      <content:encoded><![CDATA[HBO Max is now on Meta Quest! 🍿
+
+Download the app from the Meta Quest Store, sign in, and press play.
+
+HBO Max subscription required. Titles vary by region. #MetaQuest #HBOMax https://x.com/MetaVR_Official/status/2131502459042574712/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>December VR updates 🎁</title>
+      <link>https://x.com/MetaVRDevs/status/2131491711713231200</link>
+      <guid isPermaLink="false">2131491711713231200</guid>
+      <pubDate>Fri, 11 Dec 2026 20:49:59 GMT</pubDate>
+      <dc:creator>MetaVRDevs</dc:creator>
+      <content:encoded><![CDATA[December VR updates 🎁
+
+Now developers can get a leaderboard’s total entry count without fetching every page. And if you’re building in Unity, the latest SDKs also enable you to test more hand gestures and retry room discovery if the first request stalls.
+
+Read the highlights in the thread below. 🧵 See the release notes 👉  https://developers.meta.com/vr/release-notes/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=releasenotes
+
+#MetaVR #MetaVRGlasses #VRDev
+
+2/ Platform SDK 🏆
+
+The leaderboard response summary now includes the total entry count. If your game shows players how many entries are on the board, you can read the count directly instead of fetching page after page.
+
+See the Platform SDK notes 👉 https://developers.meta.com/vr/downloads/package/meta-xr-platform-sdk/210.0/?view=full_width&utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=releasenotes
+
+3/ Meta XR Operator 🤖
+
+If you use a coding agent to test your Unity app, Meta XR Operator now supports hand microgestures and customizable hand gestures. You can include those inputs when the agent checks how your running app responds.
+
+See the Core SDK notes 👉  https://developers.meta.com/vr/downloads/package/meta-xr-core-sdk/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=releasenotes
+
+4/ Interaction SDK 👋
+
+The Locomotion Tunneling Effect narrows the player's view during movement. In Interaction SDK v210, it skips redundant rendering where the vignette fully covers the scene, so the GPU does less work on parts of the frame the player can't see. You can opt out to keep the previous behavior.
+
+See the Interaction SDK notes 👉 https://developers.meta.com/vr/downloads/package/meta-xr-interaction-sdk-ovr-integration/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=releasenotes
+
+5/ MR Utility Kit 🧰
+
+When room discovery stalls, MR Utility Kit v210 now returns a failure after five seconds rather than leaving the request hanging. Your Unity app can then retry or tell players what happened.
+
+See the MR Utility Kit notes 👉 https://developers.meta.com/vr/downloads/package/meta-xr-mr-utility-kit-upm/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=releasenotes]]></content:encoded>
+    </item>
+    <item>
+      <title>The official Cyberpunk: @edgerunners 2 XR/AR glasses, unboxed. ⚡</title>
+      <link>https://x.com/getVITURE/status/2131486438760018228</link>
+      <guid isPermaLink="false">2131486438760018228</guid>
+      <pubDate>Fri, 11 Dec 2026 20:29:02 GMT</pubDate>
+      <dc:creator>getVITURE</dc:creator>
+      <content:encoded><![CDATA[The official Cyberpunk: @edgerunners 2 XR/AR glasses, unboxed. ⚡
+
+VITURE x @CyberpunkGame Drop 02 is here 👉 https://cyberpunk.viture.com
+
+Luma Cyber Ultra, designed with CD PROJEKT RED. Our first with built-in 6DoF, optimized for Dolby Atmos.
+
+6DoF. 3DoF. Smooth Follow. 0DoF.
+Switch on the fly, anytime, anywhere.
+
+Chrome up, Edgerunner. ⚡
+
+™© 2026 CD PROJEKT RED S.A. https://x.com/getVITURE/status/2131486438760018228/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>AI continues to be a hotly debated topic around VRChat.</title>
+      <link>https://x.com/VRChat/status/2131469064165818369</link>
+      <guid isPermaLink="false">2131469064165818369</guid>
+      <pubDate>Fri, 11 Dec 2026 19:20:00 GMT</pubDate>
+      <dc:creator>VRChat</dc:creator>
+      <content:encoded><![CDATA[AI continues to be a hotly debated topic around VRChat.
+
+Some creators use AI in their content, but our policy is that all art made by or for VRChat is human-made.
+
+- When we contract external artists to make art for us, we prohibit them from using generative AI.
+- The bbno$ artwork was commissioned under that same contract. We’ve attached the exact language.
+- We start from a place of trust with the people we hire. Our internal artists often work side by side with external artists for weeks to create what you see in VRChat. If we find that trust has been breached, we will take immediate action. Please understand that we will never publicly disclose those actions, to protect the people involved.
+
+We don’t ban AI across every department. The watermark on yesterday’s artwork appeared because our marketing team used ChatGPT to remove the background for a promotional asset. 
+
+bbno$ has been direct with us about AI and what it means for artists. Artists should be paid to make art. The show is still on, and the world and the stage are human-made.
+
+You’ve asked us for a long time to be clearer about AI in VRChat. These are our first steps, starting today:
+
+- We are suspending generative AI avatars from the Avatar Marketplace. Last month we added a minimum quality bar for Marketplace avatars, but it didn’t do enough to protect human artists from low-effort AI listings. We’re working on ways to detect AI-generated avatars during review. It won’t be perfect at first, and we’ll keep improving it.
+- We’re adding AI usage labels and disclosure for worlds, so you know when and how AI was used to make a world. We’ve been working on it for a few weeks and will ship an update today.
+
+Here’s what will never change:
+- VRChat is a place for self-expression. When people use tools to express themselves, we support them.
+- We want artists to be able to earn a living here. When technology undercuts people’s ability to create and get paid for it, we’ll step in to protect them.
+
+Both decisions try to balance those beliefs. This is where we’ve landed for now, but our position will continue to evolve as the world changes.
+https://x.com/VRChat/status/2131469064165818369/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>THE BLADE WINS. THE BEAST AWAKENS. ⚔️</title>
+      <link>https://x.com/getVITURE/status/2131468560295743680</link>
+      <guid isPermaLink="false">2131468560295743680</guid>
+      <pubDate>Fri, 11 Dec 2026 19:18:00 GMT</pubDate>
+      <dc:creator>getVITURE</dc:creator>
+      <content:encoded><![CDATA[THE BLADE WINS. THE BEAST AWAKENS. ⚔️
+
+Congrats to @pbzero_official on Best Action Game at @thegameawards 2026!
+
+Now step inside the world that won. Phantom Beast XR/AR glasses put 174 inches of it right in front of your eyes.
+
+Unsheathe yours 👉 https://viture.com/phantombeast https://x.com/getVITURE/status/2131468560295743680/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Thanks for building with us at @droidconLondon 2026!</title>
+      <link>https://x.com/MetaVRDevs/status/2131459255769387444</link>
+      <guid isPermaLink="false">2131459255769387444</guid>
+      <pubDate>Fri, 11 Dec 2026 18:41:01 GMT</pubDate>
+      <dc:creator>MetaVRDevs</dc:creator>
+      <content:encoded><![CDATA[Thanks for building with us at @droidconLondon 2026!
+
+In our hands-on workshop, developers worked through building an Android app with a coding agent, then using the Meta VR CLI to get it running in Meta Spatial Simulator or on Meta Quest.
+
+At the booth, we showed how a prompt to a coding agent can add spatial features to an Android app.  Our technical talk also looked at what changes when you're designing an app's layout and input for Meta VR.
+
+Want to bring your own app to VR? Start with the tools and guidance below 👇
+
+📱 Android app porting guide: Adapt your existing app for Meta VR. |
+https://developers.meta.com/vr/documentation/android-apps/port-an-existing-app/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=droidcon
+🛠️ Meta VR CLI: Deploy apps from your terminal or coding agent. | https://developers.meta.com/vr/essentials/metavr-overview/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=droidcon
+🪟 Meta VR Layout SDK: Add spatial windows to your Android app. | https://developers.meta.com/vr/documentation/android-apps/meta-vr-layout-sdk/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=droidcon
+👀 Look and Pinch: Prepare your UI for gaze targeting and pinch selection. | https://developers.meta.com/vr/documentation/android-apps/gaze-and-hands/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=droidcon
+💻 Meta Spatial Simulator: Test Android panel apps on your desktop. | https://developers.meta.com/vr/documentation/android-apps/spatial-sim-overview/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=droidcon
+
+#droidConLondon26 #MetaVRGlasses #Android #VR https://x.com/MetaVRDevs/status/2131459255769387444/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>How To Build A Stage for the Heaviest Songs in Beat Saber</title>
+      <link>https://x.com/BeatSaber/status/2131456543983841503</link>
+      <guid isPermaLink="false">2131456543983841503</guid>
+      <pubDate>Fri, 11 Dec 2026 18:30:15 GMT</pubDate>
+      <dc:creator>BeatSaber</dc:creator>
+      <content:encoded><![CDATA[How To Build A Stage for the Heaviest Songs in Beat Saber 
+— ⛪ Gothic Cathedral Vibes for the Drama
+— 📱 Cellphones and Flashlights for an Audience
+— ⚡ Glitch Effects for Added Chaotic Flair
+— 💀💀 GIANT SKULL 💀💀
+
+What's your favorite detail? https://x.com/BeatSaber/status/2131456543983841503/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Meet the Next Big Leap at CES 2027. 👀</title>
+      <link>https://x.com/getVITURE/status/2131433373210120352</link>
+      <guid isPermaLink="false">2131433373210120352</guid>
+      <pubDate>Fri, 11 Dec 2026 16:58:10 GMT</pubDate>
+      <dc:creator>getVITURE</dc:creator>
+      <content:encoded><![CDATA[Meet the Next Big Leap at CES 2027. 👀
+
+Be the first to see it. Las Vegas, Jan 6-9.
+📍 LVCC Central Hall · Booth 23246
+
+What do you want from the next big leap? Join the vote and tell us for a chance to win it 👇
+https://viture.us/TheNextBigLeap https://x.com/getVITURE/status/2131433373210120352/photo/1]]></content:encoded>
+    </item>
     <item>
       <title>Field of view has two numbers.</title>
       <link>https://x.com/pimaxofficial/status/2131301231654023438</link>
@@ -1393,146 +1570,6 @@ Watch the YouTube video here: https://www.youtube.com/watch?v=afBVKFlJlco]]></co
       <dc:creator>MetaVR_Official</dc:creator>
       <content:encoded><![CDATA[Courtside seats that fit in your carry on. Coming Spring 2027. Sign up for updates https://www.meta.com/vr-glasses/
 https://x.com/MetaVR_Official/status/2125674090594029966/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>💙 "Memory Marker" is @EkuGA_  thank-you note to Beat Saber.</title>
-      <link>https://x.com/BeatSaber/status/2125641068486041632</link>
-      <guid isPermaLink="false">2125641068486041632</guid>
-      <pubDate>Wed, 25 Nov 2026 17:21:37 GMT</pubDate>
-      <dc:creator>BeatSaber</dc:creator>
-      <content:encoded><![CDATA[💙 "Memory Marker" is @EkuGA_  thank-you note to Beat Saber.
-
-He got a VR headset for the game, made friends through the community and fell back in love with making music. This track is for every memory that leaves a mark.
-https://x.com/BeatSaber/status/2125641068486041632/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>Which classic game style would you try in VR first?</title>
-      <link>https://x.com/PICOXR/status/2125620683614892490</link>
-      <guid isPermaLink="false">2125620683614892490</guid>
-      <pubDate>Wed, 25 Nov 2026 16:00:37 GMT</pubDate>
-      <dc:creator>PICOXR</dc:creator>
-      <content:encoded><![CDATA[Which classic game style would you try in VR first?
-https://x.com/PICOXR/status/2125620683614892490/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>Pimax Play 2.0.5 is live.</title>
-      <link>https://x.com/pimaxofficial/status/2125605552701227050</link>
-      <guid isPermaLink="false">2125605552701227050</guid>
-      <pubDate>Wed, 25 Nov 2026 15:00:30 GMT</pubDate>
-      <dc:creator>pimaxofficial</dc:creator>
-      <content:encoded><![CDATA[Pimax Play 2.0.5 is live.
-
-We'd love to hear how it's working for you. Whether you have feedback or an idea, share it in the Pimax Play 2.0.5 section on OpenMR. We're gathering all your thoughts, and your experience helps other users too.
-👉https://forum.openmr.com/t/pimax-play-2-0-5/48555?u=vera_pi&utm_source=x&utm_medium=social&utm_campaign=play205
-https://x.com/pimaxofficial/status/2125605552701227050/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>The wait is over.</title>
-      <link>https://x.com/XREAL_Global/status/2125591084340261323</link>
-      <guid isPermaLink="false">2125591084340261323</guid>
-      <pubDate>Wed, 25 Nov 2026 14:03:00 GMT</pubDate>
-      <dc:creator>XREAL_Global</dc:creator>
-      <content:encoded><![CDATA[The wait is over. 11/27 is the day. XREAL AURA arrives for hands-on, in-person demos. 👓
-For the first time, you can step into Micro Center, pick up XREAL AURA, and explore spatial computing firsthand at our two launch locations: Austin and Santa Clara.
-Try it on. Unlock its productivity. Dive into immersive play. Experience spatial computing as it was engineered to be — up close, tangible, fully in your control.
-This is just the beginning. Starting mid-December, AURA will expand to 10+ additional Micro Center stores, and the spatial revolution is only gathering momentum.
-Be among the first to explore. Stay tuned. 😎
-#XREAL #AURA #AndroidXR #MicroCenter #Austin #SantaClara Android XR is a trademark of Google LLC.
-https://x.com/XREAL_Global/status/2125591084340261323/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>Less than one week left to enter!</title>
-      <link>https://x.com/getVITURE/status/2125590821437112463</link>
-      <guid isPermaLink="false">2125590821437112463</guid>
-      <pubDate>Wed, 25 Nov 2026 14:01:58 GMT</pubDate>
-      <dc:creator>getVITURE</dc:creator>
-      <content:encoded><![CDATA[Less than one week left to enter!
-https://x.com/getVITURE/status/2122721454538047499
-
-引用 @getVITURE：Every great fight needs the right gear. Yours just got an upgrade ⚔️
-VITURE x @mygamesir #PhantomBladeZero giveaway. 3 winners, zero boss fights required:
-
-🏆 Grand prize (1): the full loadout. VITURE Phantom Beast glasses + GameSir G7 Pro 8K PC Phantom Blade Zero Edition controller
-🎮 Runner-up (2): GameSir G7 Pro 8K PC Phantom Blade Zero Edition controller each
-
-How to enter:
-✅ Follow @getVITURE & @mygamesir
-🔁 Like + repost
-💬 Comment the weapon you'd wield in PBZ, and feel free to tag a friend who needs this upgrade
-💡 Enter on Instagram and Reddit too for more chances. Entries on @mygamesir's posts count as well
-
-⏰ Ends Dec 1, 11:59 PM PT
-🌍 Open worldwide
-Gear up for the hunt.
-https://x.com/getVITURE/status/2122721454538047499/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>Words you can walk around.</title>
-      <link>https://x.com/XREAL_Global/status/2125579410753679425</link>
-      <guid isPermaLink="false">2125579410753679425</guid>
-      <pubDate>Wed, 25 Nov 2026 13:16:37 GMT</pubDate>
-      <dc:creator>XREAL_Global</dc:creator>
-      <content:encoded><![CDATA[Words you can walk around.
-Inside his New York studio, artist and educator Zach Lieberman explores what happens when words move beyond the page and into the space around him with XREAL AURA.
-From daily sketches to spatial experiments, he reflects on creative curiosity, finding your own voice, and why “play is serious.”
-Watch the story.
-#XREAL #AURA #AndroidXR #ZachLieberman #CreativeCoding
-#XREAL #AURA #AndroidXR #ZachLieberman #CreativeCoding #SpatialComputing
-Android XR is a trademark of Google LLC.
-https://x.com/XREAL_Global/status/2125579410753679425/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>Already shipped an app? Bring it to PICO with your AI agent.</title>
-      <link>https://x.com/PICOXR_Dev/status/2125542244900032734</link>
-      <guid isPermaLink="false">2125542244900032734</guid>
-      <pubDate>Wed, 25 Nov 2026 10:48:56 GMT</pubDate>
-      <dc:creator>PICOXR_Dev</dc:creator>
-      <content:encoded><![CDATA[Already shipped an app? Bring it to PICO with your AI agent.
-PICO Space Program: Build with AI, with XR Bootcamp. No headset needed + a prize for the best app port.
-💰 $50K in prizes
-🤖 Free AI credits
-✈️ Top 20 fly to San Jose
-👉 https://pico-space-program.devpost.com/?utm_source=pico&utm_medium=social&utm_campaign=picospaceprogram26&utm_content=discord  #PICOSpaceProgram
-https://x.com/PICOXR_Dev/status/2125542244900032734/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>For Gabor, the creative process is as important as the finished work.</title>
-      <link>https://x.com/XREAL_Global/status/2125535085260853389</link>
-      <guid isPermaLink="false">2125535085260853389</guid>
-      <pubDate>Wed, 25 Nov 2026 10:20:29 GMT</pubDate>
-      <dc:creator>XREAL_Global</dc:creator>
-      <content:encoded><![CDATA[For Gabor, the creative process is as important as the finished work.
-
-With a background in architecture and a practice spanning painting, mosaics, stained glass, and sculpture, his work explores the relationship between form, light, and space.
-
-Now, with XREAL AURA, he's experimenting with new ways to visualize, test, and develop ideas in a spatial environment.
-
-Step into his creative process and discover A Bicycle for the Mind
-
-Real people. Real moments. XR, lived.
-
-#XREAL #AURA #AndroidXR
-
-Android XR is a trademark of Google LLC.
-https://x.com/XREAL_Global/status/2125535085260853389/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>Anime worlds, meet everyday life. ✨</title>
-      <link>https://x.com/XREAL_Global/status/2125520767677014018</link>
-      <guid isPermaLink="false">2125520767677014018</guid>
-      <pubDate>Wed, 25 Nov 2026 09:23:35 GMT</pubDate>
-      <dc:creator>XREAL_Global</dc:creator>
-      <content:encoded><![CDATA[Anime worlds, meet everyday life. ✨
-
-Gugenka CEO Masafumi Mikami has spent years bringing anime and XR together. With XREAL AURA, he explores 3D places, keeps sheet music in view, and sees how AI can help turn a 3D model into an app.
-See where his curiosity takes him.
-
-Real people. Real moments. XR, lived.
-
-#XREAL #AURA #AndroidXR
-
-Android XR is a trademark of Google LLC.
-https://x.com/XREAL_Global/status/2125520767677014018/video/1]]></content:encoded>
     </item>
 
 
