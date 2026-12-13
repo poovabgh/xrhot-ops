@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-12 16:05 PST（例行 08:00 BJT 2026-12-13）。
+最后在本文件手工更新：2026-12-13 08:03 PST（例行 00:00 BJT 2026-12-14）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sun, 13 Dec 2026 00:04:57 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sat, 12 Dec 2026 00:14:05 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Sun, 13 Dec 2026 16:03:33 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Sun, 13 Dec 2026 16:03:33 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-13 08:00 BJT
+## 本轮：2026-12-14 00:00 BJT
+
+- 预检 18 账号；最新 id 高于上一轮（20:00 BJT 2026-12-13）watermark 且本轮已拉时间线：RokidGlobal、nathie。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。（12:00、16:00、20:00 BJT 2026-12-13 三轮无内容变化，未提交，STATUS 未单独记录。）
+- RokidGlobal most_recent 2131041252187525520 → 2132128421249728830。since_id 2131041252187525520 后共 1 条，原创：2132128421249728830（2026-12-13T15:00:03.000Z）“🎄 Christmas Giveaway: Match & Win 1 of 3 Rokid AI Glasses Style 👓”，Rokid AI 眼镜圣诞抽奖，AI 眼镜产品，初筛留下。会话内无自回复。edit_history 仅自身，无作者编辑。附图 t.co 换成 /photo/1。
+- nathie most_recent 2131872699777728890 → 2132111252730130858。该最新 id 是对自己根帖 2132110824483275119 的自回复 “Source:”。since_id 2131095107474510323 后新原创 1 条：2132110824483275119（2026-12-13T13:50:07.000Z）“Came across this great comment on why VR still hasn’t gone mainstream. Do you agree?”，讨论 VR 为何尚未主流，VR 内容，初筛留下；自回复 2132111252730130858 的 Reddit 来源链接合成进该条。另有回复 @stspanho 1 条（2132108461311656179），回复别人不收。edit_history 仅自身，无作者编辑。附图换成 /photo/1；来源 t.co 换成 https://www.reddit.com/r/virtualreality/s/wNK3JHghM7。
+- **official 100→100（+1/−1 cap）：** RokidGlobal Christmas Giveaway Rokid AI Glasses Style 2132128421249728830。丢掉最旧 1 条：XREAL_Global 2125800881421697049 “A better view shouldn’t mean taking your eyes off the patient.”。lastBuildDate 更新为 Sun, 13 Dec 2026 16:03:33 GMT。
+- **media-kol 100→100（+1/−1 cap）：** nathie VR 尚未主流评论 2132110824483275119（合成自回复 Source 2132111252730130858）。丢掉最旧 1 条：SadlyItsBradley 2125173193891856768 “I’m recording a YouTube video for a new series that I’ve been envisioning for months”。lastBuildDate 更新为 Sun, 13 Dec 2026 16:03:33 GMT。
+- top guid 抽查：official 现为 RokidGlobal 2132128421249728830 / BeatSaber 2131828956982620399 / PICOXR_Dev 2131616171640430911；media-kol 现为 nathie 2132110824483275119 / Dilmerv 2131486734743400515 / Dilmerv 2131470544415637834。
+- 上一有变更档：2026-12-13 08:00 BJT official +1（02a0ef0）。
+
+## 上一轮有记录：2026-12-13 08:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-13）watermark 且本轮已拉时间线：BeatSaber、nathie、Dilmerv。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、ARealityEvent、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。（20:00 BJT 与 00:00 BJT 2026-12-13 两轮无内容变化，未提交，STATUS 未单独记录。）
 - BeatSaber most_recent 2131456543983841503 → 2131828956982620399。since_id 后原创 1 条：2131828956982620399（2026-12-12T19:10:05.000Z）“Our mappers are the true rockstars behind these heavy hitters! ⭐”，Beat Saber 谱面作者，VR 游戏内容，初筛留下。会话内回复均来自他人，无自回复。edit_history 仅自身，无作者编辑。三张附图的 t.co 按惯例换成 /photo/1。
@@ -118,7 +128,7 @@ curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media
 | 旧规范「每 30 分钟」 | **已废止** |
 | 省 token | 见 `scripts/cheap_check_plan.md` |
 
-下一例行节点（北京时间）：2026-12-13 **12:00**。
+下一例行节点（北京时间）：2026-12-14 **08:00**。
 
 ## 待办
 
