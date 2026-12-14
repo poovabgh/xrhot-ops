@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-13 08:03 PST（例行 00:00 BJT 2026-12-14）。
+最后在本文件手工更新：2026-12-13 16:09 PST（例行 08:00 BJT 2026-12-14）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sun, 13 Dec 2026 16:03:33 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sun, 13 Dec 2026 16:03:33 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Mon, 14 Dec 2026 00:08:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Mon, 14 Dec 2026 00:08:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,19 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-14 00:00 BJT
+## 本轮：2026-12-14 08:00 BJT
+
+- 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-14）watermark 且本轮已拉时间线：getVITURE、pimaxofficial、BeatSaber、nathie。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、Play_for_dream、magicleap、VRChat、ARealityEvent、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
+- getVITURE most_recent 2131928686819680326 → 2132197745649975536。该最新 id 是转发 @GameSpot（Cyberpunk 2077 $599），纯转发不收。since_id 2131486438760018228 后共 6 条：转发 3 条、回复别人 3 条，无原创，入库 0。
+- pimaxofficial most_recent 2131301231654023438 → 2132167828509708569。since_id 后原创 1 条：2132167828509708569（2026-12-13T17:36:38.000Z）“11 years of Pimax, and our biggest price drop yet.”，Pimax Dream Air / Crystal Super 降价，XR 设备价格，初筛留下。会话内回复均来自他人，无自回复。edit_history 仅自身，无作者编辑。YouTube t.co 换成 https://youtu.be/g8RrR4sijs8。
+- BeatSaber most_recent 2131828956982620399 → 2132164549340024988。since_id 后原创 1 条：2132164549340024988（2026-12-13T17:23:36.000Z）“Rock Mixtape 2 hits hard. So did its big brother, four years ago today. 🤘”，Beat Saber Rock Mixtape 音乐包，VR 游戏内容，初筛留下。会话内回复均来自他人，无自回复。edit_history 仅自身，无作者编辑。视频 t.co 换成 /video/1。
+- nathie most_recent 2132111252730130858 → 2132243351642788262。since_id 2132110824483275119 后共 5 条：新原创 1 条 2132243351642788262（2026-12-13T22:36:44.000Z）“Here's a first look at what it's like to step inside your favorite movies in VR using Astra 6.3.”，VR 内走进电影场景，VR 内容，初筛留下；回复别人 3 条不收；已合成的自回复 Source 2132111252730130858 跳过。会话内回复均来自他人，无自回复。edit_history 仅自身，无作者编辑。视频来自 @h4nkdog 原帖，t.co 按惯例换成 https://x.com/h4nkdog/status/2132187434460774697/video/1。
+- **official 100→100（+2/−2 cap）：** pimaxofficial 11 years price drop 2132167828509708569；BeatSaber Rock Mixtape 2132164549340024988。丢掉最旧 2 条：XREAL_Global 2125924529704771679 “Your room, meet your Blender scene. 🎨” / XREAL_Global 2125849255621636496 “Words you can walk around.”。lastBuildDate 更新为 Mon, 14 Dec 2026 00:08:46 GMT。
+- **media-kol 100→100（+1/−1 cap）：** nathie Astra 6.3 movies in VR 2132243351642788262。丢掉最旧 1 条：Dilmerv 2125247608570679721 “Awesome to see more detailed hand gestures with Meta Ray-Ban Displays.”。lastBuildDate 更新为 Mon, 14 Dec 2026 00:08:46 GMT。
+- top guid 抽查：official 现为 pimaxofficial 2132167828509708569 / BeatSaber 2132164549340024988 / RokidGlobal 2132128421249728830；media-kol 现为 nathie 2132243351642788262 / nathie 2132110824483275119 / Dilmerv 2131486734743400515。
+- 上一有变更档：2026-12-14 00:00 BJT official +1、media-kol +1（9eba77f）。
+
+## 上一轮有记录：2026-12-14 00:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（20:00 BJT 2026-12-13）watermark 且本轮已拉时间线：RokidGlobal、nathie。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。（12:00、16:00、20:00 BJT 2026-12-13 三轮无内容变化，未提交，STATUS 未单独记录。）
 - RokidGlobal most_recent 2131041252187525520 → 2132128421249728830。since_id 2131041252187525520 后共 1 条，原创：2132128421249728830（2026-12-13T15:00:03.000Z）“🎄 Christmas Giveaway: Match & Win 1 of 3 Rokid AI Glasses Style 👓”，Rokid AI 眼镜圣诞抽奖，AI 眼镜产品，初筛留下。会话内无自回复。edit_history 仅自身，无作者编辑。附图 t.co 换成 /photo/1。
