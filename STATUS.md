@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-13 16:09 PST（例行 08:00 BJT 2026-12-14）。
+最后在本文件手工更新：2026-12-14 00:06 PST（例行 16:00 BJT 2026-12-14）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Mon, 14 Dec 2026 00:08:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Mon, 14 Dec 2026 08:05:10 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Mon, 14 Dec 2026 00:08:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,7 +15,16 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-14 08:00 BJT
+## 本轮：2026-12-14 16:00 BJT
+
+- 预检 18 账号；最新 id 高于上一轮（12:00 BJT 2026-12-14）watermark 且本轮已拉时间线：XREAL_Global。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。（12:00 BJT 2026-12-14 一轮无内容变化，未提交，STATUS 未单独记录。）
+- XREAL_Global most_recent 2130947187932869076 → 2132379704858669082。该最新 id 是转发 @ShinyQuagsire（Monado driver for XREAL Aura on macOS），纯转发不收。since_id 2130947187932869076 后共 7 条：转发 6 条，原创 1 条 2132373210700402791（2026-12-14T07:12:45.000Z）“We hear you 👀”，预告 XREAL AURA 软件更新（手势追踪、DP-in 有线镜像、散热），XR 设备系统更新，初筛留下。该帖 edit_history 含 4 个先前版本 id（2132371360848769171 / 2132372513158021592 / 2132373104563482665 / 2132373169612943442），均不在 feed 中，按当前版本 2132373210700402791 入库。会话内无回复，无自回复。附图 t.co 换成 /photo/1。
+- **official 100→100（+1/−1 cap）：** XREAL_Global XREAL AURA 软件更新预告 2132373210700402791。丢掉最旧 1 条：VRChat 2125953646907322831 “Mrow? What's this?!”。lastBuildDate 更新为 Mon, 14 Dec 2026 08:05:10 GMT。
+- **media-kol 100 不变**，lastBuildDate 仍为 Mon, 14 Dec 2026 00:08:46 GMT。
+- top guid 抽查：official 现为 XREAL_Global 2132373210700402791 / pimaxofficial 2132167828509708569 / BeatSaber 2132164549340024988；media-kol 现为 nathie 2132243351642788262 / nathie 2132110824483275119 / Dilmerv 2131486734743400515。
+- 上一有变更档：2026-12-14 08:00 BJT official +2、media-kol +1（ae686f4）。
+
+## 上一轮有记录：2026-12-14 08:00 BJT
 
 - 预检 18 账号；最新 id 高于上一轮（00:00 BJT 2026-12-14）watermark 且本轮已拉时间线：getVITURE、pimaxofficial、BeatSaber、nathie。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、Play_for_dream、magicleap、VRChat、ARealityEvent、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - getVITURE most_recent 2131928686819680326 → 2132197745649975536。该最新 id 是转发 @GameSpot（Cyberpunk 2077 $599），纯转发不收。since_id 2131486438760018228 后共 6 条：转发 3 条、回复别人 3 条，无原创，入库 0。
