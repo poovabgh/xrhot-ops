@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-14 00:06 PST（例行 16:00 BJT 2026-12-14）。
+最后在本文件手工更新：2026-12-15 04:05 PST（例行 20:00 BJT 2026-12-15）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Mon, 14 Dec 2026 08:05:10 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Mon, 14 Dec 2026 00:08:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Tue, 15 Dec 2026 12:05:03 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Tue, 15 Dec 2026 12:05:03 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,24 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-14 16:00 BJT
+## 本轮：2026-12-15 20:00 BJT
+
+- 预检 18 账号。对比基准是上一有记录档（16:00 BJT 2026-12-14）的 most_recent watermark；其间仓库停在 4244391，无提交。最新 id 高于该 watermark 且本轮已拉时间线：MetaVRDevs、PICOXR、XREAL_Global、RokidGlobal、getVITURE、BeatSaber、nathie、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR_Dev、htcvive、BigscreenVR、pimaxofficial、Play_for_dream、magicleap、VRChat、ARealityEvent、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
+- MetaVRDevs most_recent 2131547347666755845 → 2132539546277736499。原创 1 条 2132539546277736499（2026-12-14T18:13:43.000Z）“How should your Meta Quest app's UI adapt to the Meta VR Glasses field of view?”，Meta VR Glasses 视野下的 Quest 应用 UI 设计指南，XR 开发工具/设计，初筛留下。bit.ly 换成 https://developers.meta.com/vr/blog/designing-for-the-meta-vr-glasses-field-of-view/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=FieldofView ；视频换成 /video/1。edit_history 仅自身。
+- PICOXR most_recent 2130694986413080965 → 2132521452993974764。该最新 id 是对根帖 2132521449558839627 的自回复。根帖（2026-12-14T17:01:48.000Z）“Today it’s possible to rebuild your favorite games with AI.”，PICO Developer Series：用 AI 在 PICO 混合现实中重建 Super Mario 64，XR 开发/内容，初筛留下；自回复 2132521452993974764 合成进该条。视频换成 /video/1；bit.ly 换成 YouTube 真实地址；PICO CLI 链接换成 https://developer.picoxr.com/resources/ 。
+- XREAL_Global most_recent 2132379704858669082 → 2132807908647657646。since_id 后共 4 条：转发 2 条（RT @PCMag、RT @androidcentral）不收；原创 2 条留下。2132681239148765300（2026-12-15T03:36:45.000Z）“Smoother interactions. Clearer content. More possibilities.”，XREAL AURA 即将到来的软件更新详情（散热、手势、DP-in、空间相册、应用生态），XR 设备系统更新，初筛留下。edit_history 先前版本 2132678703645860282 已不存在，且不在 feed 中，按当前版本入库。6 张图同一 t.co，正文附 /photo/1 至 /photo/6。2132807908647657646（2026-12-15T12:00:05.000Z）“🏆 Ending 2026 on a high note!”，XREAL 1S 获 Mashable 2026 最佳生产力 XR 眼镜，XR 设备，初筛留下。附图换成 /photo/1。
+- RokidGlobal most_recent 2132128421249728830 → 2132490797232631896。原创 1 条 2132490797232631896（2026-12-14T15:00:00.000Z）“Hi Rokid 1.19.0 is here.”，Hi Rokid 应用与 YodaOS-Sprite 配套更新，AI 眼镜软件，初筛留下。另有转发 @shi3z 1 条不收。附图换成 /photo/1。
+- getVITURE most_recent 2132197745649975536 → 2132590478767829436。该最新 id 是回复 @jsega1974。since_id 后原创 1 条 2132573854362914872（2026-12-14T20:30:02.000Z）“The Sweetest Screen of the Season. 🍪”，VITURE XR/AR 眼镜圣诞折扣最高 45%，XR 设备价格，初筛留下。其余为回复别人，不收。链接换成 http://viture.com/christmas 与 http://viture.us/christmas ；附图换成 /photo/1。
+- BeatSaber most_recent 2132164549340024988 → 2132489865388347528。原创 1 条 2132489865388347528（2026-12-14T14:56:18.000Z）“Monday. Alarm goes off. Body says no. Bullet For My Valentine says: 🔊”，Beat Saber 曲目宣传视频，XR 游戏内容，初筛留下。另有回复 @Agente_Enders 1 条不收。视频换成 /video/1。
+- nathie most_recent 2132243351642788262 → 2132622354622906637。原创 2 条留下：2132622354622906637（2026-12-14T23:42:46.000Z）“Me when someone tweets “VR is dead””，VR 相关梗，初筛留下；2132493183519248566（2026-12-14T15:09:29.000Z）“Whatever happened to VR demo stations? How do we expect VR to go mainstream if people can't even try it?”，VR 体验/普及讨论，初筛留下。回复别人 3 条不收。视频换成 /video/1。
+- SadlyItsBradley most_recent 2132298230968807858 → 2132523015321567344。该最新 id 是转发 @h4nkdog，纯转发不收；since_id 后无原创，入库 0。
+- **official 100→100（+7/−7 cap）：** XREAL_Global 2132807908647657646、XREAL_Global 2132681239148765300、getVITURE 2132573854362914872、MetaVRDevs 2132539546277736499、PICOXR 2132521449558839627（合成自回复 2132521452993974764）、RokidGlobal 2132490797232631896、BeatSaber 2132489865388347528。丢掉最旧 7 条：pimaxofficial 2126330328172388610 “Our redesigned Support Center and dedicated YouTube channel are now live!”；XREAL_Global 2126285156772143410 “Where tradition meets another dimension. 🌿”；BigscreenVR 2126093369474748569 “When they had buddy playing VR in the trailer I didn't expect THIS.”；Play_for_dream 2126013122859221062 “Grateful for the worlds we explore and the people we share them with. 🧡”；XREAL_Global 2125998268635115626 “Grateful for every moment. 🧡”；BeatSaber 2125978970055135606 “310 BPM. "Flameblade" by @cametek.”；RokidGlobal 2125972066050757017 “Thankful for this community today and every day.”。lastBuildDate 更新为 Tue, 15 Dec 2026 12:05:03 GMT。
+- **media-kol 100→100（+2/−2 cap）：** nathie 2132622354622906637、nathie 2132493183519248566。丢掉最旧 2 条：SadlyItsBradley 2125293622560170322 “My “Spatial Darkroom” app has a Live 3D View feature that ensures both lenses on my Canon stereo camera is set to the co”；nathie 2125289841910813055 “Here's a unique behind-the-scenes look at how the NYPD is using VR to train officers to respond to a wide range of calls”。lastBuildDate 更新为 Tue, 15 Dec 2026 12:05:03 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-14 16:00 BJT official +1（4244391）。
+
+## 上一轮有记录：2026-12-14 16:00 BJT
+
 
 - 预检 18 账号；最新 id 高于上一轮（12:00 BJT 2026-12-14）watermark 且本轮已拉时间线：XREAL_Global。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。（12:00 BJT 2026-12-14 一轮无内容变化，未提交，STATUS 未单独记录。）
 - XREAL_Global most_recent 2130947187932869076 → 2132379704858669082。该最新 id 是转发 @ShinyQuagsire（Monado driver for XREAL Aura on macOS），纯转发不收。since_id 2130947187932869076 后共 7 条：转发 6 条，原创 1 条 2132373210700402791（2026-12-14T07:12:45.000Z）“We hear you 👀”，预告 XREAL AURA 软件更新（手势追踪、DP-in 有线镜像、散热），XR 设备系统更新，初筛留下。该帖 edit_history 含 4 个先前版本 id（2132371360848769171 / 2132372513158021592 / 2132373104563482665 / 2132373169612943442），均不在 feed 中，按当前版本 2132373210700402791 入库。会话内无回复，无自回复。附图 t.co 换成 /photo/1。
