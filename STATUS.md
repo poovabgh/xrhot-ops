@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-15 04:05 PST（例行 20:00 BJT 2026-12-15）。
+最后在本文件手工更新：2026-12-15 16:10 PST（例行 08:00 BJT 2026-12-16）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Tue, 15 Dec 2026 12:05:03 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Tue, 15 Dec 2026 12:05:03 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Wed, 16 Dec 2026 00:09:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Wed, 16 Dec 2026 00:09:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,27 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-15 20:00 BJT
+## 本轮：2026-12-16 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-16）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉时间线：MetaVR_Official、MetaVRDevs、PICOXR、BigscreenVR、getVITURE、Play_for_dream、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR_Dev、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、magicleap、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。（00:00 BJT 2026-12-16 一轮无内容变化，未提交，STATUS 未单独记录。）
+- MetaVR_Official most_recent 2131502459042574712 → 2132974165674385602。原创 2 条留下：2132974165674385602（2026-12-15T23:00:44.000Z）“Holiday plans: finally getting everyone online at the same time 🎮”，Meta VR 官方号节日帖，未明说但拿不准，初筛留下；2132927929310974024（2026-12-15T19:57:00.000Z）“No matter your interests, Meta Quest has a way to help you get more into what you’re into.”，Meta Quest 宣传，XR 设备，初筛留下。视频换成 /video/1。会话内无自回复。edit_history 仅自身。
+- MetaVRDevs most_recent 2132539546277736499 → 2132915523428270423。原创 1 条 2132915523428270423（2026-12-15T19:07:43.000Z）“A rubberband sparked a galaxy. 🌌”，nDreams “Oh My Galaxy!” Meta Quest 手势解谜游戏开发者故事，XR 应用与内容，初筛留下。bit.ly 换成 https://developers.meta.com/vr/discover/success-stories/ndreams/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=ogmygalaxyss ；视频换成 /video/1。
+- PICOXR most_recent 2132820440771105038 → 2132883583195128171。原创 1 条 2132883583195128171（2026-12-15T17:00:47.000Z）“VR can take you anywhere.”，PICO 新品预告，XR 设备，初筛留下。会话内无自回复。视频换成 /video/1。
+- BigscreenVR most_recent 2130720953567264957 → 2132916445428187465。该最新 id 是回复 @piknickli，不收。原创（引用自己）1 条 2132911650072305969（2026-12-15T18:52:19.000Z）“Oh man i hope i win one 🤞🤞”，引用 BigscreenVR 自己的 VRChat 圣诞头显抽奖帖 2130709559811383711，XR 设备活动，初筛留下；被引全文附在“引用 @BigscreenVR：”之后。
+- getVITURE most_recent 2132590478767829436 → 2132929752004481136。该最新 id 是回复 @gahl_peter，不收。原创 1 条 2132928873713062190（2026-12-15T20:00:46.000Z）““I tested a lot of smart glasses in 2026, and (The Beast) were some of my absolute favorites.””，VITURE The Beast 获 Mashable 2026 最佳大屏娱乐 XR 眼镜，XR 设备，初筛留下。链接换成 https://mashable.com/tech/best-gadgets-2026 。
+- Play_for_dream most_recent 2130361776189407380 → 2132898490498036185。原创 1 条 2132898490498036185（2026-12-15T18:00:02.000Z）“Your perfect winter night in VR? ❄️”，VR 冬日社交场景互动帖，XR 内容，初筛留下。视频换成 /video/1。
+- VRChat most_recent 2131535754262388739 → 2132919114079281402。该最新 id 是回复 @FuwaBunny_，不收。原创 1 条 2132917210821656870（2026-12-15T19:14:25.000Z）“The Makeship VRCat Second Edition plushie has extended the campaign deadline to Dec 25!”，VRChat 官方 VRCat 毛绒玩具预购延期，属周边而非 XR 本体，拿不准，初筛留下。链接换成 https://www.makeship.com/products/vrcat-2nd-edition-plush ；动图换成 /photo/1。
+- BeatSaber most_recent 2132489865388347528 → 2132942667470266709。原创 1 条 2132942667470266709（2026-12-15T20:55:34.000Z）“🎬 Our new Dev Bloq is live!”，Beat Saber Rock Mixtape 2: Heavy Hitters 与 OST 9 开发幕后，XR 游戏内容，初筛留下。链接换成 https://youtu.be/0nh65nP5FHY ；视频换成 /video/1。
+- nathie most_recent 2132819294975091151 → 2132962676867272756。原创 1 条 2132912156337402207（2026-12-15T18:54:20.000Z）“Crazy how in just a few years my AR smart glasses collection has outgrown a decade’s worth of VR headsets.”，AR 智能眼镜与 VR 头显收藏对比，XR 内容，初筛留下。其余 5 条为回复别人，不收。会话内该帖之后的回复是回复 @officialanvith，不是自回复。
+- Dilmerv most_recent 2131884296923418707 → 2132894513664524709。2 条均为纯转发（RT @OscarFalmer、RT @JaimePichardoG），不收，入库 0。
+- SadlyItsBradley most_recent 2132523015321567344 → 2132983967427199097。3 条均为纯转发（RT @h4nkdog、RT @doomdave、RT @pushmatrix），不收，入库 0。
+- 以上新帖 edit_history 均仅自身，无作者编辑。
+- **official 100→100（+9/−9 cap）：** MetaVR_Official 2132974165674385602、BeatSaber 2132942667470266709、getVITURE 2132928873713062190、MetaVR_Official 2132927929310974024、VRChat 2132917210821656870、MetaVRDevs 2132915523428270423、BigscreenVR 2132911650072305969、Play_for_dream 2132898490498036185、PICOXR 2132883583195128171。丢掉最旧 9 条：BigscreenVR 2126732947802001758 “Don't let them tell you there is nothing to do in VR.”；XREAL_Global 2126647301577843149 “For Gabor, the creative process is as important as the finished work.”；BigscreenVR 2126409459471950110 “Our Black Friday Sale is happening!”；BeatSaber 2126378527427613042 “🎧 OST 9 is now streaming!”；MetaVR_Official 2126376646148010372 “Front-row energy for The Lone Star Showdown.”；getVITURE 2126367271157199084 “BIG NEWS! VITURE Beast and Pro 2 are now in stores at @BestBuy! 🙌”；XREAL_Global 2126360766894809462 “This Black Friday just got XREAL! 🖤🔥”；PICOXR 2126345463531966687 “Not just for gaming.”；RokidGlobal 2126342685212717557 “Rokid Glasses Hackathon 👓 Build remotely.”。lastBuildDate 更新为 Wed, 16 Dec 2026 00:09:13 GMT。
+- **media-kol 100→100（+1/−1 cap）：** nathie 2132912156337402207。丢掉最旧 1 条：Dilmerv 2125316559140700577 “XR Devs Tips: Static MRUK occlusion 🛹”。lastBuildDate 更新为 Wed, 16 Dec 2026 00:09:13 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-15 20:00 BJT official +7、media-kol +2（a96ba80）。
+
+## 上一轮有记录：2026-12-15 20:00 BJT
 
 - 预检 18 账号。对比基准是上一有记录档（16:00 BJT 2026-12-14）的 most_recent watermark；其间仓库停在 4244391，无提交。最新 id 高于该 watermark 且本轮已拉时间线：MetaVRDevs、PICOXR、XREAL_Global、RokidGlobal、getVITURE、BeatSaber、nathie、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR_Dev、htcvive、BigscreenVR、pimaxofficial、Play_for_dream、magicleap、VRChat、ARealityEvent、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
 - MetaVRDevs most_recent 2131547347666755845 → 2132539546277736499。原创 1 条 2132539546277736499（2026-12-14T18:13:43.000Z）“How should your Meta Quest app's UI adapt to the Meta VR Glasses field of view?”，Meta VR Glasses 视野下的 Quest 应用 UI 设计指南，XR 开发工具/设计，初筛留下。bit.ly 换成 https://developers.meta.com/vr/blog/designing-for-the-meta-vr-glasses-field-of-view/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=FieldofView ；视频换成 /video/1。edit_history 仅自身。

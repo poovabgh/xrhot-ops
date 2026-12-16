@@ -4,8 +4,16 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Tue, 15 Dec 2026 12:05:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:09:13 GMT</lastBuildDate>
     
+    <item>
+      <title>Crazy how in just a few years my AR smart glasses collection has outgrown a decade’s worth of VR headsets.</title>
+      <link>https://x.com/nathie/status/2132912156337402207</link>
+      <guid isPermaLink="false">2132912156337402207</guid>
+      <pubDate>Tue, 15 Dec 2026 18:54:20 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[Crazy how in just a few years my AR smart glasses collection has outgrown a decade’s worth of VR headsets. Tech is changing fast.]]></content:encoded>
+    </item>
     <item>
       <title>Me when someone tweets “VR is dead”</title>
       <link>https://x.com/nathie/status/2132622354622906637</link>
@@ -1480,20 +1488,5 @@ It'll cover the full setup, the prompts I actually use, and the practices that s
 
 What's one thing you'd want it to]]></content:encoded>
     </item>
-<item>
-      <title>XR Devs Tips: Static MRUK occlusion 🛹</title>
-      <link>https://x.com/Dilmerv/status/2125316559140700577</link>
-      <guid isPermaLink="false">2125316559140700577</guid>
-      <pubDate>Tue, 24 Nov 2026 19:52:08 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[XR Devs Tips: Static MRUK occlusion 🛹
-
-I added furniture occlusion to Hand Skate’s music visualizers. It’s very useful, easy to implement, and adds a lot of polish when virtual objects are correctly occluded by our physical world.
-
-- Tests: 5 Meta XR Simulator rooms
-- Video: https://x.com/Dilmerv/status/2125316559140700577/video/1]]></content:encoded>
-    </item>
-
-
-  </channel>
+</channel>
 </rss>
