@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-15 20:04 PST（例行 12:00 BJT 2026-12-16）。
+最后在本文件手工更新：2026-12-16 04:09 PST（例行 20:00 BJT 2026-12-16）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 16 Dec 2026 04:03:04 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Wed, 16 Dec 2026 12:08:58 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Wed, 16 Dec 2026 00:09:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,7 +15,19 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-16 12:00 BJT
+## 本轮：2026-12-16 20:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（16:00 BJT 2026-12-16）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：XREAL_Global、pimaxofficial、magicleap、ARealityEvent。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、Play_for_dream、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。（16:00 BJT 2026-12-16 一轮无内容变化，未提交，STATUS 未单独记录。）
+- XREAL_Global most_recent 2133031538539528585 → 2133149549179064645。since_id 时间线返回 0 条，按 id 取到原创 1 条 2133149549179064645（2026-12-16T10:37:39.000Z）“We hear you 👀”，XREAL AURA 即将到来的软件更新（手势追踪、DP-in 有线投屏、散热），XR 设备系统更新，初筛留下。无链接、无附图。回复数 0，无自回复。edit_history 仅自身。
+- pimaxofficial most_recent 2132167828509708569 → 2133151935108988960。原创 1 条 2133151935108988960（2026-12-16T10:47:08.000Z）“See what's next in PC VR.”，Pimax 参加 CES 2027 展位 #20954，XR 展会，初筛留下。链接换成 https://store.pimax.com/blogs/blogs/see-whats-next-in-pc-vr-pimax-at-ces-2027 。会话内仅他人回复，无自回复。edit_history 仅自身。
+- magicleap most_recent 2130392130216395098 → 2133170283460628782。原创 1 条 2133170283460628782（2026-12-16T12:00:02.000Z）“Our custom-built simulation tools help engineers explore more waveguide design possibilities, identify promising candidates faster, and make better use of development time.”，Magic Leap 光波导设计仿真工具，XR 技术与零部件，初筛留下。链接换成 https://www.magicleap.com/stories/how-simulation-narrows-the-waveguide-design-space ；图片换成 /photo/1。会话内无回复。edit_history 仅自身。
+- ARealityEvent most_recent 2128142169747980300 → 2133121260762677752。1 条为纯转发（RT @phaiworld），不收，入库 0。
+- **official 100→100（+3/−3 cap）：** magicleap 2133170283460628782、pimaxofficial 2133151935108988960、XREAL_Global 2133149549179064645。丢掉最旧 3 条：BigscreenVR 2127110783364657656 “Only 36 Hours left to take advantage of our biggest sale ever!”；PICOXR 2127070212134457498 “Looking for something different to play?”；PICOXR 2126768180123115571 “Join the Winx and Epic Roller Coasters on a magical adventure as Bloom races to Cloud Tower to save her friends! 🧚‍♀️”。lastBuildDate 更新为 Wed, 16 Dec 2026 12:08:58 GMT。
+- **media-kol 100 不变（+0）：** 无新原创。lastBuildDate 保持 Wed, 16 Dec 2026 00:09:13 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-16 12:00 BJT official +2（7db5bdb）。
+
+## 上一轮有记录：2026-12-16 12:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-16）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉时间线：XREAL_Global、VRChat、BeatSaber、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、ARealityEvent、nathie、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
 - XREAL_Global most_recent 2132807908647657646 → 2133031538539528585。5 条均为纯转发（RT @tokufxug、RT @MoguraVR、RT @androidcentral、RT @9to5Google、RT @PCMag），不收，入库 0。
