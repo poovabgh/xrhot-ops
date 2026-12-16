@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-15 16:10 PST（例行 08:00 BJT 2026-12-16）。
+最后在本文件手工更新：2026-12-15 20:04 PST（例行 12:00 BJT 2026-12-16）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 16 Dec 2026 00:09:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Wed, 16 Dec 2026 04:03:04 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Wed, 16 Dec 2026 00:09:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,7 +15,19 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-16 08:00 BJT
+## 本轮：2026-12-16 12:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-16）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉时间线：XREAL_Global、VRChat、BeatSaber、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、ARealityEvent、nathie、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
+- XREAL_Global most_recent 2132807908647657646 → 2133031538539528585。5 条均为纯转发（RT @tokufxug、RT @MoguraVR、RT @androidcentral、RT @9to5Google、RT @PCMag），不收，入库 0。
+- VRChat most_recent 2132919114079281402 → 2132992002656481411。原创 1 条 2132992002656481411（2026-12-16T00:11:37.000Z）“VRChat’s New Year’s Eve performance includes bbno$ and… Ironmouse?!”，VRChat 跨年夜演出，XR 应用与内容，初筛留下。链接换成 https://vrch.at/nye27-x ；图片换成 /photo/1。会话内无自回复。edit_history 仅自身。
+- BeatSaber most_recent 2132942667470266709 → 2132993113903800349。原创 1 条 2132993113903800349（2026-12-16T00:16:02.000Z）“New to Beat Saber? 🤘”，Beat Saber 游戏与 Rock Mixtape 2: Heavy Hitters 捆绑包，XR 游戏内容，初筛留下。链接换成 https://linktr.ee/beatsaber ；图片换成 /photo/1。会话内无自回复。edit_history 仅自身。
+- SadlyItsBradley most_recent 2132983967427199097 → 2133027360060350792。1 条为纯转发（RT @Michael_Moroz_），不收，入库 0。
+- **official 100→100（+2/−2 cap）：** BeatSaber 2132993113903800349、VRChat 2132992002656481411。丢掉最旧 2 条：XREAL_Global 2126738783626207473 “Concepts is now on XREAL AURA. ✍️”；VRChat 2126737891057402193 “❄️ Virtual Market 2026 Winter is coming soon! ❄️”。lastBuildDate 更新为 Wed, 16 Dec 2026 04:03:04 GMT。
+- **media-kol 100 不变（+0）：** 无新原创。lastBuildDate 保持 Wed, 16 Dec 2026 00:09:13 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-16 08:00 BJT official +9、media-kol +1（cdb9315）。
+
+## 上一轮有记录：2026-12-16 08:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-16）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉时间线：MetaVR_Official、MetaVRDevs、PICOXR、BigscreenVR、getVITURE、Play_for_dream、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR_Dev、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、magicleap、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。（00:00 BJT 2026-12-16 一轮无内容变化，未提交，STATUS 未单独记录。）
 - MetaVR_Official most_recent 2131502459042574712 → 2132974165674385602。原创 2 条留下：2132974165674385602（2026-12-15T23:00:44.000Z）“Holiday plans: finally getting everyone online at the same time 🎮”，Meta VR 官方号节日帖，未明说但拿不准，初筛留下；2132927929310974024（2026-12-15T19:57:00.000Z）“No matter your interests, Meta Quest has a way to help you get more into what you’re into.”，Meta Quest 宣传，XR 设备，初筛留下。视频换成 /video/1。会话内无自回复。edit_history 仅自身。
