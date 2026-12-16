@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-16 04:09 PST（例行 20:00 BJT 2026-12-16）。
+最后在本文件手工更新：2026-12-16 08:03 PST（例行 00:00 BJT 2026-12-17）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 16 Dec 2026 12:08:58 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Wed, 16 Dec 2026 16:02:50 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Wed, 16 Dec 2026 00:09:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,7 +15,16 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-16 20:00 BJT
+## 本轮：2026-12-17 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-16）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：RokidGlobal。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
+- RokidGlobal most_recent 2132490797232631896 → 2133200480297800154。原创 1 条 2133200480297800154（2026-12-16T14:00:02.000Z）“Rokid is officially in the Middle East! 🇦🇪”，Rokid 参加 GITEX GLOBAL 2026（迪拜），XR 展会与活动，初筛留下。三张图片换成 /photo/1、/photo/2、/photo/3。回复数 0，无自回复。edit_history 仅自身。
+- **official 100→100（+1/−1 cap）：** RokidGlobal 2133200480297800154。丢掉最旧 1 条：PICOXR_Dev 2127286304065159334 “🚀 Never opened Unity? Build for PICO anyway: your AI agent writes the Unity + C# with you.”。lastBuildDate 更新为 Wed, 16 Dec 2026 16:02:50 GMT。
+- **media-kol 100 不变（+0）：** 无新原创。lastBuildDate 保持 Wed, 16 Dec 2026 00:09:13 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-16 20:00 BJT official +3（693bdd3）。
+
+## 上一轮有记录：2026-12-16 20:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（16:00 BJT 2026-12-16）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：XREAL_Global、pimaxofficial、magicleap、ARealityEvent。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、Play_for_dream、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。（16:00 BJT 2026-12-16 一轮无内容变化，未提交，STATUS 未单独记录。）
 - XREAL_Global most_recent 2133031538539528585 → 2133149549179064645。since_id 时间线返回 0 条，按 id 取到原创 1 条 2133149549179064645（2026-12-16T10:37:39.000Z）“We hear you 👀”，XREAL AURA 即将到来的软件更新（手势追踪、DP-in 有线投屏、散热），XR 设备系统更新，初筛留下。无链接、无附图。回复数 0，无自回复。edit_history 仅自身。
