@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-16 16:07 PST（例行 08:00 BJT 2026-12-17）。
+最后在本文件手工更新：2026-12-16 20:07 PST（例行 12:00 BJT 2026-12-17）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 17 Dec 2026 00:07:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Thu, 17 Dec 2026 04:07:09 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Thu, 17 Dec 2026 00:07:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,7 +15,18 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-17 08:00 BJT
+## 本轮：2026-12-17 12:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-17）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、nathie、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
+- BigscreenVR most_recent 2133309609423364111 → 2133390246889029916。原创 1 条 2133390246889029916（2026-12-17T02:34:05.000Z）“Don't Delay! Get your Bigscreen Beyond 2 in time for Christmas!”，Bigscreen Beyond 2 圣诞前下单提醒（12 月 18 日前订购），XR 设备，初筛留下。t.co 换成 https://store.bigscreenvr.com/blogs/beyond/beyond-2-holiday-update ；图片换成 /photo/1。回复数 0，无自回复。edit_history 仅自身。
+- nathie most_recent 2133317692115632224 → 2133379478743118048。该最新 id 是回复 @Femgeta，回复别人不收，无入库。
+- SadlyItsBradley most_recent 2133275465460646100 → 2133380999148970368。since_id 后共 4 条：纯转发 3 条（RT @GregMadison 2133380350164509171、RT @GregMadison 2133380348058951711、RT @arcturusvision 2133361351884189993），回复别人 1 条（回复 @GregMadison），无原创，入库 0。
+- **official 100→100（+1/−1 cap）：** BigscreenVR 2133390246889029916。丢掉最旧 1 条：htcvive 2127453891704836417 “Cyber Monday.”。lastBuildDate 更新为 Thu, 17 Dec 2026 04:07:09 GMT。
+- **media-kol 100 不变（+0）：** 无新原创。lastBuildDate 保持 Thu, 17 Dec 2026 00:07:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-17 08:00 BJT official +5、media-kol +1（c967aa0）。
+
+## 上一轮有记录：2026-12-17 08:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-17）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、MetaVRDevs、BigscreenVR、getVITURE、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、PICOXR_Dev、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
 - MetaVR_Official most_recent 2132974165674385602 → 2133266439650062498。原创 1 条 2133266439650062498（2026-12-16T18:22:08.000Z）“Watch your favorites with select movies now in 3D on Peacock through Meta Quest.”，Meta Quest 上 Peacock 3D 电影，XR 应用与内容，初筛留下。三张图片换成 /photo/1、/photo/2、/photo/3。会话内回复均来自他人，无自回复。edit_history 仅自身。
