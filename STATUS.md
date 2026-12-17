@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-16 08:03 PST（例行 00:00 BJT 2026-12-17）。
+最后在本文件手工更新：2026-12-16 16:07 PST（例行 08:00 BJT 2026-12-17）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 16 Dec 2026 16:02:50 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Wed, 16 Dec 2026 00:09:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Thu, 17 Dec 2026 00:07:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Thu, 17 Dec 2026 00:07:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,23 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-17 00:00 BJT
+## 本轮：2026-12-17 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-17）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、MetaVRDevs、BigscreenVR、getVITURE、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、PICOXR_Dev、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
+- MetaVR_Official most_recent 2132974165674385602 → 2133266439650062498。原创 1 条 2133266439650062498（2026-12-16T18:22:08.000Z）“Watch your favorites with select movies now in 3D on Peacock through Meta Quest.”，Meta Quest 上 Peacock 3D 电影，XR 应用与内容，初筛留下。三张图片换成 /photo/1、/photo/2、/photo/3。会话内回复均来自他人，无自回复。edit_history 仅自身。
+- MetaVRDevs most_recent 2132915523428270423 → 2133268034517422100。原创 1 条 2133268034517422100（2026-12-16T18:28:28.000Z）“If you're prototyping VR interactions in Unity, Muse Code and Meta VR CLI can help you get to a playable version sooner.”，Meta VR 开发指南（Muse Code + Meta VR CLI），XR 技术与开发工具，初筛留下。bit.ly 换成 https://developers.meta.com/vr/blog/muse-code-meta-vr-cli-unity/?utm_source=social-x&utm_medium=MVRD&utm_campaign=organic&utm_content=musecodevrcli ；视频换成 /video/1。回复数 0，无自回复。edit_history 仅自身。
+- BigscreenVR most_recent 2132916445428187465 → 2133309609423364111。该最新 id 是回复 @HobkinBoi，不收。原创（引用自己）1 条 2133297360868376582（2026-12-16T20:25:00.000Z）“What's the first thing you're gonna play if you win one? (other than @VRChat , which you'll obviously play first).”，引用 BigscreenVR 自己的 VRChat 圣诞头显抽奖帖 2130709559811383711，XR 设备活动，初筛留下；被引全文附在“引用 @BigscreenVR：”之后。会话内 BigscreenVR 其余发言均为回复他人，无自回复串。edit_history 仅自身。
+- getVITURE most_recent 2132929752004481136 → 2133304884577628556。exclude=replies,retweets 后 result_count 0，最新为回复/转发，无入库。
+- VRChat most_recent 2132992002656481411 → 2133338439374217636。原创 2 条：2133266781187846266（2026-12-16T18:23:29.000Z）“Have you visited Virtual Market (Vket) yet? ❄️”，VRChat 内 Virtual Market 与 VketReal，XR 应用与内容，初筛留下；自回复 2133266783876624633 “👉 Visit this page for VketReal:” 合成进该条，链接换成 https://vket.com/en/lp/2026Winter_real/visit ，视频换成 /video/1。2133338439374217636（2026-12-16T23:08:14.000Z）“so how are those Steam Replays”，未直接提到 XR，但是否与 VRChat 的 Steam 回顾相关拿不准，按拿不准留下。会话内回复均来自他人，无其他自回复。edit_history 仅自身。
+- nathie most_recent 2132962676867272756 → 2133317692115632224。exclude 后 result_count 0，最新为回复/转发，无入库。
+- Dilmerv most_recent 2132894513664524709 → 2133306962234298409。该最新 id 是对自己根帖的自回复。根帖 2133306958853865614（2026-12-16T21:03:08.000Z）“📣 My new blog post is finally out! 🚀”，Muse Code + Meta VR CLI + Unity CLI 加速 VR/MR 开发的博客，XR 技术与开发工具，初筛留下；自回复 2133306962234298409 合成进该条，链接换成 https://developers.meta.com/vr/blog/muse-code-meta-vr-cli-unity/ ；视频换成 /video/1。edit_history 仅自身。
+- SadlyItsBradley most_recent 2133027360060350792 → 2133275465460646100。exclude 后 result_count 0，最新为回复/转发，无入库。
+- **official 100→100（+5/−5 cap）：** VRChat 2133338439374217636、BigscreenVR 2133297360868376582、MetaVRDevs 2133268034517422100、VRChat 2133266781187846266（合成自回复 2133266783876624633）、MetaVR_Official 2133266439650062498。丢掉最旧 5 条：XREAL_Global 2127447781585396049 “LAST CALL! ⏰🔥”；PICOXR 2127432642865901810 “Left your controllers on the table?”；RokidGlobal 2127432471214281200 “Last chance ⏳”；PICOXR 2127385741693276382 “Don't miss the opportunity to be part of the PICO Space Program!”；RokidGlobal 2127383643945312616 “Rokid Open Day Seoul 2026 is a wrap 🇰🇷 Thank you to every developer and partner who joined us.”。lastBuildDate 更新为 Thu, 17 Dec 2026 00:07:00 GMT。
+- **media-kol 100→100（+1/−1 cap）：** Dilmerv 2133306958853865614（合成自回复 2133306962234298409）。丢掉最旧 1 条：Dilmerv 2125337486905717034 “I'm writing a new guide for building VR/MR games with Muse Code + Meta VR CLI + Unity VR CLI 🛠️”。lastBuildDate 更新为 Thu, 17 Dec 2026 00:07:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-17 00:00 BJT official +1（f4acfe9）。
+
+## 上一轮有记录：2026-12-17 00:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-16）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：RokidGlobal。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - RokidGlobal most_recent 2132490797232631896 → 2133200480297800154。原创 1 条 2133200480297800154（2026-12-16T14:00:02.000Z）“Rokid is officially in the Middle East! 🇦🇪”，Rokid 参加 GITEX GLOBAL 2026（迪拜），XR 展会与活动，初筛留下。三张图片换成 /photo/1、/photo/2、/photo/3。回复数 0，无自回复。edit_history 仅自身。
