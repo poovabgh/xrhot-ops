@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-16 20:07 PST（例行 12:00 BJT 2026-12-17）。
+最后在本文件手工更新：2026-12-17 00:11 PST（例行 16:00 BJT 2026-12-17）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Thu, 17 Dec 2026 04:07:09 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 17 Dec 2026 00:07:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Thu, 17 Dec 2026 08:10:45 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-17 12:00 BJT
+## 本轮：2026-12-17 16:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（12:00 BJT 2026-12-17）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：XREAL_Global、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
+- XREAL_Global most_recent 2133149549179064645 → 2133470722563711456。since_id 后共 7 条，全部为纯转发（RT @GetFitOverForty 2133296207854510210、RT @Naysy 2132622667182399896、RT @anshelsag 2133421542545777125、RT @tobalog 2133150607758487994、RT @itmedia_news 2133337653038989379、RT @lifehacker 2133411903900635628、RT @ssamat 2133298525249146969），无原创，入库 0。
+- SadlyItsBradley most_recent 2133380999148970368 → 2133454976391467372。since_id 后共 3 条：原创 1 条 2133451502379503825（2026-12-17T06:37:30.000Z）“Editing a new video for the YouTubes, should be out tomorrow or the day after”，预告新视频、3D 素材将明显更好且高帧率；回复里提到在头显内剪辑与 Apple Vision Pro，XR 内容，拿不准也留下，初筛留下。图片 t.co 换成 /photo/1。会话内无作者自回复，不合成。edit_history 仅自身。另 2 条为回复别人（回复 @GlitchyMagic_ “Yeah”、回复 @PSYCHOV3N0M “What is dead shall never die”），不收。
+- **official 100 不变（+0）：** 无新原创。lastBuildDate 保持 Thu, 17 Dec 2026 04:07:09 GMT。
+- **media-kol 100→100（+1/−1 cap）：** SadlyItsBradley 2133451502379503825。丢掉最旧 1 条：Dilmerv 2125501625792147675 “Daniel didn’t get enough visibility on this, but honestly, this is INSANELY good! 🤯”。lastBuildDate 更新为 Thu, 17 Dec 2026 08:10:45 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-17 12:00 BJT official +1（ab20cb2）。
+
+## 上一轮有记录：2026-12-17 12:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-17）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、nathie、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
 - BigscreenVR most_recent 2133309609423364111 → 2133390246889029916。原创 1 条 2133390246889029916（2026-12-17T02:34:05.000Z）“Don't Delay! Get your Bigscreen Beyond 2 in time for Christmas!”，Bigscreen Beyond 2 圣诞前下单提醒（12 月 18 日前订购），XR 设备，初筛留下。t.co 换成 https://store.bigscreenvr.com/blogs/beyond/beyond-2-holiday-update ；图片换成 /photo/1。回复数 0，无自回复。edit_history 仅自身。
