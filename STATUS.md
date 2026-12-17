@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-17 00:11 PST（例行 16:00 BJT 2026-12-17）。
+最后在本文件手工更新：2026-12-17 08:11 PST（例行 00:00 BJT 2026-12-18）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 17 Dec 2026 04:07:09 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 17 Dec 2026 08:10:45 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Thu, 17 Dec 2026 16:10:08 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Thu, 17 Dec 2026 16:10:08 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,22 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-17 16:00 BJT
+## 本轮：2026-12-18 00:00 BJT
+
+- 预检 18 账号。对比基准是上一有记录轮次（16:00 BJT 2026-12-17）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、RokidGlobal、getVITURE、BeatSaber、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、pimaxofficial、Play_for_dream、magicleap、VRChat、ARealityEvent、nathie。无 most_recent 低于 watermark，未做删帖核对。
+- PICOXR most_recent 2132883583195128171 → 2133561030358008104。since_id 后 4 条均为回复别人（@gonduras、@ehabkhedrfathy、@ajsgamedev、@DedManWak），不收，入库 0。
+- RokidGlobal most_recent 2133200480297800154 → 2133577963526652027。原创 1 条 2133577963526652027（2026-12-17T15:00:01.000Z）“Quick glance. What did you see first? 👀”，Rokid Color 全彩显示 CES 2027 预热，XR 设备，初筛留下。3 张图片 t.co 换成 /photo/1–/photo/3。会话内唯一回复来自他人，无自回复，不合成。edit_history 仅自身。
+- getVITURE most_recent 2133304884577628556 → 2133589285940957678。原创 1 条 2133589285940957678（2026-12-17T15:45:00.000Z）“We're excited to welcome Jason England as our new Director of Communications, leading comms for VITURE.”，VITURE 人事并提及 XR/AR 眼镜与 CES 2027，XR 业务，初筛留下。链接换成 Tom's Guide 真实地址。另 1 条为回复 @MrJasonEngland “Welcome aboard, Jason!”，不收。回复数 0，无自回复。edit_history 仅自身。
+- BeatSaber most_recent 2132993113903800349 → 2133565430535000229。原创 1 条 2133565430535000229（2026-12-17T14:10:13.000Z）“Even the phones in the crowd are moshing. @beatsaberita fit right in. 📱🤘”，Beat Saber 相关视频，VR 内容，初筛留下。视频 t.co 换成 /video/1。回复数 0。edit_history 仅自身。
+- Dilmerv most_recent 2133306962234298409 → 2133594727505432710。原创 2 条均留下：2133594727505432710（2026-12-17T16:06:37.000Z）“I’m starting to plan my trip to MIT Reality Hack next year!”，MIT Reality Hack 与 XR 行业，XR 活动；2133581340885025086（2026-12-17T15:13:26.000Z）“New video dropping today on our Meta for Developers YouTube channel! 🚀🕶️”，Meta VR Glasses 与 VR 开发工具年度回顾视频预告。后者为编辑后版本（edit_history 含 2133580651546939592），编辑前 id 不在 feed 中，按当前 id 入库。另 1 条为纯转发自己的 2133306958853865614，不收。两条回复数 0。
+- SadlyItsBradley most_recent 2133454976391467372 → 2133592828278157729。since_id 后 3 条：纯转发 2 条（RT @jsauxofficial、RT @Machinedelusion），回复别人 1 条（@prismexpress），入库 0。
+- **official 100→100（+3/−3 cap）：** getVITURE 2133589285940957678、RokidGlobal 2133577963526652027、BeatSaber 2133565430535000229。丢掉最旧 3 条：getVITURE 2127467305105781015 “⏰ FINAL HOURS.”、MetaVRDevs 2127466488475099519 “Don't leave your players guessing why a move won't work.”、getVITURE 2127459201392005628。lastBuildDate 更新为 Thu, 17 Dec 2026 16:10:08 GMT。
+- **media-kol 100→100（+2/−2 cap）：** Dilmerv 2133594727505432710、Dilmerv 2133581340885025086。丢掉最旧 2 条：Dilmerv 2125605830888165521、nathie 2125587072400384338 “You can officially start voting for VR Game of the Year!”。lastBuildDate 更新为 Thu, 17 Dec 2026 16:10:08 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-17 16:00 BJT media-kol +1（3651b24）。
+
+## 上一轮有记录：2026-12-17 16:00 BJT
+
 
 - 预检 18 账号。对比基准是上一轮（12:00 BJT 2026-12-17）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：XREAL_Global、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv。无 most_recent 低于 watermark，未做删帖核对。
 - XREAL_Global most_recent 2133149549179064645 → 2133470722563711456。since_id 后共 7 条，全部为纯转发（RT @GetFitOverForty 2133296207854510210、RT @Naysy 2132622667182399896、RT @anshelsag 2133421542545777125、RT @tobalog 2133150607758487994、RT @itmedia_news 2133337653038989379、RT @lifehacker 2133411903900635628、RT @ssamat 2133298525249146969），无原创，入库 0。
