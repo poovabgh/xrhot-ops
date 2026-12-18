@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-18 04:09 PST（例行 20:00 BJT 2026-12-18）。
+最后在本文件手工更新：2026-12-18 08:08 PST（例行 00:00 BJT 2026-12-19）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Fri, 18 Dec 2026 12:09:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Fri, 18 Dec 2026 12:09:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Fri, 18 Dec 2026 16:08:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,19 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-18 20:00 BJT
+## 本轮：2026-12-19 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-18）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：getVITURE、ARealityEvent、nathie、Dilmerv。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
+- getVITURE most_recent 2133589285940957678 → 2133934697814356356。since_id 后 1 条为回复 @MichaelTheGrey_（2133934697814356356，固件/售后支持），exclude replies+retweets 后 result_count 0，无原创，入库 0。
+- ARealityEvent most_recent 2133854292150980927 → 2133928698151879157。since_id 后 1 条为纯转发 RT @phaiworld 2133928611510091797（Physical AI World / NVIDIA），exclude 后 result_count 0，入库 0。
+- nathie most_recent 2133741726938321260 → 2133919919351742782。原创 1 条 2133919919351742782（2026-12-18T13:38:49.000Z）“While I’m obviously hoping for the best, I really wonder what Meta’s next move will be if the Meta VR glasses end up not selling well.”，讨论 Meta VR glasses 销量与 Meta 下一步，XR 设备相关，初筛留下。无链接、无媒体、非引用。会话内 from:nathie 检索仅根帖，无自回复，不合成。edit_history 仅自身。since_id 后其余 9 条为此前已见的回复/转发。
+- Dilmerv most_recent 2133775046955208934 → 2133951270868439319。since_id 后原创根帖 2133938382728577119（2026-12-18T14:52:11.000Z）“I don’t usually post videos of where I live, but I had to share this one!”，Salt Lake City 日出与去健身房路上的生活视频，属博主生活，初筛丢弃；自回复 2133951270868439319（推荐 Salt Lake City 冬季户外活动）同属生活内容，不入库。其余为 iPhone Duo 会话内回复。入库 0。
+- **official 100 不变（+0）：** 无新原创。lastBuildDate 保持 Fri, 18 Dec 2026 12:09:15 GMT。
+- **media-kol 100→100（+1/−1 cap）：** nathie 2133919919351742782。丢掉最旧 1 条：Dilmerv 2125733794116186138 “Something I’ve been wondering about lately…”。lastBuildDate 更新为 Fri, 18 Dec 2026 16:08:15 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-18 20:00 BJT official +1、media-kol +1（39334a6）。
+
+## 上一轮有记录：2026-12-18 20:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（16:00 BJT 2026-12-18，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：pimaxofficial、ARealityEvent。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - pimaxofficial most_recent 2133151935108988960 → 2133858332196958422。since_id 后 3 条为同一自串：根帖原创 2133858327176106468（2026-12-18T09:34:05.000Z）“Try our headsets. Join our seminar.”，Pimax 参加 Sim Formula Europe（MECC Maastricht，14-17 January）并在 SimRacingStore 展位试戴头显，XR 设备与展会，初筛留下；自回复 2133858329877430336（Gamechangers seminar）与 2133858332196958422（MECC Maastricht 门票）合成进该条。图片 t.co 换成 /photo/1，另两个 t.co 换成 https://simformula.eu/seminar 与 https://simformula.eu 。根帖回复数 1、中间回复数 1，串内仅此 3 条作者发言。edit_history 仅自身。
