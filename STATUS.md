@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-17 08:11 PST（例行 00:00 BJT 2026-12-18）。
+最后在本文件手工更新：2026-12-17 16:07 PST（例行 08:00 BJT 2026-12-18）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 17 Dec 2026 16:10:08 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 17 Dec 2026 16:10:08 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Fri, 18 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Fri, 18 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,21 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-18 00:00 BJT
+## 本轮：2026-12-18 08:00 BJT
+
+- 预检 18 账号。对比基准是上一有记录轮次（00:00 BJT 2026-12-18）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、VRChat、MetaVRDevs、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
+- PICOXR most_recent 2133561030358008104 → 2133638026811396372。原创 1 条 2133638026811396372（2026-12-17T18:58:41.000Z）“See every detail. Read every word. Work in a whole new way.”，PICO 预告“virtual space”成为 productivity hub、Something new is coming，XR 相关，初筛留下。视频 t.co 换成 /video/1。回复数 0，无自回复。edit_history 仅自身。
+- VRChat most_recent 2133338439374217636 → 2133669225940074758。该最新 id 是自回复 2133669225940074758 “Today's world thumbnail features Aurora Pines by _Froggi!”。根帖原创 1 条 2133669223717056642（2026-12-17T21:02:39.000Z）“It's the last Dev Update of the year!”，VRChat 年度最后一次 Dev Update（NYE 与一月计划），XR 应用与内容，初筛留下；自回复合成进该条。链接换成 https://ask.vrchat.com/t/developer-update-17-december-2026/49720 ，图片换成 /photo/1，自回复链接换成 https://vrchat.com/home/world/wrld_fe23e372-4e4b-4e11-ba3c-7e9dae2114af/info 。会话内作者发言仅此 2 条，其余回复来自他人。edit_history 仅自身。
+- MetaVRDevs most_recent 2133268034517422100 → 2133640053327114266。原创 1 条 2133640053327114266（2026-12-17T19:06:44.000Z）“Wrap up 2026 with a new episode of VR Developer Level Up!  📺”，VR Developer Level Up 新一期（Unity/Unreal/Android/WebXR 更新、Meta VR Glasses 前的 gaze/pinch 交互），XR 技术与开发工具，初筛留下。长帖用 note_tweet 全文。YouTube t.co 换成 https://www.youtube.com/watch?v=ww-fyhC7p_8 。作者时间线此后无自回复，不合成。edit_history 仅自身。
+- nathie most_recent 2133379478743118048 → 2133689692298346773。不带 exclude 查看 since_id 后 3 条：回复 @Dilmerv 1 条（2133689692298346773）、纯转发 RT @Sam_hlab 1 条（2133640838316187899）、回复 @bioshock 1 条（2133640641238208664），无原创，入库 0。
+- Dilmerv most_recent 2133594727505432710 → 2133691993041871262。since_id 后原创 3 条：2133691993041871262（2026-12-17T22:33:07.000Z）“Well, I can now say that I am going to work on new YouTube videos on my own channel.”，预告自己频道新视频但未说明主题，拿不准留下；2133688010424434831（2026-12-17T22:17:18.000Z）“I’m not one to complain about a product, and I honestly love my iPhone Duo.”，iPhone 屏幕损坏，非 XR，丢弃；2133650741399368044（2026-12-17T19:49:12.000Z）“📣 XR devs, what an incredible year for VR! 🚀🕶️”，Meta for Developers 上线 VR Developer Level Up 新一期，回顾 Meta VR Glasses 与 VR 开发工具，XR 技术与开发工具，初筛留下；其自回复 2133650744008167695 “📌 Watch the full video at” 合成进该条，YouTube t.co 换成 https://www.youtube.com/watch?v=ww-fyhC7p_8 ；根帖视频 t.co 不在 note_tweet 全文中，未另加。长帖用 note_tweet 全文。其余为自回复（iPhone 帖自回复 2133689356930212267）及回复别人，不收。edit_history 仅自身。
+- SadlyItsBradley most_recent 2133592828278157729 → 2133604458957578649。原创 1 条 2133596076305494280（2026-12-17T16:11:59.000Z）“AR Glasses are not the answer to the “visionOS problem””，讨论 AR 眼镜与 Vision Pro / 沉浸式 AR/VR，XR 设备观点，初筛留下。正文 280 字符，is_note_tweet 为 false，按返回原文照录（结尾 “They just add way more”）。另 2 条为回复别人（@mlajtos_mu “Agreed”、@mangoman917111），不收。作者时间线无该帖自回复，不合成。edit_history 仅自身。
+- **official 100→100（+3/−3 cap）：** VRChat 2133669223717056642、MetaVRDevs 2133640053327114266、PICOXR 2133638026811396372。丢掉最旧 3 条：pimaxofficial 2127585821687726174 “Meet OpenMR — A Community for VR Enthusiasts”、BigscreenVR 2127492763239534805 “Only 12 Hours Left in our Cyber Monday Sale!”、getVITURE 2127473989991743725 “Big thanks to Simon Hill for including The Beast in @WIRED's list of can't-miss #CyberMonday accessory deals!”。lastBuildDate 更新为 Fri, 18 Dec 2026 00:07:20 GMT。
+- **media-kol 100→100（+3/−3 cap）：** Dilmerv 2133691993041871262、Dilmerv 2133650741399368044（合成自回复 2133650744008167695）、SadlyItsBradley 2133596076305494280。丢掉最旧 3 条：nathie 2125682080684134443 “Can we just take a moment to appreciate the VR hands in Batman: Arkham Shadow?”、ARealityEvent 2125650804950626629 “We all know AI makes XR better.”、Dilmerv 2125649965460414943 “All, if you’re working with Meta XR SDKs, you can search our official developer docs directly from your terminal using M”。lastBuildDate 更新为 Fri, 18 Dec 2026 00:07:20 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-18 00:00 BJT official +3、media-kol +2（7f10d69）。
+
+## 上一轮有记录：2026-12-18 00:00 BJT
 
 - 预检 18 账号。对比基准是上一有记录轮次（16:00 BJT 2026-12-17）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、RokidGlobal、getVITURE、BeatSaber、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、pimaxofficial、Play_for_dream、magicleap、VRChat、ARealityEvent、nathie。无 most_recent 低于 watermark，未做删帖核对。
 - PICOXR most_recent 2132883583195128171 → 2133561030358008104。since_id 后 4 条均为回复别人（@gonduras、@ehabkhedrfathy、@ajsgamedev、@DedManWak），不收，入库 0。
