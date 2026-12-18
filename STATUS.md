@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-17 16:07 PST（例行 08:00 BJT 2026-12-18）。
+最后在本文件手工更新：2026-12-17 20:03 PST（例行 12:00 BJT 2026-12-18）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 18 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Fri, 18 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Fri, 18 Dec 2026 04:03:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Fri, 18 Dec 2026 04:03:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,19 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-18 08:00 BJT
+## 本轮：2026-12-18 12:00 BJT
+
+- 预检 18 账号。对比基准是上一有记录轮次（08:00 BJT 2026-12-18）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
+- MetaVR_Official most_recent 2133266439650062498 → 2133715612840976488。原创 1 条 2133715612840976488（2026-12-18T00:06:59.000Z）“Watch the CFP first-round live from ESPN in 180° on Meta Quest 🏉”，CFP 首轮两场比赛在 Meta Quest 上以 ESPN 180° 直播，XR 应用与内容，初筛留下。长帖用 note_tweet 全文。两个 go.meta.me 短链换成 meta.com 真实地址，2 张图片补为 /photo/1、/photo/2。回复数 0，无自回复。edit_history 仅自身。
+- nathie most_recent 2133689692298346773 → 2133741726938321260。since_id 后 1 条为回复 @msg（2133741726938321260），无原创，入库 0。
+- Dilmerv most_recent 2133691993041871262 → 2133773164408938742。since_id 后 22 条（两页）均为回复别人，多在 iPhone 帖会话 2133688010424434831 内，无原创，入库 0。
+- SadlyItsBradley most_recent 2133604458957578649 → 2133734591319957907。原创 1 条 2133717913274077689（2026-12-18T00:16:07.000Z）“I have something REALLY FREAKING EPIC to show off in tomorrows YouTube video”，预告明日 YouTube 视频（提到 cars, trucks, motorcycles），未说明是否 XR，拿不准留下；自回复 2133718368163147916 ““You wouldn’t download a car”” 合成进该条。视频 t.co 换成 /video/1。会话内作者发言仅此 2 条。另 1 条为纯转发 RT @arcturusvision 2133734591319957907，不收。edit_history 仅自身。
+- **official 100→100（+1/−1 cap）：** MetaVR_Official 2133715612840976488。丢掉最旧 1 条：XREAL_Global 2127614426672967999 “What if the world around you became part of your instrument? 🎵”。lastBuildDate 更新为 Fri, 18 Dec 2026 04:03:13 GMT。
+- **media-kol 100→100（+1/−1 cap）：** SadlyItsBradley 2133717913274077689（合成自回复 2133718368163147916）。丢掉最旧 1 条：Dilmerv 2125685976349421768 “For the next 2–3 weeks, I’m going to be extremely busy!”。lastBuildDate 更新为 Fri, 18 Dec 2026 04:03:13 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-18 08:00 BJT official +3、media-kol +3（fd633c4）。
+
+## 上一轮有记录：2026-12-18 08:00 BJT
 
 - 预检 18 账号。对比基准是上一有记录轮次（00:00 BJT 2026-12-18）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、VRChat、MetaVRDevs、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
 - PICOXR most_recent 2133561030358008104 → 2133638026811396372。原创 1 条 2133638026811396372（2026-12-17T18:58:41.000Z）“See every detail. Read every word. Work in a whole new way.”，PICO 预告“virtual space”成为 productivity hub、Something new is coming，XR 相关，初筛留下。视频 t.co 换成 /video/1。回复数 0，无自回复。edit_history 仅自身。
