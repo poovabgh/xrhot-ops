@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-18 08:08 PST（例行 00:00 BJT 2026-12-19）。
+最后在本文件手工更新：2026-12-18 16:02 PST（例行 08:00 BJT 2026-12-19）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 18 Dec 2026 12:09:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Fri, 18 Dec 2026 16:08:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Sat, 19 Dec 2026 00:02:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Sat, 19 Dec 2026 00:02:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,7 +15,23 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
-## 本轮：2026-12-19 00:00 BJT
+## 本轮：2026-12-19 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-19）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、getVITURE、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
+- MetaVR_Official most_recent 2133715612840976488 → 2134038146933526880。原创 1 条 2134038146933526880（2026-12-18T21:28:37.000Z）“College Football Playoff games kick off today Watch it live in immersive 180° on Meta Quest!”，College Football Playoff 在 Meta Quest 上以沉浸式 180° 直播，XR 应用与内容，初筛留下。视频 t.co 换成 /video/1。会话内 from:MetaVR_Official 仅根帖，无自回复。edit_history 仅自身。
+- getVITURE most_recent 2133934697814356356 → 2134030441434796168。原创 1 条 2134030441434796168（2026-12-18T20:58:00.000Z）“2026 was big. 2027 is bigger.”，VITURE 2026 回顾（融资、美国第一、收藏版、最大屏幕、门店）并预告 Next Big Leap 登陆 CES 2027，XR 公司业务与展会，初筛留下。长帖取 note_tweet 全文；博客 t.co 换成 https://www.viture.com/blog/viture-2026-in-review ，视频 t.co 换成 /video/1。会话内仅根帖。edit_history 仅自身。
+- VRChat most_recent 2133669225940074758 → 2134076255624638611。原创 3 条，均留下：2134076255624638611（2026-12-19T00:00:03.000Z）“.@thewildcardclub 's Holiday Clubhouse opens in VRChat on December 22!”；2134030945422336089（2026-12-18T21:00:00.000Z）“LAST CHANCE: Watch Hatsune Miku performances in VRChat for free!”；2133985985130106937（2026-12-18T18:01:21.000Z）“bring a friend to NYE and you’ll both receive Foldy, the Binder Clip Companion!”。均为 VRChat 内活动/世界，XR 应用与内容。长帖取 note_tweet 全文。Holiday Clubhouse 图片 t.co 换成 /photo/1；Hatsune 链接 t.co 换成 https://www.discovervr.chat/miku/playback/ ；NYE 链接换成 https://vrch.at/nye27-x ，图片 t.co 换成 /photo/1。三条会话内 from:VRChat 均仅根帖。edit_history 仅自身。
+- BeatSaber most_recent 2133565430535000229 → 2133998487188451360。原创 1 条 2133998487188451360（2026-12-18T18:51:01.000Z）“Mood check: which Heavy Hitters skull are you today?”，Beat Saber Heavy Hitters，XR 游戏内容，初筛留下。图片 t.co 换成 /photo/1。会话内仅根帖。edit_history 仅自身。
+- nathie most_recent 2133919919351742782 → 2134063938350485649。原创根帖 2134017438547132679（2026-12-18T20:06:20.000Z）“This is still one of the best looking VR games out there”，VR 游戏，初筛留下；自回复 2134017969436938479 “Check out Kayak Mirage here:” 合成进该条，链接换成 https://kayakvr.com/ ，视频 t.co 换成 /video/1。其余 2 条为回复 @NoContextHumans 与 @drewsibert，不收。edit_history 仅自身。
+- Dilmerv most_recent 2133951270868439319 → 2134059692360073484。since_id 后 6 条均为回复他人（Salt Lake City 生活帖会话及 iPhone 屏幕维修会话），无原创，入库 0。
+- SadlyItsBradley most_recent 2133734591319957907 → 2134066683761525240。原创留下 3 条：2134037361621340486（2026-12-18T21:25:30.000Z）“Hi, I’m Brad! NEW 3D VIDEO!”，Splattery XR 工具与 Gaussian Splatting，链接换成 https://youtu.be/--isIQ1EJAk ，会话内作者回复均为回复他人，不合成；2133984005640827233（2026-12-18T17:53:29.000Z）引用自己的 2133972895776850386，正文后附引用帖链接与“引用 @SadlyItsBradley：”及被引全文；2133972895776850386（2026-12-18T17:09:20.000Z）“It seems that YouTube’s MV-HEVC uploads don’t support 60fps uploads correctly?”，YouTube 3D/MV-HEVC 上传问题，与其 3D 视频相关，拿不准留下。其余为回复他人，另有纯转发 RT @EOZ_VR 2133963069428482511，不收。edit_history 仅自身。
+- **official 100→100（+6/−6 cap）：** VRChat 2134076255624638611、MetaVR_Official 2134038146933526880、VRChat 2134030945422336089、getVITURE 2134030441434796168、BeatSaber 2133998487188451360、VRChat 2133985985130106937。丢掉最旧 6 条：MetaVRDevs 2127832063617511895 “Where are players leaving your in-app purchase (IAP) flow?”、VRChat 2127825107712344359 “Have a shoutout you'd like to make in our New Year's 2027 world?”、Play_for_dream 2127825058198425869 “🎮 3 VR games worth checking out!”、MetaVR_Official 2127815751189090418 “Catch up with Quest this holiday season!”、getVITURE 2127794876611698818 “⚔️ 5 TGA nominations deserve more than a small screen.”、magicleap 2127750814337040542 “Big news: We’re expanding in Texas with a new 167,000 sq. ft. headquarters and advanced waveguide manufacturing facility”。lastBuildDate 更新为 Sat, 19 Dec 2026 00:02:15 GMT。
+- **media-kol 100→100（+4/−4 cap）：** SadlyItsBradley 2134037361621340486、nathie 2134017438547132679（合成自回复 2134017969436938479）、SadlyItsBradley 2133984005640827233、SadlyItsBradley 2133972895776850386。丢掉最旧 4 条：Dilmerv 2125845038898843959 “This is such a cool crossover of AI agents and Quest 👏”、Dilmerv 2125836978537025765 “Here’s a quick Meta VR Glasses / Quest performance tip! 👇”、Dilmerv 2125816855403073832 “I’ve been thinking about this quite a bit while polishing my latest MR games.”、Dilmerv 2125767482640076866 “Added an optional Comic Look to Hand Skate 🛹”。lastBuildDate 更新为 Sat, 19 Dec 2026 00:02:15 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-19 00:00 BJT media-kol +1（4dbb104）。
+
+## 上一轮有记录：2026-12-19 00:00 BJT
+
 
 - 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-18）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：getVITURE、ARealityEvent、nathie、Dilmerv。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
 - getVITURE most_recent 2133589285940957678 → 2133934697814356356。since_id 后 1 条为回复 @MichaelTheGrey_（2133934697814356356，固件/售后支持），exclude replies+retweets 后 result_count 0，无原创，入库 0。

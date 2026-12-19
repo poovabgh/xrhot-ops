@@ -4,8 +4,64 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Fri, 18 Dec 2026 16:08:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:02:15 GMT</lastBuildDate>
     
+    <item>
+      <title>Hi, I’m Brad!</title>
+      <link>https://x.com/SadlyItsBradley/status/2134037361621340486</link>
+      <guid isPermaLink="false">2134037361621340486</guid>
+      <pubDate>Fri, 18 Dec 2026 21:25:30 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[Hi, I’m Brad! NEW 3D VIDEO!
+
+Splattery is my XR toy box for turning real objects into things you can play with via Gaussian Splatting
+
+Like driving scanned cars, cutting virtual bonsai gardens, and fighting a Halo 3 Scarab with a real life RC truck
+
+https://youtu.be/--isIQ1EJAk]]></content:encoded>
+    </item>
+    <item>
+      <title>This is still one of the best looking VR games out there</title>
+      <link>https://x.com/nathie/status/2134017438547132679</link>
+      <guid isPermaLink="false">2134017438547132679</guid>
+      <pubDate>Fri, 18 Dec 2026 20:06:20 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[This is still one of the best looking VR games out there https://x.com/nathie/status/2134017438547132679/video/1
+
+Check out Kayak Mirage here: https://kayakvr.com/]]></content:encoded>
+    </item>
+    <item>
+      <title>New Video is still releasing today, likely in a couple of hours, after I figure out this YouTube 3D upload mess</title>
+      <link>https://x.com/SadlyItsBradley/status/2133984005640827233</link>
+      <guid isPermaLink="false">2133984005640827233</guid>
+      <pubDate>Fri, 18 Dec 2026 17:53:29 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[New Video is still releasing today, likely in a couple of hours, after I figure out this YouTube 3D upload mess
+
+I am quite excited about this one, I hope you enjoy! https://x.com/SadlyItsBradley/status/2133972895776850386
+
+引用 @SadlyItsBradley：It seems that YouTube’s MV-HEVC uploads don’t support 60fps uploads correctly?
+
+What an absolute joke of “support”
+
+Absolutely no information about these things on their docs pages
+
+So let’s tally it up: no HDR, 8-Bit color only, nothing except Rec 709, and no 60fps]]></content:encoded>
+    </item>
+    <item>
+      <title>It seems that YouTube’s MV-HEVC uploads don’t support 60fps uploads correctly?</title>
+      <link>https://x.com/SadlyItsBradley/status/2133972895776850386</link>
+      <guid isPermaLink="false">2133972895776850386</guid>
+      <pubDate>Fri, 18 Dec 2026 17:09:20 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[It seems that YouTube’s MV-HEVC uploads don’t support 60fps uploads correctly?
+
+What an absolute joke of “support”
+
+Absolutely no information about these things on their docs pages
+
+So let’s tally it up: no HDR, 8-Bit color only, nothing except Rec 709, and no 60fps]]></content:encoded>
+    </item>
     <item>
       <title>While I’m obviously hoping for the best, I really wonder what Meta’s next move will be if the Meta VR glasses end up not selling well.</title>
       <link>https://x.com/nathie/status/2133919919351742782</link>
@@ -1416,66 +1472,6 @@ Hands-first MR on a tabletop has so much potential 🙌
 https://x.com/Dilmerv/status/2125953232375570693/video/1
 
 Credit to the devs, u/HebrewPorkSword and their brother. Check out their post here 👉 https://redd.it/1y0b67w]]></content:encoded>
-    </item>
-<item>
-      <title>This is such a cool crossover of AI agents and Quest 👏</title>
-      <link>https://x.com/Dilmerv/status/2125845038898843959</link>
-      <guid isPermaLink="false">2125845038898843959</guid>
-      <pubDate>Thu, 26 Nov 2026 06:52:08 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[This is such a cool crossover of AI agents and Quest 👏
-
-@StefanMaier built a connecting app so their Hermes agent can work in VR on Quest 3 / 3S, and they're already thinking about Meta VR Glasses too.
-
-Love seeing devs experiment like this. Go give it some love 🙌
-https://x.com/StefanMaier/status/2125603661950886344
-
-引用 @StefanMaier：As a VR guy I wanted to have my @NousResearch Hermes Agent Talaria also in VR - so I made a connecting app for Meta Quest 3 / 3S for fun. But it already runs pretty good and could be also a good fit for the new Meta VR Glasses (and other devices) 😀
-AI and VR are a great fit!
-https://x.com/StefanMaier/status/2125603661950886344/video/1
-https://x.com/StefanMaier/status/2125243511830110590]]></content:encoded>
-    </item>
-<item>
-      <title>Here’s a quick Meta VR Glasses / Quest performance tip! 👇</title>
-      <link>https://x.com/Dilmerv/status/2125836978537025765</link>
-      <guid isPermaLink="false">2125836978537025765</guid>
-      <pubDate>Thu, 26 Nov 2026 06:20:06 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Here’s a quick Meta VR Glasses / Quest performance tip! 👇 
-
-If your VR game is stuttering, capture a 10-second Perfetto trace to help investigate CPU and GPU bottlenecks.
-
-> metavr perf capture --duration 10000
-https://x.com/Dilmerv/status/2125836978537025765/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>I’ve been thinking about this quite a bit while polishing my latest MR games.</title>
-      <link>https://x.com/Dilmerv/status/2125816855403073832</link>
-      <guid isPermaLink="false">2125816855403073832</guid>
-      <pubDate>Thu, 26 Nov 2026 05:00:08 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[I’ve been thinking about this quite a bit while polishing my latest MR games.
-
-Imagine someone tries your VR/MR game for the first time. You have just 60 seconds to convince them to keep playing.
-
-What’s the ONE thing you’d focus on?
-
-For me, it’s onboarding! Making sure players immediately understand the core mechanics, experience what makes the game fun, and feel excited to keep playing.
-
-Curious what everyone thinks!]]></content:encoded>
-    </item>
-<item>
-      <title>Added an optional Comic Look to Hand Skate 🛹</title>
-      <link>https://x.com/Dilmerv/status/2125767482640076866</link>
-      <guid isPermaLink="false">2125767482640076866</guid>
-      <pubDate>Thu, 26 Nov 2026 01:43:57 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Added an optional Comic Look to Hand Skate 🛹
-
-Bold colors, ink outlines, and printed shadows, with a toggle to switch it on or off.
-
-XR devs, what do you think? Would you play with this enabled, stick with the original, or try another visual style?
-https://x.com/Dilmerv/status/2125767482640076866/video/1]]></content:encoded>
     </item>
 </channel>
 </rss>
