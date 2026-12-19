@@ -4,7 +4,43 @@
     <title>X · XR 官方账号</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>MetaVR_Official / PICOXR / htcvive / BigscreenVR / XREAL_Global / RokidGlobal / getVITURE / pimaxofficial / Play_for_dream / PICOXR_Dev / MetaVRDevs / magicleap / VRChat / BeatSaber 的帖子</description>
-    <lastBuildDate>Sat, 19 Dec 2026 00:02:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:09:45 GMT</lastBuildDate>
+    <item>
+      <title>“Design for the window, not the world.” 💡</title>
+      <link>https://x.com/PICOXR_Dev/status/2134177488733655182</link>
+      <guid isPermaLink="false">2134177488733655182</guid>
+      <pubDate>Sat, 19 Dec 2026 06:42:19 GMT</pubDate>
+      <dc:creator>PICOXR_Dev</dc:creator>
+      <content:encoded><![CDATA[“Design for the window, not the world.” 💡
+
+Love this approach to designing for Shared Space. Sometimes, a great spatial experience is about doing less, but doing it well. https://x.com/vtech_studio/status/2133178643631538643
+
+引用 @vtech_studio：I built a calm focus room that lives as a spatial window on PICO — not an app that takes over your headset. 🧘
+
+Pico Focus Room: a 4s-in / 4s-out breathing ring + 25-minute focus timer, in Kotlin with the PICO Spatial SDK. Two verified projects in, and the biggest lesson so far: design for the window, not the world — fewer elements, larger type, one clear action.
+
+What would make a focus window genuinely useful in-headset for you?
+
+@PICOXR_Dev #PICOSpaceProgram #SpatialComputing]]></content:encoded>
+    </item>
+    <item>
+      <title>The Skydive trend just took a spatial turn! 🪂 #Skydive</title>
+      <link>https://x.com/PICOXR_Dev/status/2134176721175969835</link>
+      <guid isPermaLink="false">2134176721175969835</guid>
+      <pubDate>Sat, 19 Dec 2026 06:39:16 GMT</pubDate>
+      <dc:creator>PICOXR_Dev</dc:creator>
+      <content:encoded><![CDATA[The Skydive trend just took a spatial turn! 🪂 #Skydive https://x.com/rongxuanmu/status/2133637933861404699
+
+引用 @rongxuanmu：Thanks for inspiring me, @h4nkdog!
+
+Skydive in XR syncs desktop info, with GUI & command line control. @OpenAIDevs 
+
+PICO Space Pro: eye tracking & environment detection. @PICOXR @PICOXR_Dev 
+
+Assets: @Polyfork3d by @lucas_martinic.
+
+Video has edits; latency isn't as low as in 2D. https://x.com/rongxuanmu/status/2133637933861404699/video/1 https://x.com/rongxuanmu/status/2133268737071726700]]></content:encoded>
+    </item>
     <item>
       <title>.@thewildcardclub 's Holiday Clubhouse opens in VRChat on December 22!</title>
       <link>https://x.com/VRChat/status/2134076255624638611</link>
@@ -1570,27 +1606,6 @@ Where will your creativity take you?
 
 Android XR is a trademark of Google LLC.
 https://x.com/XREAL_Global/status/2127976647475314724/video/1]]></content:encoded>
-    </item>
-        <item>
-      <title>You know that one pair of glasses you actually reach for?</title>
-      <link>https://x.com/htcvive/status/2127885366485037174</link>
-      <guid isPermaLink="false">2127885366485037174</guid>
-      <pubDate>Tue, 01 Dec 2026 21:59:40 GMT</pubDate>
-      <dc:creator>htcvive</dc:creator>
-      <content:encoded><![CDATA[You know that one pair of glasses you actually reach for? These turn into that.
-
-Open-ear speakers so you still hear everything around you, ZEISS UV400 lenses, and a camera you'll forget is there until you want it.
-
-$349.99, down from $499. https://x.com/htcvive/status/2127885366485037174/photo/1]]></content:encoded>
-    </item>
-    <item>
-      <title>Who else is still thinking about the Dancing with the Stars finale? 🥹😭</title>
-      <link>https://x.com/BeatSaber/status/2127866912587600199</link>
-      <guid isPermaLink="false">2127866912587600199</guid>
-      <pubDate>Tue, 01 Dec 2026 20:46:20 GMT</pubDate>
-      <dc:creator>BeatSaber</dc:creator>
-      <content:encoded><![CDATA[Who else is still thinking about the Dancing with the Stars finale? 🥹😭 
-Time to hop back into "Numb" by Linkin Park! https://x.com/BeatSaber/status/2127866912587600199/video/1]]></content:encoded>
     </item>
 </channel>
 </rss>

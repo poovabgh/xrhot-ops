@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-18 16:02 PST（例行 08:00 BJT 2026-12-19）。
+最后在本文件手工更新：2026-12-19 00:10 PST（例行 16:00 BJT 2026-12-19）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sat, 19 Dec 2026 00:02:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Sat, 19 Dec 2026 08:09:45 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Sat, 19 Dec 2026 00:02:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,16 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+## 本轮：2026-12-19 16:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（12:00 BJT 2026-12-19，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR_Dev、Dilmerv。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
+- PICOXR_Dev most_recent 2131616171640430911 → 2134177488733655182。原创 2 条，均为引用帖，均留下：2134177488733655182（2026-12-19T06:42:19.000Z）“Design for the window, not the world.”，引用 @vtech_studio 2133178643631538643 的 PICO Spatial SDK 空间窗口设计，XR 技术与开发工具，初筛留下；被引帖取 note_tweet 全文。2134176721175969835（2026-12-19T06:39:16.000Z）“The Skydive trend just took a spatial turn! 🪂 #Skydive”，引用 @rongxuanmu 2133637933861404699 的 Skydive in XR / PICO Space Pro，XR 应用与技术，初筛留下；被引帖取 note_tweet 全文，视频 t.co 换成 /video/1，被引帖内引用链接换成 https://x.com/rongxuanmu/status/2133268737071726700 。两条引用链接 t.co 分别换成 https://x.com/vtech_studio/status/2133178643631538643 与 https://x.com/rongxuanmu/status/2133637933861404699 ，正文末附“引用 @账号：”及被引全文。两条会话内 from:PICOXR_Dev 均仅根帖。edit_history 仅自身。
+- Dilmerv most_recent 2134059692360073484 → 2134162377503584730。since_id 后 1 条 2134162377503584730 为回复 @lucas_martinic，exclude 后 result_count 0，无原创，入库 0。
+- **official 100→100（+2/−2 cap）：** PICOXR_Dev 2134177488733655182、PICOXR_Dev 2134176721175969835。丢掉最旧 2 条：htcvive 2127885366485037174 “You know that one pair of glasses you actually reach for?”、BeatSaber 2127866912587600199 “Who else is still thinking about the Dancing with the Stars finale? 🥹😭”。lastBuildDate 更新为 Sat, 19 Dec 2026 08:09:45 GMT。
+- **media-kol 100 不变（+0）。** lastBuildDate 保持 Sat, 19 Dec 2026 00:02:15 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-19 08:00 BJT official +6、media-kol +4（fd8c426）。
+
 ## 本轮：2026-12-19 08:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-19）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、getVITURE、VRChat、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
