@@ -4,8 +4,46 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Sat, 19 Dec 2026 00:02:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:08:39 GMT</lastBuildDate>
     
+    <item>
+      <title>Honestly, looking back at this past year at Meta, it’s crazy how much we were encouraged to push the limits of what we could do with AI!</title>
+      <link>https://x.com/Dilmerv/status/2134436167403590121</link>
+      <guid isPermaLink="false">2134436167403590121</guid>
+      <pubDate>Sat, 19 Dec 2026 23:50:12 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Honestly, looking back at this past year at Meta, it’s crazy how much we were encouraged to push the limits of what we could do with AI! It was challenging at times, but I’m so glad we were pushed out of our comfort zones. It allowed me to experiment with AI in ways I never had before.
+
+I’m especially proud to have led many of these efforts to bring agentic workflows to VR developers. Every talk I gave this year focused on these tools and how we could leverage them to build VR/MR experiences.
+
+Seeing how devs work today compared to just a year ago pretty much confirms the gut feeling I had back then about where we were headed.
+
+And honestly, I think we’re just getting started!]]></content:encoded>
+    </item>
+    <item>
+      <title>I miss the days when PlayStation made VR commercials for the holidays.</title>
+      <link>https://x.com/nathie/status/2134425685141930436</link>
+      <guid isPermaLink="false">2134425685141930436</guid>
+      <pubDate>Sat, 19 Dec 2026 23:08:33 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[I miss the days when PlayStation made VR commercials for the holidays. https://x.com/nathie/status/2134425685141930436/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Honestly, I am so excited for Meta VR Glasses coming next spring! 🚀🕶️</title>
+      <link>https://x.com/Dilmerv/status/2134409371904102535</link>
+      <guid isPermaLink="false">2134409371904102535</guid>
+      <pubDate>Sat, 19 Dec 2026 22:03:44 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Honestly, I am so excited for Meta VR Glasses coming next spring! 🚀🕶️
+
+It's an incredible, super lightweight device that's going to unlock so many new kinds of experiences, and I love thinking about how a lot of them will work right alongside Quest too.
+
+We launched the Meta VR Start Developer Competition this year, and I was genuinely blown away by the submissions and the possibilities developers came up with. I can't wait to see what everyone builds next year once the glasses are out.
+
+Huge thank you to everyone who participated in this year's competition. So excited for what's ahead! 
+
+💡For additional context, here's a sneak peek from a video we released on the Meta for Developers YouTube channel talking about Meta VR Glasses and all the cool dev tools we announced this year. Definitely recommend watching it. https://x.com/Dilmerv/status/2134409371904102535/video/1]]></content:encoded>
+    </item>
     <item>
       <title>Hi, I’m Brad!</title>
       <link>https://x.com/SadlyItsBradley/status/2134037361621340486</link>
@@ -1426,52 +1464,6 @@ metavr docs search "passthrough"
 metavr asset search "office chair"
 
 Docs: https://developers.meta.com/vr/essentials/metavr-overview/]]></content:encoded>
-    </item>
-<item>
-      <title>XR devs, if you're using an AI coding agent with Meta XR SDKs, install the official Meta VR agent skills so it has real </title>
-      <link>https://x.com/Dilmerv/status/2126013737739911372</link>
-      <guid isPermaLink="false">2126013737739911372</guid>
-      <pubDate>Thu, 26 Nov 2026 18:02:29 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[XR devs, if you're using an AI coding agent with Meta XR SDKs, install the official Meta VR agent skills so it has real workflow context 👏
-
-A simple way to do it:
-
-> metavr skills install --all
-
-That gives your agent the steps for common VR/MR tasks, instead of guessing.
-
-Docs here: https://developers.meta.com/vr/essentials/agent-skills/
-
-Have you tried this with Muse, Claude, or Codex yet?]]></content:encoded>
-    </item>
-<item>
-      <title>VR gaming has officially peaked</title>
-      <link>https://x.com/nathie/status/2126000134173475057</link>
-      <guid isPermaLink="false">2126000134173475057</guid>
-      <pubDate>Thu, 26 Nov 2026 17:08:25 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[VR gaming has officially peaked
-https://x.com/nathie/status/2126000134173475057/video/1
-
-More here! https://www.meta.com/experiences/sock-puppet-superstar/26292615863707429/?srsltid=AYCX9vLYCgcuoxhUAUB3KqJTJu16nzzTBS9SaNszwN6H842SHaHH9FXb]]></content:encoded>
-    </item>
-<item>
-      <title>Came across this mixed reality clip and love the hand interactions!</title>
-      <link>https://x.com/Dilmerv/status/2125953232375570693</link>
-      <guid isPermaLink="false">2125953232375570693</guid>
-      <pubDate>Thu, 26 Nov 2026 14:02:03 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Came across this mixed reality clip and love the hand interactions!
-
-Building a little house on a real table, then using your hands to defend it from a tiny army… circling a soldier with both hands to capture them is such a clever idea 👏
-
-Hands-first MR on a tabletop has so much potential 🙌
-
-💡 What's the most fun hand interaction you've seen in MR lately?
-https://x.com/Dilmerv/status/2125953232375570693/video/1
-
-Credit to the devs, u/HebrewPorkSword and their brother. Check out their post here 👉 https://redd.it/1y0b67w]]></content:encoded>
     </item>
 </channel>
 </rss>

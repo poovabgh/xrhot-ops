@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-19 00:10 PST（例行 16:00 BJT 2026-12-19）。
+最后在本文件手工更新：2026-12-19 16:09 PST（例行 08:00 BJT 2026-12-20）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sat, 19 Dec 2026 08:09:45 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sat, 19 Dec 2026 00:02:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Sun, 20 Dec 2026 00:08:39 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Sun, 20 Dec 2026 00:08:39 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,20 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+## 本轮：2026-12-20 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-20，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、PICOXR_Dev、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、MetaVRDevs、magicleap、VRChat、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
+- BigscreenVR most_recent 2133390246889029916 → 2134431128740344294。原创 3 条，均留下：2134431128740344294 “Storm Drain” VRChat 世界介绍（#WorldsBeyond · 001）；2134419764265255096 单日出货量创公司纪录；2134416756768919959 每日 VRChat 世界系列开篇。
+- PICOXR_Dev most_recent 2134177488733655182 → 2134324107089228231。since_id 后 1 条 2134324107089228231 为回复 @1stBaseFounder，exclude 后 result_count 0，无原创，入库 0。
+- BeatSaber most_recent 2133998487188451360 → 2134363458392965266。原创 1 条 2134363458392965266 “4 AM. The bar is empty.”，Beat Saber 官方内容，留下。
+- nathie most_recent 2134307108749484406 → 2134425685141930436。原创 1 条 2134425685141930436 “I miss the days when PlayStation made VR commercials for the holidays.”，留下。
+- Dilmerv most_recent 2134162377503584730 → 2134436167403590121。原创 3 条：2134436167403590121 回顾一年为 VR 开发者引入 agentic workflows，留下；2134426837095002129 引用 @eladgil 谈通用 AI 2027，XR 无关，丢弃；2134409371904102535 Meta VR Glasses 与 Meta VR Start 开发者竞赛，留下。
+- SadlyItsBradley most_recent 2134304055262409003 → 2134433243500081408。since_id 后 3 条均为转发/回复（RT 2134433243500081408、回复 2134363866968539357、RT 2134335635599106388），exclude 后 result_count 0，入库 0。
+- **official 100→100（+4/−4 cap）：** BigscreenVR 2134431128740344294、BigscreenVR 2134419764265255096、BigscreenVR 2134416756768919959、BeatSaber 2134363458392965266。丢掉最旧 4 条：VRChat 2128192087913046154、RokidGlobal 2128142145504661910、PICOXR 2128051599956197533、XREAL_Global 2127976647475314724。lastBuildDate 更新为 Sun, 20 Dec 2026 00:08:39 GMT。
+- **media-kol 100→100（+3/−3 cap）：** Dilmerv 2134436167403590121、nathie 2134425685141930436、Dilmerv 2134409371904102535。丢掉最旧 3 条：Dilmerv 2126013737739911372、nathie 2126000134173475057、Dilmerv 2125953232375570693。lastBuildDate 更新为 Sun, 20 Dec 2026 00:08:39 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-19 16:00 BJT official +2（1cbcef7）。
+
 ## 本轮：2026-12-19 16:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（12:00 BJT 2026-12-19，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR_Dev、Dilmerv。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、SadlyItsBradley。无 most_recent 低于 watermark，未做删帖核对。
