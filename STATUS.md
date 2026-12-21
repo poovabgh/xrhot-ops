@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-19 16:09 PST（例行 08:00 BJT 2026-12-20）。
+最后在本文件手工更新：2026-12-20 16:11 PST（例行 08:00 BJT 2026-12-21）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sun, 20 Dec 2026 00:08:39 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sun, 20 Dec 2026 00:08:39 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Mon, 21 Dec 2026 00:10:54 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Mon, 21 Dec 2026 00:10:54 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,19 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+## 本轮：2026-12-21 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-21，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
+- BigscreenVR most_recent 2134679952301932717 → 2134793513443483956。原创 2 条，均留下：2134793513443483956（2026-12-20T23:30:10.000Z）“Audio Orbs” VRChat 世界介绍（#WorldsBeyond · 002），世界链接 t.co 换成 https://vrchat.com/home/world/wrld_5edb4d7d-2400-49f8-bae1-a8eb48a258e2 ，4 张图片 t.co 换成 /photo/1–/photo/4；2134687057499054503（2026-12-20T16:27:09.000Z）“Only 40 Hours left to enter!”，引用自己的 Bigscreen × VRChat 圣诞头显抽奖帖 2130709559811383711，正文末附“引用 @BigscreenVR：”及被引全文，引用链接 t.co 换成 https://x.com/BigscreenVR/status/2130709559811383711 ，被引帖内 t.co 换成 https://gleam.io/BKi0B/bigscreen-beyond-2e-giveaway 与 /photo/1。两条会话内无 BigscreenVR 自回复。edit_history 仅自身。
+- BeatSaber most_recent 2134363458392965266 → 2134692057931305348。原创 1 条 2134692057931305348（2026-12-20T16:47:01.000Z）“Which Rock Mixtape 2: Heavy Hitters map is this? 🤔”，Beat Saber 官方内容，留下；图片 t.co 换成 /photo/1。会话内无 BeatSaber 自回复。edit_history 仅自身。
+- nathie most_recent 2134635517463638084 → 2134796990269505968。since_id 后 2 条均为回复他人（2134796990269505968 @MdeavorVP、2134690281870254591 @KusskussR），exclude 后 result_count 0，无原创，入库 0。
+- Dilmerv most_recent 2134654222591557635 → 2134767366080970884。原创 1 条 2134732616544948508（2026-12-20T19:28:11.000Z）“One of the things that excites me most about Meta VR Glasses is seeing a whole new wave of people jump into VR in 2027!”，Meta VR Glasses，留下；视频 t.co 换成 /video/1。会话内 Dilmerv 的回复均为回复他人，不合成。其余为转发（RT 自己的 2134436167403590121 等）与回复他人，不收。edit_history 仅自身。
+- SadlyItsBradley most_recent 2134460452365042001 → 2134747411453215108。since_id 后新增为转发 2134747411453215108（RT @GAMERTAGVR），exclude 后 result_count 0，无原创，入库 0。
+- **official 100→100（+3/−3 cap）：** BigscreenVR 2134793513443483956、BeatSaber 2134692057931305348、BigscreenVR 2134687057499054503。丢掉最旧 3 条：getVITURE 2128589455963345218 “Black Friday verdict is in. 🏆”、PICOXR 2128473387072950396 “What would you prefer to have on a VR headset:”、PICOXR_Dev 2128391487230779867 “From a Three.js web page to an immersive MR/VR game on PICO Space Pro! 🐇”。lastBuildDate 更新为 Mon, 21 Dec 2026 00:10:54 GMT。
+- **media-kol 100→100（+1/−1 cap）：** Dilmerv 2134732616544948508。丢掉最旧 1 条：Dilmerv 2126058519543546367 “Using Codex, Muse, or Claude for Quest dev? Connect it to the Meta VR CLI's MCP server.”。lastBuildDate 更新为 Mon, 21 Dec 2026 00:10:54 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-20 08:00 BJT official +4、media-kol +3（6eb4027）。
+
 ## 本轮：2026-12-20 08:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-20，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、PICOXR_Dev、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、MetaVRDevs、magicleap、VRChat、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。

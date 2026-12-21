@@ -4,8 +4,18 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Sun, 20 Dec 2026 00:08:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:10:54 GMT</lastBuildDate>
     
+    <item>
+      <title>One of the things that excites me most about Meta VR Glasses is seeing a whole new wave of people jump into VR in 2027! 🕶️🚀</title>
+      <link>https://x.com/Dilmerv/status/2134732616544948508</link>
+      <guid isPermaLink="false">2134732616544948508</guid>
+      <pubDate>Sun, 20 Dec 2026 19:28:11 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[One of the things that excites me most about Meta VR Glasses is seeing a whole new wave of people jump into VR in 2027! 🕶️🚀
+
+Devs, what are you building today that could become someone’s very first VR experience? https://x.com/Dilmerv/status/2134732616544948508/video/1]]></content:encoded>
+    </item>
     <item>
       <title>Honestly, looking back at this past year at Meta, it’s crazy how much we were encouraged to push the limits of what we could do with AI!</title>
       <link>https://x.com/Dilmerv/status/2134436167403590121</link>
@@ -1426,44 +1436,6 @@ Added a character to the park to give the game more life, so it doesn't feel emp
 
 I may have the NPC challenge the player, coach the player, or perhaps I may just leave it to keep the game more alive. Thoughts?
 https://x.com/Dilmerv/status/2126096153372701104/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>Using Codex, Muse, or Claude for Quest dev? Connect it to the Meta VR CLI's MCP server.</title>
-      <link>https://x.com/Dilmerv/status/2126058519543546367</link>
-      <guid isPermaLink="false">2126058519543546367</guid>
-      <pubDate>Thu, 26 Nov 2026 21:00:25 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Using Codex, Muse, or Claude for Quest dev? Connect it to the Meta VR CLI's MCP server.
-
-Now it can install your build, launch it, grab a headset screenshot and read the logs on its own.
-
-These are the commands it runs for you 👇
-https://x.com/Dilmerv/status/2126058519543546367/photo/1
-
-Check your setup and device:
-
-metavr doctor
-metavr device list
-metavr device health-check
-
-Install and launch:
-
-metavr app install build.apk -r
-metavr app launch com[.]your[.]app --verify
-
---verify checks the logs for a launch crash.
-
-See what's happening:
-
-metavr capture screenshot
-metavr log -l E -n 200
-
-Bonus, no headset needed:
-
-metavr docs search "passthrough"
-metavr asset search "office chair"
-
-Docs: https://developers.meta.com/vr/essentials/metavr-overview/]]></content:encoded>
     </item>
 </channel>
 </rss>
