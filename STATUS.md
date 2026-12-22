@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-21 16:10 PST（例行 08:00 BJT 2026-12-22）。
+最后在本文件手工更新：2026-12-21 20:09 PST（例行 12:00 BJT 2026-12-22）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Tue, 22 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Tue, 22 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Tue, 22 Dec 2026 04:08:36 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Tue, 22 Dec 2026 04:08:36 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,21 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+## 本轮：2026-12-22 12:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-22）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、XREAL_Global、getVITURE、PICOXR_Dev、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、RokidGlobal、pimaxofficial、Play_for_dream、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，属入库前编辑，无作者编辑、无删帖。
+- BigscreenVR most_recent 2135155911496962421 → 2135194385847574908。原创（引用自己）1 条 2135194385847574908（2026-12-22T02:03:06.000Z）“Only 5 HOURS left to join our giveaway in collaboration with @VRChat.”，引用自己的 Bigscreen × VRChat 圣诞头显抽奖帖 2130709559811383711，XR 设备活动，初筛留下；正文末附“引用 @BigscreenVR：”及被引全文，抽奖链接 t.co 换成 https://gleam.io/BKi0B/bigscreen-beyond-2e-giveaway ，引用链接 t.co 换成 https://x.com/BigscreenVR/status/2130709559811383711 ，被引帖图片换成 /photo/1。会话内 from:BigscreenVR 仅根帖，无自回复。edit_history 仅自身。
+- XREAL_Global most_recent 2133470722563711456 → 2135193609565557141。原创 1 条 2135193609565557141（2026-12-22T02:00:01.000Z）“Different perspectives. Endless possibilities.”，XREAL AURA AR 眼镜宣传视频，XR 设备，留下；视频 t.co 换成 /video/1。会话内无 XREAL_Global 自回复。edit_history 仅自身。
+- getVITURE most_recent 2135121520678551782 → 2135213415312535752。该最新 id 是回复 @Rydeen（2135213415312535752 “SpaceWalker is going SPATIAL. 🔥 More to come very soon!”），不收。原创（引用）1 条 2135183676967420131（2026-12-22T01:20:33.000Z）“Some boxes you open. This one jacks you in. ⚡”，引用 @XXIV_Concept 2135120603501986207 “Any Cyberpunk Edgerunners fans in here? 👀”；VITURE 为 XR 眼镜品牌，正文未点明产品，按拿不准留下；引用链接 t.co 换成 https://x.com/XXIV_Concept/status/2135120603501986207 ，正文末附“引用 @XXIV_Concept：”及被引全文，被引帖 2 张图片换成 /photo/1、/photo/2。会话内 from:getVITURE 仅根帖，无自回复。edit_history 仅自身。
+- PICOXR_Dev most_recent 2134324107089228231 → 2135222520949481597。新增为转发 PICOXR 已入库帖（RT 2135057924527411645），exclude replies,retweets 后 result_count 0，无原创，入库 0。
+- nathie most_recent 2135138369533550905 → 2135177574422565329。原创串帖 1 条：根帖 2135177233883099319（2026-12-22T00:54:56.000Z）“You can now play GTA 6 using a VR treadmill”，VR 跑步机配件与 VR 游戏内容，留下；视频 t.co 换成 /video/1。自回复 2135177574422565329 “Learn more about Virtuix Omni here:” 合成进该条，链接 t.co 换成 https://virtuix.com/omni-one?srsltid=AY6E961CAWjNbngEotBW-uWrmDwk_J11jJhtOUt7BqDzSg_R-0E4Os50 。since_id 后另有已合成的旧自回复 2135138369533550905，不重复处理。edit_history 仅自身。
+- Dilmerv most_recent 2135091111282852296 → 2135190157238378694。since_id 后新增均为回复他人（2135190157238378694 @V_Kurbatov、2135181840122314776 @josethevrtech 等），exclude 后 result_count 0，无原创，入库 0。
+- SadlyItsBradley most_recent 2135150034895380861 → 2135200828449251696。该最新 id 是回复 @iRainbowsaur，不收。exclude 后 result_count 1：自回复 2135192258286858494（2026-12-22T01:54:38.000Z）“Reeling in the details a bit further / Looks great in low lighting!”，回复自己已入库的根帖 2135108789888032890，按自串帖合成规则追加到该条正文末尾（参照 2026-11-19 RokidGlobal thread-append 先例），视频 t.co 换成 /video/1；标题、guid、pubDate、link 不变。其余新增为回复他人与转发（RT @NesteaTV、RT 自己的 2135192258286858494、RT @GAMERTAGVR），不收。edit_history 仅自身。
+- **official 100→100（+3/−3 cap）：** BigscreenVR 2135194385847574908、XREAL_Global 2135193609565557141、getVITURE 2135183676967420131。丢掉最旧 3 条：VRChat 2128958312104558936 “Winter is here – you know what that means!”、getVITURE 2128927869695086951 “"Once you try them, it’s easy to see why (they are) on the rise."”、MetaVR_Official 2128921158506659981 “ICYMI: Don’t worry, it’s ketchup.”。lastBuildDate 更新为 Tue, 22 Dec 2026 04:08:36 GMT。
+- **media-kol 100→100（+1/−1 cap）：** nathie 2135177233883099319；另 SadlyItsBradley 2135108789888032890 thread-append 自回复 2135192258286858494（不占条数）。丢掉最旧 1 条：Dilmerv 2126126411886805144 “Guys, three useful Meta VR CLI checks before testing your Quest app! 👇”。lastBuildDate 更新为 Tue, 22 Dec 2026 04:08:36 GMT。
+- 除上述 thread-append 外，已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-22 08:00 BJT official +4、media-kol +3（f73482a）。
+
 ## 本轮：2026-12-22 08:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-22，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、BigscreenVR、getVITURE、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，属入库前编辑，无作者编辑、无删帖。

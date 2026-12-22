@@ -4,8 +4,18 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Tue, 22 Dec 2026 00:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:08:36 GMT</lastBuildDate>
     
+    <item>
+      <title>You can now play GTA 6 using a VR treadmill</title>
+      <link>https://x.com/nathie/status/2135177233883099319</link>
+      <guid isPermaLink="false">2135177233883099319</guid>
+      <pubDate>Tue, 22 Dec 2026 00:54:56 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[You can now play GTA 6 using a VR treadmill https://x.com/nathie/status/2135177233883099319/video/1
+
+Learn more about Virtuix Omni here: https://virtuix.com/omni-one?srsltid=AY6E961CAWjNbngEotBW-uWrmDwk_J11jJhtOUt7BqDzSg_R-0E4Os50]]></content:encoded>
+    </item>
     <item>
       <title>Here’s the new PICO Space Pro next to the Apple Vision Pro and Meta Quest 3 for scale.</title>
       <link>https://x.com/nathie/status/2135137840090804514</link>
@@ -23,7 +33,11 @@ Source: https://www.reddit.com/r/virtualreality/s/3uBMiU4sWR]]></content:encoded
       <guid isPermaLink="false">2135108789888032890</guid>
       <pubDate>Mon, 21 Dec 2026 20:22:58 GMT</pubDate>
       <dc:creator>SadlyItsBradley</dc:creator>
-      <content:encoded><![CDATA[None of you are ready for the Future that I envision https://x.com/SadlyItsBradley/status/2135108789888032890/video/1]]></content:encoded>
+      <content:encoded><![CDATA[None of you are ready for the Future that I envision https://x.com/SadlyItsBradley/status/2135108789888032890/video/1
+
+Reeling in the details a bit further
+
+Looks great in low lighting! https://x.com/SadlyItsBradley/status/2135192258286858494/video/1]]></content:encoded>
     </item>
     <item>
       <title>Sneak peek of my Christmas video releasing within a couple of days 🐟</title>
@@ -1405,26 +1419,6 @@ https://x.com/Dilmerv/status/2126165750318571737/video/1]]></content:encoded>
 
 I'm so bullish on the hand experiences developers are going to bring into this headset. Eyes and hands as the input. No controllers needed. This is going to be special.
 https://x.com/Dilmerv/status/2126150066008129565/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>Guys, three useful Meta VR CLI checks before testing your Quest app! 👇</title>
-      <link>https://x.com/Dilmerv/status/2126126411886805144</link>
-      <guid isPermaLink="false">2126126411886805144</guid>
-      <pubDate>Fri, 27 Nov 2026 01:30:12 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Guys, three useful Meta VR CLI checks before testing your Quest app! 👇
-
-> metavr doctor
-Finds installed dev tools, including Unity, Java, and the Android SDK.
-
-> metavr device health-check
-Checks Quest connectivity, battery, storage, and UI responsiveness.
-
-> metavr app launch com.example.myapp --verify
-Launches your app and checks recent logs for startup crash signals.
-
-Very useful for catching setup and launch issues early!
-https://x.com/Dilmerv/status/2126126411886805144/video/1]]></content:encoded>
     </item>
 </channel>
 </rss>
