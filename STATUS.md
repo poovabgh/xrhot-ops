@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-20 16:11 PST（例行 08:00 BJT 2026-12-21）。
+最后在本文件手工更新：2026-12-21 16:10 PST（例行 08:00 BJT 2026-12-22）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Mon, 21 Dec 2026 00:10:54 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Mon, 21 Dec 2026 00:10:54 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Tue, 22 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Tue, 22 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,21 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+## 本轮：2026-12-22 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-22，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、BigscreenVR、getVITURE、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，属入库前编辑，无作者编辑、无删帖。
+- PICOXR most_recent 2133638026811396372 → 2135059595316134107。原创串帖 1 条：根帖 2135057924527411645（2026-12-21T17:00:51.000Z）“The PICO Space Pro announcement is coming to CES on January 6, 2027.”，PICO Space Pro 将于 CES 2027 年 1 月 6 日发布，XR 设备与展会，初筛留下。自回复 2135059595316134107（PICO Discord 邀请）合成进该条。图片 t.co 换成 /photo/1；bit.ly 换成 https://discord.com/invite/mmRXtZpRhj 。会话内其余回复来自他人，不合成。edit_history 仅自身。
+- BigscreenVR most_recent 2134793513443483956 → 2135155911496962421。原创 2 条，均留下：2135155911496962421（2026-12-21T23:30:13.000Z）“Complex 7” VRChat 世界介绍（#WorldsBeyond · 003），世界链接 t.co 换成 https://vrchat.com/home/world/wrld_ff414a30-31e3-44bb-9c8e-3d721e895b0b ，4 张图片 t.co 换成 /photo/1–/photo/4；2135049633089069283（2026-12-21T16:27:54.000Z）“Our biggest holiday sale ever 🎄”，Beyond 2e 假日促销，XR 设备价格，链接 t.co 换成 https://store.bigscreenvr.com/blogs/beyond/holiday-sale-150-off-beyond-2e-with-an-audio-strap 。两条会话内无 BigscreenVR 自回复。edit_history 仅自身。
+- getVITURE most_recent 2135027534253392180 → 2135121520678551782。since_id 后新增为回复他人（2135121520678551782 @XXIV_Concept、2135121439577735542 @Fightincowboy），exclude replies,retweets 后 result_count 0，无原创，入库 0。
+- BeatSaber most_recent 2134692057931305348 → 2135066110873481618。原创 1 条 2135066110873481618（2026-12-21T17:33:23.000Z）“Meet the artist behind the skull. 💀 Javi from our Art team walks you through the Rock Mixtape 2 environment, piece by piece.”，Beat Saber Rock Mixtape 2 开发内容，留下；YouTube t.co 换成 https://www.youtube.com/watch?v=0nh65nP5FHY ，视频 t.co 换成 /video/1。会话内无 BeatSaber 自回复。edit_history 仅自身。
+- nathie most_recent 2134805482929877485 → 2135138369533550905。原创串帖 1 条：根帖 2135137840090804514（2026-12-21T22:18:24.000Z）“Here’s the new PICO Space Pro next to the Apple Vision Pro and Meta Quest 3 for scale.”，PICO Space Pro 与 Apple Vision Pro、Meta Quest 3 的尺寸对比，XR 设备，留下。自回复 2135138369533550905 “Source:” 合成进该条，来源 t.co 换成 https://www.reddit.com/r/virtualreality/s/3uBMiU4sWR ；2 张图片换成 /photo/1、/photo/2。edit_history 仅自身。
+- Dilmerv most_recent 2134877130639184191 → 2135091111282852296。since_id 后新增为回复他人 2135091111282852296（@FrancescoCiull4）与转发自己已入库帖 2135091029997203470（RT 2134732616544948508），exclude 后 result_count 0，无原创，入库 0。
+- SadlyItsBradley most_recent 2134834275841429705 → 2135150034895380861。原创 2 条，均留下：2135108789888032890（2026-12-21T20:22:58.000Z）“None of you are ready for the Future that I envision”；2135048328685539409（2026-12-21T16:22:43.000Z）“Sneak peek of my Christmas video releasing within a couple of days 🐟”。两条正文未直接写 XR，但视频画面为透视/混合现实风格的空间场景（会动的鱼标本、圣诞树旁的收音机与耗材架），回复中也提到 spatial photos / killer app，按拿不准留下。视频 t.co 分别换成 /video/1。会话内 SadlyItsBradley 的回复均为回复他人，不合成。其余新增为回复他人与转发（RT @GAMERTAGVR、RT @PICOXR），不收。edit_history 仅自身。
+- **official 100→100（+4/−4 cap）：** BigscreenVR 2135155911496962421、BeatSaber 2135066110873481618、PICOXR 2135057924527411645、BigscreenVR 2135049633089069283。丢掉最旧 4 条：VRChat 2128913600177746295 “Come see Hatsune Miku at PLAYBACK LIVE in VRChat!”、pimaxofficial 2128739694238216201 “Resolution alone doesn't tell you how sharp a headset looks.”、VRChat 2128628669438365929 “It's time for the Dec 3 Dev Update!”、MetaVRDevs 2128606762936979515 “What could GPU-driven physics and animation add to your immersive web experience?”。lastBuildDate 更新为 Tue, 22 Dec 2026 00:10:00 GMT。
+- **media-kol 100→100（+3/−3 cap）：** nathie 2135137840090804514、SadlyItsBradley 2135108789888032890、SadlyItsBradley 2135048328685539409。丢掉最旧 3 条：nathie 2126104578647290142 “Someone made it possible to play GTA 6 inside GTA Vice City entirely in VR.”、Dilmerv 2126096239372431852 “If you're starting a Meta VR Glasses prototype in Unity, start with one tiny interaction before you build the whole game”、Dilmerv 2126096153372701104 “Hand Skate for Meta VR Glasses just got its first NPC 🛹”。lastBuildDate 更新为 Tue, 22 Dec 2026 00:10:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-21 08:00 BJT official +3、media-kol +1（389d13a）。
+
 ## 本轮：2026-12-21 08:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-21，无变化未提交）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、ARealityEvent。无 most_recent 低于 watermark，未做删帖核对。
