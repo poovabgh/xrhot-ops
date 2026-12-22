@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-21 20:09 PST（例行 12:00 BJT 2026-12-22）。
+最后在本文件手工更新：2026-12-22 08:11 PST（例行 00:00 BJT 2026-12-23）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Tue, 22 Dec 2026 04:08:36 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Tue, 22 Dec 2026 04:08:36 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Tue, 22 Dec 2026 16:10:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Tue, 22 Dec 2026 16:10:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,18 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+## 本轮：2026-12-23 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-22，无变化未提交）的 most_recent watermark；该轮与 16:00 BJT 的 watermark 相同。最新 id 高于该 watermark 且本轮已拉取：XREAL_Global、BeatSaber、ARealityEvent、nathie。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，与上一轮相同，无作者编辑、无删帖。
+- XREAL_Global most_recent 2135193609565557141 → 2135374820875395254。原创 1 条 2135374820875395254（2026-12-22T14:00:05.000Z）“See What’s Next. See It Clearly.”，XREAL 将参加 CES 2027（Las Vegas，1 月 6–9 日，展位 #20160），AR 眼镜品牌展会，XR 设备与展会，初筛留下；视频 t.co 换成 /video/1。会话内 from:XREAL_Global 仅根帖，无自回复。edit_history 仅自身。
+- BeatSaber most_recent 2135066110873481618 → 2135364741333651714。原创 1 条 2135364741333651714（2026-12-22T13:20:02.000Z）“Spread a little holiday cheer with your friends and family! Beat Saber is currently 25% off and makes a perfect gift. 🎁”，Beat Saber 25% 折扣，XR 游戏折扣，初筛留下；图片 t.co 换成 /photo/1。会话内 from:BeatSaber 仅根帖，无自回复。edit_history 仅自身。
+- ARealityEvent most_recent 2133928698151879157 → 2135374985971814755。原创 1 条 2135374985971814755（2026-12-22T14:00:44.000Z）“🎬 Relive UnitedXR Europe 2026, or catch up on what you missed!”，UnitedXR Europe 2026 回顾及 2027 年 12 月 7–9 日预告，XR 展会，初筛留下；报名链接 t.co 换成 https://na2.hubs.ly/H09Mrll0 ，视频 t.co 换成 /video/1。会话内 from:ARealityEvent 仅根帖，无自回复。edit_history 仅自身。
+- nathie most_recent 2135177574422565329 → 2135370157182890244。since_id 后 3 条：回复他人 2 条（2135370157182890244 @AutismCapital “This would look so sick inside VR on Vision Pro”、2135354356908064781 @brcullum “So cool! Does it have VR support?”），不收。exclude replies,retweets 后 result_count 1：自回复 2135358280071545150（2026-12-22T12:54:21.000Z）“Video by: @VirtuixOmni”，回复自己已入库的根帖 2135177233883099319（GTA 6 VR treadmill 串帖），按自串帖合成规则追加到该条正文末尾（参照 2026-12-22 12:00 BJT SadlyItsBradley thread-append 先例），YouTube t.co 换成 expanded_url https://youtu.be/EA-3a6PyXuI?is=9cuq7AvxboI4OUph ；标题、guid、pubDate、link 不变。会话内 from:nathie 共根帖加 2 条自回复，其中 2135177574422565329 已在入库时合成。edit_history 仅自身。
+- **official 100→100（+2/−2 cap）：** XREAL_Global 2135374820875395254、BeatSaber 2135364741333651714。丢掉最旧 2 条：MetaVR_Official 2129003242264891708 “You do not want to miss #1 Georgia vs. #3 Texas in 8K 180° VR on Meta Quest 3 & 3S 🏈 No ESPN sub required!”、getVITURE 2128985840114454989 “You already know.”。lastBuildDate 更新为 Tue, 22 Dec 2026 16:10:46 GMT。
+- **media-kol 100→100（+1/−1 cap）：** ARealityEvent 2135374985971814755；另 nathie 2135177233883099319 thread-append 自回复 2135358280071545150（不占条数）。丢掉最旧 1 条：Dilmerv 2126150066008129565 “At Unite Tokyo, I watched people put on Meta VR Glasses for the first time.”。lastBuildDate 更新为 Tue, 22 Dec 2026 16:10:46 GMT。
+- 除上述 thread-append 外，已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-22 12:00 BJT official +3、media-kol +1（909be9f）。
+
 ## 本轮：2026-12-22 12:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-22）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、XREAL_Global、getVITURE、PICOXR_Dev、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、RokidGlobal、pimaxofficial、Play_for_dream、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，属入库前编辑，无作者编辑、无删帖。
