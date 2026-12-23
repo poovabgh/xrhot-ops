@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-22 08:11 PST（例行 00:00 BJT 2026-12-23）。
+最后在本文件手工更新：2026-12-22 16:07 PST（例行 08:00 BJT 2026-12-23）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Tue, 22 Dec 2026 16:10:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Tue, 22 Dec 2026 16:10:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Wed, 23 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Wed, 23 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,22 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+## 本轮：2026-12-23 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-23，已提交 c3a9327）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、BigscreenVR、getVITURE、Play_for_dream、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、PICOXR_Dev、MetaVRDevs、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，无作者编辑、无删帖。
+- MetaVR_Official most_recent 2134038146933526880 → 2135489861134037194。since_id 后 2 条：原创 1 条 2135489861134037194（2026-12-22T21:37:13.000Z）“From shonen to shojo, from mecha to isekai, watch all the anime you want on Crunchyroll, now on Meta Quest!”，Crunchyroll 登陆 Meta Quest，XR 应用内容，初筛留下；视频 t.co 换成 /video/1。另一条为转发 2135469260675711046（RT @vrgamesshowcase VRGS Winter 2026），不收。会话内 from:MetaVR_Official 仅根帖，无自回复。edit_history 仅自身。
+- BigscreenVR most_recent 2135194385847574908 → 2135518325778292982。原创 1 条 2135518325778292982（2026-12-22T23:30:19.000Z）“The Edge”，VRChat 世界 The Edge（WorldsBeyond · 004），XR 应用内容，初筛留下；世界链接 t.co 换成 https://vrchat.com/home/world/wrld_d13027bc-fc2b-4422-a6f1-8fa232222446 ，4 张图换成 /photo/1–/photo/4。会话内仅根帖，无自回复。edit_history 仅自身。
+- getVITURE most_recent 2135213415312535752 → 2135488956213125152。新帖 1 条为回复他人 2135488956213125152 @XXIV_Concept “Looking forward to your review! 😎”，不收，入库 0。
+- Play_for_dream most_recent 2132898490498036185 → 2135435212972593154。原创 1 条 2135435212972593154（2026-12-22T18:00:03.000Z）“🚀 PLAY FOR DREAM is heading to CES 2027!”，PLAY FOR DREAM 4 下一代 PCVR 头显将在 CES 2027 首次公开亮相，XR 设备与展会，初筛留下；取 note_tweet 全文，附图 t.co 换成 /photo/1。会话内仅根帖，无自回复。edit_history 仅自身。
+- VRChat most_recent 2134809489006051421 → 2135466949484097840。新帖 1 条为纯转发 2135466949484097840（RT @SANRIO_Vfes），不收，入库 0。
+- nathie most_recent 2135370157182890244 → 2135522418227835019。原创 1 条 2135522418227835019（2026-12-22T23:46:35.000Z）“This is still by far the best VR Christmas commercial out there.”，VR 圣诞广告，XR 应用内容，初筛留下；视频 t.co 换成 /video/1。会话内仅根帖，无自回复。edit_history 仅自身。
+- Dilmerv most_recent 2135190157238378694 → 2135424031486808360。新帖 1 条为纯转发 2135424031486808360（RT 自己的 2134732616544948508），不收，入库 0。
+- SadlyItsBradley most_recent 2135200828449251696 → 2135520336342884660。since_id 后 7 条。原创 2 条，均留下：2135452287459893451（2026-12-22T19:07:54.000Z）“Oh my god. I have finally unlocked the killer app for XR”，XR killer app，初筛留下，视频 t.co 换成 /video/1；2135430618251248049（2026-12-22T17:41:48.000Z）“I bet that tech influencers will actually make a lot of comments about how Meta VR Glasses make the wearer look like someone who can’t see”，Meta VR Glasses 外观讨论，XR 眼镜，初筛留下。其余为回复他人 4 条（2135520336342884660、2135469940391973145、2135440950751289851、2135432620993552833）和转发 1 条（2135520304499667220），不收。两条会话内作者回复均是回复他人，不合成。两条 edit_history 仅自身。
+- **official 100→100（+3/−3 cap）：** BigscreenVR The Edge 2135518325778292982；MetaVR_Official Crunchyroll on Meta Quest 2135489861134037194；Play_for_dream CES 2027 / PLAY FOR DREAM 4 2135435212972593154。丢掉最旧 3 条：pimaxofficial 2129855808498282976 “VR Forever Festival is live on Steam.”；PICOXR_Dev 2129463837795717125 “Mind-blowing project 🤯”；VRChat 2129021840655839497 “Vket 2026 Winter is LIVE NOW in VRChat!”。
+- **media-kol 100→100（+3/−3 cap）：** nathie best VR Christmas commercial 2135522418227835019；SadlyItsBradley killer app for XR 2135452287459893451；SadlyItsBradley Meta VR Glasses 外观 2135430618251248049。丢掉最旧 3 条：Dilmerv 2126300464446624068 “Here’s a question I’ve been thinking about while developing for Meta VR Glasses! 🕶️”；Dilmerv 2126247190381162935 “One thing I’ve really enjoyed while experimenting with Meta VR Glasses is how comfortable it feels to spend more time wo”；Dilmerv 2126165750318571737 “So many incredible submissions to the Meta VR Start Developer Competition! 🤯”。
+- 两路 lastBuildDate 更新为 Wed, 23 Dec 2026 00:07:20 GMT。已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-23 00:00 BJT official +2、media-kol +1 及 nathie thread-append（c3a9327）。
+
 ## 本轮：2026-12-23 00:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-22，无变化未提交）的 most_recent watermark；该轮与 16:00 BJT 的 watermark 相同。最新 id 高于该 watermark 且本轮已拉取：XREAL_Global、BeatSaber、ARealityEvent、nathie。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，与上一轮相同，无作者编辑、无删帖。
