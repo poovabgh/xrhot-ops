@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-23 00:08 PST（例行 16:00 BJT 2026-12-23）。
+最后在本文件手工更新：2026-12-23 08:04 PST（例行 00:00 BJT 2026-12-24）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 23 Dec 2026 08:08:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Wed, 23 Dec 2026 08:08:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Wed, 23 Dec 2026 16:04:25 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Wed, 23 Dec 2026 16:04:25 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-24 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-23）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：RokidGlobal、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，无作者编辑、无删帖。
+- RokidGlobal most_recent 2133577963526652027 → 2135752306830332374。since_id 后 1 条：原创 2135752306830332374（2026-12-23T15:00:04.000Z）“Last day. ⏳ Up to 60% off Rokid glasses ends tonight at 11:59 PM PST.”，Rokid 眼镜促销，XR 设备，初筛留下；链接 t.co 换成 https://global.rokid.com/pages/rokid-merry-christmas-2026 ，图片 t.co 换成 /photo/1。会话内 from:RokidGlobal 仅根帖，无自回复。edit_history 仅自身。
+- SadlyItsBradley most_recent 2135598175528374389 → 2135764616193941967。since_id 后 5 条。原创 1 条 2135756197894541431（2026-12-23T15:15:32.000Z）“enhance your 3D prints with pure magic”，视频为头显透视视角下手势交互、悬浮窗口与 3D 打印小屋，桌上有头显，XR/MR 内容，初筛留下；视频 t.co 换成 /video/1。该帖作者编辑过一次（edit_history 2135755836853264772 → 2135756197894541431），入库用当前版本 id。会话内作者回复 2135764616193941967 是回复 @waytobrook，不合成。其余为回复他人，不收。
+- **official 100→100（+1/−1 cap）：** RokidGlobal 眼镜最后一天促销 2135752306830332374。丢掉最旧 1 条：BeatSaber 2129994410825830764 “Neighbors, we apologize in advance. 🤘”。official lastBuildDate 更新为 Wed, 23 Dec 2026 16:04:25 GMT。
+- **media-kol 100→100（+1/−1 cap）：** SadlyItsBradley 3D prints / MR 手势 2135756197894541431。丢掉最旧 1 条：Dilmerv 2126428408917742041 “One thing I’ve been paying a lot of attention to while developing Hand Skate…”。media-kol lastBuildDate 更新为 Wed, 23 Dec 2026 16:04:25 GMT。
+- top guid 抽查：official 现为 RokidGlobal 2135752306830332374 / BigscreenVR 2135619274274480442 / BigscreenVR 2135518325778292982；media-kol 现为 SadlyItsBradley 2135756197894541431 / SadlyItsBradley 2135594423992086560 / Dilmerv 2135581264128405991。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-23 16:00 BJT official +1、media-kol +1（579ea73）。
 
 ## 本轮：2026-12-23 16:00 BJT
 
