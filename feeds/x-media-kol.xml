@@ -4,8 +4,32 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Wed, 23 Dec 2026 00:07:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:04:42 GMT</lastBuildDate>
     
+    <item>
+      <title>Guys, this is why I love hand tracking in MR!</title>
+      <link>https://x.com/Dilmerv/status/2135581264128405991</link>
+      <guid isPermaLink="false">2135581264128405991</guid>
+      <pubDate>Wed, 23 Dec 2026 03:40:25 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Guys, this is why I love hand tracking in MR! You can sculpt 10,976 particles with your bare hands, all running at 90 Hz on Quest 3!
+
+Built with Unity 6.3, compute shaders, OpenXR, XR Hands, Meta VR CLI & Unity CLI.
+
+🎉 Huge congrats to Matt Foreman, the solo dev behind “Spectrance”, on winning a Judge’s Choice Award in our 2026 Meta VR Start Developer Competition! https://x.com/Dilmerv/status/2135581264128405991/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>I want to remind any Vision Pro owners out there that wasn’t able to get a good wireless PCVR experience to try my friend’s streamer</title>
+      <link>https://x.com/SadlyItsBradley/status/2135546808600535067</link>
+      <guid isPermaLink="false">2135546808600535067</guid>
+      <pubDate>Wed, 23 Dec 2026 01:23:30 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[I want to remind any Vision Pro owners out there that wasn’t able to get a good wireless PCVR experience to try my friend’s streamer
+
+It’s unironically the best one I’ve tried on ANY platform thus far…
+
+https://strandxr.com/]]></content:encoded>
+    </item>
     <item>
       <title>This is still by far the best VR Christmas commercial out there.</title>
       <link>https://x.com/nathie/status/2135522418227835019</link>
@@ -1382,35 +1406,6 @@ It sounds like science fiction until you look at how fast the tools, hardware, a
 
 Really good time to be building. 🚀🕶️
 https://x.com/Dilmerv/status/2126383274041749975/photo/1]]></content:encoded>
-    </item>
-<item>
-      <title>Love seeing more devs build for Meta VR Glasses! 🕶️</title>
-      <link>https://x.com/Dilmerv/status/2126376893016662093</link>
-      <guid isPermaLink="false">2126376893016662093</guid>
-      <pubDate>Fri, 27 Nov 2026 18:05:32 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Love seeing more devs build for Meta VR Glasses! 🕶️
-
-@sergeyglkn made a little puzzle game designed to feel relaxing, almost meditative, for players of any XR experience level (Quest supported too)
-
-Take a look 👇 and show him some love! https://x.com/sergeyglkn/status/2125902301969752386
-
-引用 @sergeyglkn：I've built a little puzzle game for Meta VR glasses (Meta Quest is supported, ofc).
-
-I wanted it to be a fun, relaxing, almost meditative experience for people of any XR experience level. Whether I managed that is for you to judge.
-https://x.com/sergeyglkn/status/2125902301969752386/video/1]]></content:encoded>
-    </item>
-<item>
-      <title>One thing that makes XR agents a lot better: examples.</title>
-      <link>https://x.com/Dilmerv/status/2126353069193490892</link>
-      <guid isPermaLink="false">2126353069193490892</guid>
-      <pubDate>Fri, 27 Nov 2026 16:30:52 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[One thing that makes XR agents a lot better: examples.
-
-If your agent only knows generic UI, you'll get generic hand menus and panels. Point it at real samples or a skill with interactions you actually like, and the results jump.
-
-Package the taste once. Reuse it on the next project.]]></content:encoded>
     </item>
 </channel>
 </rss>

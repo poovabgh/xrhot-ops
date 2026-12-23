@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-22 16:07 PST（例行 08:00 BJT 2026-12-23）。
+最后在本文件手工更新：2026-12-22 20:05 PST（例行 12:00 BJT 2026-12-23）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Wed, 23 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Wed, 23 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Wed, 23 Dec 2026 04:04:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,21 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+## 本轮：2026-12-23 12:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-23，已提交 14bb3ea）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：htcvive、Play_for_dream、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，无作者编辑、无删帖。
+- htcvive most_recent 2127885366485037174 → 2135545035244347464。原创 1 条 2135545035244347464（2026-12-23T01:16:27.000Z）“Pizza runs, recipe hunts, office booth chats. We love seeing how you're using VIVEE.”，VIVEE 是 HTC 的蛋形 AI 随身互动配件（非 XR 设备），属普通 AI 陪伴硬件，丢弃。入库 0。
+- Play_for_dream most_recent 2135435212972593154 → 2135582228910653584。since_id 后 7 条均为回复他人（@Mr_BossGuy、@Scobleizer、@TechnoidFR、@EDIMOSIP、@RavenVrGunstock、@vrgamerdude、@mmmryo），不收，入库 0。
+- VRChat most_recent 2135466949484097840 → 2135534888346407296。since_id 后 4 条：纯转发 2 条（RT @furality 2135534888346407296、RT @thewildcardclub 2135528117422989734）和回复 @Blueberry_star2 2 条（2135533492637184457、2135530029509382586），不收，入库 0。
+- nathie most_recent 2135522418227835019 → 2135554927665807630。since_id 后 2 条均为回复他人（2135554927665807630 @AndrewEhrenrei1、2135535597926207560 @DisTwitrPodcast），不收，入库 0。
+- Dilmerv most_recent 2135424031486808360 → 2135581264128405991。原创 1 条 2135581264128405991（2026-12-23T03:40:25.000Z）“Guys, this is why I love hand tracking in MR!”，Quest 3 上手追踪 MR 粒子雕塑 Spectrance，Meta VR Start Developer Competition 获奖作品，XR 应用内容，初筛留下；取 note_tweet 全文，视频 t.co 换成 /video/1。会话内仅根帖，无自回复。edit_history 仅自身。
+- SadlyItsBradley most_recent 2135520336342884660 → 2135585652511006951。since_id 后 5 条。原创 1 条 2135546808600535067（2026-12-23T01:23:30.000Z）“I want to remind any Vision Pro owners out there that wasn’t able to get a good wireless PCVR experience to try my friend’s streamer”，推荐 Vision Pro 无线 PCVR 串流工具 StrandXR，XR 应用内容，初筛留下；t.co 换成 https://strandxr.com/ 。会话内作者回复均是回复他人，不合成。edit_history 仅自身。其余为回复他人 3 条（2135585652511006951、2135565101310853253、2135552088797254128）和转发 1 条（2135543300761215382 RT @rickydataa），不收。
+- **official 100 不变**，lastBuildDate 仍为 Wed, 23 Dec 2026 00:07:20 GMT。
+- **media-kol 100→100（+2/−2 cap）：** Dilmerv Quest 3 手追踪 MR 粒子雕塑 Spectrance 2135581264128405991；SadlyItsBradley Vision Pro 无线 PCVR 串流 StrandXR 2135546808600535067。丢掉最旧 2 条：Dilmerv 2126376893016662093 “Love seeing more devs build for Meta VR Glasses! 🕶️”；Dilmerv 2126353069193490892 “One thing that makes XR agents a lot better: examples.”。media-kol lastBuildDate 更新为 Wed, 23 Dec 2026 04:04:42 GMT。
+- top guid 抽查：official 现为 BigscreenVR 2135518325778292982 / MetaVR_Official 2135489861134037194 / Play_for_dream 2135435212972593154；media-kol 现为 Dilmerv 2135581264128405991 / SadlyItsBradley 2135546808600535067 / nathie 2135522418227835019。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-23 08:00 BJT official +3、media-kol +3（14bb3ea）。
+
 ## 本轮：2026-12-23 08:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-23，已提交 c3a9327）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、BigscreenVR、getVITURE、Play_for_dream、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：PICOXR、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、PICOXR_Dev、MetaVRDevs、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，无作者编辑、无删帖。
