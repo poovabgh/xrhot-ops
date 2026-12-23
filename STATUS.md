@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-22 20:05 PST（例行 12:00 BJT 2026-12-23）。
+最后在本文件手工更新：2026-12-23 00:08 PST（例行 16:00 BJT 2026-12-23）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 23 Dec 2026 00:07:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Wed, 23 Dec 2026 04:04:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Wed, 23 Dec 2026 08:08:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Wed, 23 Dec 2026 08:08:15 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,20 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-23 16:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（12:00 BJT 2026-12-23，已提交 5366693）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、MetaVRDevs、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、magicleap、VRChat、BeatSaber、ARealityEvent、nathie。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，无作者编辑、无删帖。
+- BigscreenVR most_recent 2135518325778292982 → 2135619274274480442。since_id 后 2 条：原创引用 1 条 2135619274274480442（2026-12-23T06:11:27.000Z）“ICYMI: We have an amazing holiday sale!”，引用自家 Beyond 2e 假日促销 2135049633089069283（$150 off，SANTA150），XR 设备促销，初筛留下；引用链接 t.co 换成被引帖地址，正文末附「引用 @BigscreenVR：」+ 被引全文。另一条为纯转发 2135619201301881136（RT 自家 2135049633089069283），不收。edit_history 仅自身。
+- MetaVRDevs most_recent 2133640053327114266 → 2135591177512693882。since_id 后 2 条：回复 @Dilmerv @SpectranceApp 1 条（2135591177512693882）和纯转发 1 条（2135590836985585796 RT @Dilmerv），不收，入库 0。
+- Dilmerv most_recent 2135581264128405991 → 2135604756924297537。since_id 后 2 条均为回复他人（2135604756924297537 @simonleon_xr、2135596387232538802 @SpectranceApp），不收，入库 0。
+- SadlyItsBradley most_recent 2135585652511006951 → 2135598175528374389。since_id 后 4 条。原创 1 条 2135594423992086560（2026-12-23T04:32:42.000Z）“Can your christmas tree do this?”，视频为 visionOS 风格界面中用手势控制圣诞树灯光，作者在会话回复中说明树是其实拍的 gaussian splat，XR 内容，初筛留下；视频 t.co 换成 /video/1。会话内作者回复均是回复他人，不合成。edit_history 仅自身。其余 3 条为回复他人（2135598175528374389、2135597813497028757、2135594938163151194），不收。
+- **official 100→100（+1/−1 cap）：** BigscreenVR 假日促销引用 2135619274274480442。丢掉最旧 1 条：getVITURE 2129984288741372388 “12.10.25: Drop 01. 10,000 units. Gone.”。official lastBuildDate 更新为 Wed, 23 Dec 2026 08:08:15 GMT。
+- **media-kol 100→100（+1/−1 cap）：** SadlyItsBradley 圣诞树 gaussian splat / visionOS 手势 2135594423992086560。丢掉最旧 1 条：Dilmerv 2126383274041749975 “The next few years in XR are going to come in faster than a lot of people think.”。media-kol lastBuildDate 更新为 Wed, 23 Dec 2026 08:08:15 GMT。
+- top guid 抽查：official 现为 BigscreenVR 2135619274274480442 / BigscreenVR 2135518325778292982 / MetaVR_Official 2135489861134037194；media-kol 现为 SadlyItsBradley 2135594423992086560 / Dilmerv 2135581264128405991 / SadlyItsBradley 2135546808600535067。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-23 12:00 BJT media-kol +2（5366693）。
+
 ## 本轮：2026-12-23 12:00 BJT
 
 - 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-23，已提交 14bb3ea）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：htcvive、Play_for_dream、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 6 条 guid 均为最新版本，无作者编辑、无删帖。
