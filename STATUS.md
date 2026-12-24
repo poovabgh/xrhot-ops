@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-23 20:11 PST（例行 12:00 BJT 2026-12-24）。
+最后在本文件手工更新：2026-12-24 00:07 PST（例行 16:00 BJT 2026-12-24）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 24 Dec 2026 04:12:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 24 Dec 2026 04:12:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Thu, 24 Dec 2026 08:06:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Thu, 24 Dec 2026 08:06:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-24 16:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（12:00 BJT 2026-12-24）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：pimaxofficial、ARealityEvent、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、nathie、Dilmerv。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 7 条 guid 均为最新版本，无作者编辑。
+- pimaxofficial most_recent 2133858332196958422 → 2135993672139202669。since_id 后 1 条原创 2135993672139202669（2026-12-24T06:59:10.000Z）“This Christmas, give every world. Starting today.”，Pimax 圣诞纸质版头显/礼品卡下载，Pimax 头显促销，XR 相关，留下；链接 t.co 换成 https://store.pimax.com/pages/pimax-11th-anniversary-christmas-celebration ，图片 t.co 换成 https://x.com/pimaxofficial/status/2135993672139202669/photo/1 。会话内仅根帖，无自回复。edit_history 仅自身。
+- ARealityEvent most_recent 2135374985971814755 → 2135999467904221452。since_id 后 1 条原创 2135999467904221452（2026-12-24T07:22:12.000Z）“Meta brings photorealistic "hologram" avatars to Ray-Ban Display, and display glasses overtake mixed reality headsets as Quest demand falls.”，Weekly Spatial，XR/智能眼镜，留下；链接 t.co 换成 https://na2.hubs.ly/H09Qgzy0（与既有 AWE 条目一致，保留 hubs.ly 展开地址），视频 t.co 换成 https://x.com/ARealityEvent/status/2135999467904221452/video/1 。会话内仅根帖。edit_history 仅自身。标题为完整第一句（140 字符），与既有超过 120 字符的第一句标题处理一致，未截断。
+- SadlyItsBradley most_recent 2135834634084667666 → 2135995984144695774。since_id 后 2 条：最新 2135995984144695774 是转发 @linguinelabs（Vision Pro MIDI），纯转发不收；原创 2135995193916813771（2026-12-24T07:05:13.000Z）“This year was the one I had the most fun using my VR headset than any other year BY FAR”，VR 头显使用感受，XR 相关，留下。会话内作者仅根帖，其余 5 条回复来自其他用户，无自回复。edit_history 仅自身。
+- **official 100→100（+1/−1 cap）：** 新增 pimaxofficial Pimax 圣诞纸质版 2135993672139202669。丢掉最旧 1 条：pimaxofficial 2130978642239115310 “Face tracking is here for Pimax Dream Air, Dream Air SE, and the Crystal series.”。official lastBuildDate 更新为 Thu, 24 Dec 2026 08:06:42 GMT。
+- **media-kol 100→100（+2/−2 cap）：** 新增 ARealityEvent Weekly Spatial 2135999467904221452、SadlyItsBradley VR headset 年度感受 2135995193916813771。丢掉最旧 2 条：Dilmerv 2126610831609667988 “📣 XR devs, have you explored what you can do with Unity’s XR Interaction Toolkit (XRI) & XR Hands?”、Dilmerv 2126662568848625776 “📣 Love this mixed reality koi pond from @8bitbob_dev, part of his Meta VR Start Developer Competition entry.”。media-kol lastBuildDate 更新为 Thu, 24 Dec 2026 08:06:42 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-24 12:00 BJT official +1/−1 删帖、media-kol +1（e509a1c）。
 
 ## 本轮：2026-12-24 12:00 BJT
 

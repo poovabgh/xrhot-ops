@@ -4,8 +4,32 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Thu, 24 Dec 2026 04:12:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:06:42 GMT</lastBuildDate>
     
+    <item>
+      <title>Meta brings photorealistic "hologram" avatars to Ray-Ban Display, and display glasses overtake mixed reality headsets as Quest demand falls.</title>
+      <link>https://x.com/ARealityEvent/status/2135999467904221452</link>
+      <guid isPermaLink="false">2135999467904221452</guid>
+      <pubDate>Thu, 24 Dec 2026 07:22:12 GMT</pubDate>
+      <dc:creator>ARealityEvent</dc:creator>
+      <content:encoded><![CDATA[Meta brings photorealistic "hologram" avatars to Ray-Ban Display, and display glasses overtake mixed reality headsets as Quest demand falls.
+
+🔗 Subscribe to the Weekly Spatial: https://na2.hubs.ly/H09Qgzy0
+
+#AWE #WeeklySpatial #XR #AR #VR #SpatialAI #SmartGlasses https://x.com/ARealityEvent/status/2135999467904221452/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>This year was the one I had the most fun using my VR headset than any other year BY FAR</title>
+      <link>https://x.com/SadlyItsBradley/status/2135995193916813771</link>
+      <guid isPermaLink="false">2135995193916813771</guid>
+      <pubDate>Thu, 24 Dec 2026 07:05:13 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[This year was the one I had the most fun using my VR headset than any other year BY FAR
+
+I feel we are getting super close to some sort of renaissance in this medium
+
+And while there are many unknowns, everything is extremely exciting]]></content:encoded>
+    </item>
     <item>
       <title>I saw a Quest 3S Christmas bundle with this Xbox Nano Controller and couldn’t resist grabbing the controller on its own!</title>
       <link>https://x.com/Dilmerv/status/2135907009887375555</link>
@@ -1316,51 +1340,6 @@ https://x.com/Dilmerv/status/2126707835245408261/photo/1
 
 The GitHub repo is available here
 https://github.com/meta-quest/agentic-tools]]></content:encoded>
-    </item>
-    <item>
-      <title>📣 Love this mixed reality koi pond from @8bitbob_dev, part of his Meta VR Start Developer Competition entry.</title>
-      <link>https://x.com/Dilmerv/status/2126662568848625776</link>
-      <guid isPermaLink="false">2126662568848625776</guid>
-      <pubDate>Sat, 28 Nov 2026 13:00:42 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[📣 Love this mixed reality koi pond from @8bitbob_dev, part of his Meta VR Start Developer Competition entry.
-
-You pinch and trace the pond onto your floor, lift and move the water, play with the glow, and even feed the fish. All with hand tracking. 👇 https://x.com/8bitbob_dev/status/2123642777430790531
-
-引用 @8bitbob_dev：My mixed reality Koi pond is one part of my entry into the Meta VR Start Developer competition.
-
-I wanted an intuitive way to create the pond, play with the bioluminescence and then water bend with the hand tracking. And of course you can feed the fish!
-
-What do people think?
-https://x.com/8bitbob_dev/status/2123642777430790531/video/1]]></content:encoded>
-    </item>
-    <item>
-      <title>📣 XR devs, have you explored what you can do with Unity’s XR Interaction Toolkit (XRI) &amp; XR Hands?</title>
-      <link>https://x.com/Dilmerv/status/2126610831609667988</link>
-      <guid isPermaLink="false">2126610831609667988</guid>
-      <pubDate>Sat, 28 Nov 2026 09:35:07 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[📣 XR devs, have you explored what you can do with Unity’s XR Interaction Toolkit (XRI) & XR Hands?
-
-Here are a few cool features worth experimenting with when building hands-first VR/MR experiences:
-https://x.com/Dilmerv/status/2126610831609667988/video/1
-
-- XR Interaction Simulator: Simulate head, hand, and controller inputs directly in the Unity Editor using your mouse and keyboard.
-
-- XR Hands Debugger: Visualize hand joints and inspect finger curl, pinch, and spread values to fine-tune your gesture recognition.
-
-- Two-Hand Scaling: Set XRGrabInteractable to Multiple selection, enable Track Scale, and enable two-hand scaling in XRGeneralGrabTransformer. Set the Scale Multiplier to 1 for direct distance-based scaling.
-
-Combine these with poke interactions, sliders, sockets, and custom hand gestures to create more natural and intuitive experiences!
-
-One tip I always recommend: prototype in the simulator, inspect your hand data, refine your interactions, and validate on the actual hardware.
-
-Small improvements to hand interactions can make a HUGE difference in how natural an experience feels!
-
-📌 Here is more information about these features
-
-https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.7/manual/xr-interaction-simulator-overview.html
-https://docs.unity3d.com/Packages/com.unity.xr.hands@1.10/manual/gestures/gesture-debugger.html]]></content:encoded>
     </item>
 </channel>
 </rss>
