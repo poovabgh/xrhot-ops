@@ -4,8 +4,18 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Thu, 24 Dec 2026 00:12:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:12:00 GMT</lastBuildDate>
     
+    <item>
+      <title>I saw a Quest 3S Christmas bundle with this Xbox Nano Controller and couldn’t resist grabbing the controller on its own!</title>
+      <link>https://x.com/Dilmerv/status/2135907009887375555</link>
+      <guid isPermaLink="false">2135907009887375555</guid>
+      <pubDate>Thu, 24 Dec 2026 01:14:49 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[I saw a Quest 3S Christmas bundle with this Xbox Nano Controller and couldn’t resist grabbing the controller on its own!
+
+I’m going to try integrating it into a VR project I’m building in Unity. Can’t wait to share the results! https://x.com/Dilmerv/status/2135907009887375555/video/1 https://x.com/Dilmerv/status/2135907009887375555/photo/2 https://x.com/Dilmerv/status/2135907009887375555/photo/3]]></content:encoded>
+    </item>
     <item>
       <title>NOT a fire hazard</title>
       <link>https://x.com/SadlyItsBradley/status/2135811586153660897</link>
@@ -1351,22 +1361,6 @@ Small improvements to hand interactions can make a HUGE difference in how natura
 
 https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.7/manual/xr-interaction-simulator-overview.html
 https://docs.unity3d.com/Packages/com.unity.xr.hands@1.10/manual/gestures/gesture-debugger.html]]></content:encoded>
-    </item>
-    <item>
-      <title>The biggest speedup I've had with Codex, Muse, or Claude isn't a better prompt.</title>
-      <link>https://x.com/Dilmerv/status/2126568039466328208</link>
-      <guid isPermaLink="false">2126568039466328208</guid>
-      <pubDate>Sat, 28 Nov 2026 06:45:04 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[The biggest speedup I've had with Codex, Muse, or Claude isn't a better prompt.
-
-It's giving the agent a way to check its own work: run the build, run the tests, read the logs.
-
-For XR development, using simulators has been life changing. The agent can test changes without me putting on a headset every time.
-
-An agent that can verify is an agent you can trust with bigger tasks.
-
-💡 How are you letting your agent test its changes?]]></content:encoded>
     </item>
 </channel>
 </rss>

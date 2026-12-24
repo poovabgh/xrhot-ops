@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-23 16:12 PST（例行 08:00 BJT 2026-12-24）。
+最后在本文件手工更新：2026-12-23 20:11 PST（例行 12:00 BJT 2026-12-24）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 24 Dec 2026 00:12:01 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 24 Dec 2026 00:12:01 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Thu, 24 Dec 2026 04:12:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Thu, 24 Dec 2026 04:12:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,18 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-24 12:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-24）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、RokidGlobal、Play_for_dream、Dilmerv。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、getVITURE、pimaxofficial、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：199/200 仍在；RokidGlobal 2135797601131966512 “For something called Rokid Color, we’re keeping things pretty dark.” 两次查询均为 Not Found，判定作者已删帖，从 official 移除。多版本 edit_history 的 7 条 guid 均为最新版本，无作者编辑。
+- BigscreenVR most_recent 2135880668894900454 → 2135899944448139363。since_id 后 exclude replies,retweets 为 0。最新帖 2135899944448139363 是回复 @AyotoCorp（基站售价说明），不收。
+- Play_for_dream most_recent 2135582228910653584 → 2135923597365666080。since_id 后 exclude replies,retweets 为 0。最新帖 2135923597365666080 是回复 @JamesBaboono @xuwu，不收。
+- RokidGlobal most_recent 2135797601131966512 → 2135932384310919296。since_id 后 1 条原创 2135932384310919296（2026-12-24T02:55:38.000Z）“A little holiday unboxing. A glimpse of what’s next. 👀”，Rokid Color 开箱预告，1 月 5 日揭晓，XR 眼镜，留下；链接 t.co 换成 https://store.rokid.com/pages/rokid-color-pre-launch?utm_source=colorstore&utm_medium=socialmedia&utm_campaign=colorkickstarter&utm_term=post ，视频 t.co 换成 /video/1。会话内作者仅根帖，其余 2 条回复来自其他用户，无自回复。edit_history 仅自身。
+- Dilmerv most_recent 2135817375346012263 → 2135910029744296078。since_id 后 1 条原创 2135907009887375555（2026-12-24T01:14:49.000Z）“I saw a Quest 3S Christmas bundle with this Xbox Nano Controller and couldn’t resist grabbing the controller on its own!”，Quest 3S 套装手柄并计划接入 Unity VR 项目，XR 相关，留下；媒体 t.co 换成 /video/1、/photo/2、/photo/3。会话内作者另一条 2135910029744296078 是回复 @willstrk，不合成。edit_history 仅自身。
+- **official 100→100（+1 新增，−1 删帖）：** 新增 RokidGlobal Rokid Color 开箱 2135932384310919296；移除作者已删除的 RokidGlobal 2135797601131966512。未因上限丢弃条目。official lastBuildDate 更新为 Thu, 24 Dec 2026 04:12:00 GMT。
+- **media-kol 100→100（+1/−1 cap）：** 新增 Dilmerv Quest 3S Xbox Nano Controller 2135907009887375555。丢掉最旧 1 条：Dilmerv 2126568039466328208 “The biggest speedup I've had with Codex, Muse, or Claude isn't a better prompt.”。media-kol lastBuildDate 更新为 Thu, 24 Dec 2026 04:12:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-24 08:00 BJT official +10、media-kol +2（f7b770e）。
 
 ## 本轮：2026-12-24 08:00 BJT
 
