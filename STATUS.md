@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-23 08:04 PST（例行 00:00 BJT 2026-12-24）。
+最后在本文件手工更新：2026-12-23 16:12 PST（例行 08:00 BJT 2026-12-24）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 23 Dec 2026 16:04:25 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Wed, 23 Dec 2026 16:04:25 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Thu, 24 Dec 2026 00:12:01 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Thu, 24 Dec 2026 00:12:01 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,23 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-24 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-24）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、PICOXR、BigscreenVR、RokidGlobal、getVITURE、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：htcvive、XREAL_Global、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在；多版本 edit_history 的 7 条 guid 均为最新版本，无作者编辑、无删帖。
+- MetaVR_Official most_recent 2135489861134037194 → 2135873491995898329。since_id 后 3 条原创，均留下：2135873491995898329（2026-12-23T23:01:37.000Z）“It’s the holiday season! Make your list, check it twice, then drop your marathon watchlist in the comments.”，Meta VR 官方互动帖，未点名非 XR 产品，拿不准留下；2135858492036764146（2026-12-23T22:02:01.000Z）“Meta Quest 3S + XBOX Nano Controller + 2 Months of XBOX Game Pass Ultimate = the best holiday ever.”，Quest 3S 假期套装，XR 设备，留下；链接 t.co 换成 https://go.meta.me/3VOuta7 ，视频 t.co 换成 /video/1；2135828066622726492（2026-12-23T20:01:07.000Z）“Meta Quest: for the cinephile, sports fanatic, and gamer all in one!”，Meta Quest，留下；视频 t.co 换成 /video/1。三条会话内 from:MetaVR_Official 均仅根帖，无自回复。edit_history 均仅自身。
+- PICOXR most_recent 2135059595316134107 → 2135782499901231105。since_id 后 1 条原创 2135782499901231105（2026-12-23T17:00:03.000Z）“When we talk about PCVR headsets, we can have wireless headsets for freedom or wired headsets for maximum quality — why should you ever have to choose?”，PCVR 头显预告，2027-01-06 YouTube 直播，XR 设备，留下；视频 t.co 换成 /video/1。会话内仅根帖。edit_history 仅自身。
+- BigscreenVR most_recent 2135619274274480442 → 2135880668894900454。since_id 后 3 条。原创 2 条均留下：2135880668894900454（2026-12-23T23:30:08.000Z）“Yorutouge (よるとうげ)”，VRChat 世界（WorldsBeyond · 005），XR 应用内容，留下；世界链接 t.co 换成 https://vrchat.com/home/world/wrld_8bbb6f61-61cf-4243-a58e-2000f2740e2b ，4 张图换成 /photo/1–/photo/4。会话内仅根帖。2135875229847081090（2026-12-23T23:08:32.000Z）“Bigscreen now sells SteamVR Base Stations.”，Beyond 配件 SteamVR 基站，XR 设备配件，留下；取 note_tweet 全文，Read more t.co 换成 https://store.bigscreenvr.com/blogs/beyond/bigscreen-is-now-distributing-steamvr-base-stations-globally ，图片补 /photo/1。自回复 2135875288831771095（2026-12-23T23:08:46.000Z）“Our holiday sale is still on too…”按自串帖合成追加到该条正文末尾，销售链接 t.co 换成 https://store.bigscreenvr.com/blogs/beyond/holiday-sale-150-off-beyond-2e-with-an-audio-strap 。两条 edit_history 均仅自身。
+- RokidGlobal most_recent 2135752306830332374 → 2135797601131966512。since_id 后 1 条原创 2135797601131966512（2026-12-23T18:00:03.000Z）“For something called Rokid Color, we’re keeping things pretty dark. 👀”，Rokid Color 预热，#RokidFullColorEra，XR 眼镜，留下；链接 t.co 换成 https://store.rokid.com/pages/rokid-color-pre-launch?utm_source=colorstore&utm_medium=socialmedia&utm_campaign=colorkickstarter&utm_term=post ，视频 t.co 换成 /video/1。会话内仅根帖。edit_history 仅自身。
+- getVITURE most_recent 2135488956213125152 → 2135799434076168441。since_id 后 3 条。原创 1 条 2135781997322571947（2026-12-23T16:58:03.000Z）“Chrome you can wear. No ripperdoc required. ⚡”，VITURE Luma Cyber Ultra / Cyberpunk: Edgerunners 2 收藏版眼镜，$599 预售，XR 设备，留下；取 note_tweet 全文，链接 t.co 换成 http://cyberpunk.viture.com ，4 张图补 /photo/1–/photo/4。会话内作者帖 2135799434076168441 是回复 @Trainrstudios，不合成。其余为转发 2135784202604032480（RT @XXIV_Concept），不收。edit_history 仅自身。
+- VRChat most_recent 2135534888346407296 → 2135828248009626095。since_id 后 5 条。原创 2 条均留下：2135827790343676411（2026-12-23T20:00:01.000Z）Cosmic Princess Kaguya! 角色 12 月 26 日在 VRChat 现场演出，XR 应用内容，留下；取 note_tweet 全文，链接 t.co 换成 https://vrch.at/kaguya-x ，视频补 /video/1。会话内仅根帖。2135797848402755697（2026-12-23T18:01:02.000Z）“NYE… in your computer.”，VRChat 跨年演出 bbno$ / Ironmouse，留下；链接 t.co 换成 https://vrch.at/nye27-x ，图片 t.co 换成 /photo/1。自回复 2135797850571522195 合成追加到该条正文末尾，图片 t.co 换成 /photo/1。其余为转发 2135828248009626095（RT @LtShadow_）与 2135816961166549180（RT @whoisIDNA），不收。edit_history 均仅自身。
+- nathie most_recent 2135554927665807630 → 2135853254961774740。since_id 后 3 条。原创 1 条 2135796157469143414（2026-12-23T17:54:19.000Z）“Anyone else excited for Apple's smart glasses?”，Apple 智能眼镜，留下。会话内作者帖 2135853254961774740 是回复 @Dlaney__，不合成。其余为回复他人。edit_history 仅自身。
+- Dilmerv most_recent 2135604756924297537 → 2135817375346012263。since_id 后 2 条：转发自己已入库帖 2135817375346012263（RT @Dilmerv 2135581264128405991）和回复他人 2135817278583353449，无原创，不收。
+- SadlyItsBradley most_recent 2135764616193941967 → 2135834634084667666。since_id 后 6 条。原创 2 条：2135834634084667666（2026-12-23T20:27:13.000Z）“Very strange things happening in my house right now”，配图为扫地机器人在地毯上走出面具图案，非 XR，丢弃；2135811586153660897（2026-12-23T18:55:38.000Z）“NOT a fire hazard”，视频中作者佩戴头显并用手势与桌上圣诞树及虚拟叠加交互，XR/MR 内容，留下；视频 t.co 换成 /video/1。会话内仅根帖。edit_history 仅自身。其余为回复他人 2 条和转发 2 条，不收。
+- **official 100→100（+10/−10 cap）：** BigscreenVR Yorutouge 2135880668894900454；BigscreenVR SteamVR Base Stations（含自回复合成）2135875229847081090；MetaVR_Official marathon watchlist 2135873491995898329；MetaVR_Official Quest 3S + XBOX 2135858492036764146；MetaVR_Official Quest cinephile 2135828066622726492；VRChat Kaguya 2135827790343676411；VRChat NYE（含自回复合成）2135797848402755697；RokidGlobal Rokid Color 2135797601131966512；PICOXR PCVR 2135782499901231105；getVITURE Luma Cyber Ultra 2135781997322571947。丢掉最旧 10 条：XREAL_Global 2130947187932869076、MetaVRDevs 2130739696011776405、BeatSaber 2130717674934046900、BigscreenVR 2130709559811383711、RokidGlobal 2130679109135327409、BeatSaber 2130664968945074384、PICOXR_Dev 2130500321889972729、magicleap 2130392130216395098、Play_for_dream 2130361776189407380、RokidGlobal 2130239408196690158。official lastBuildDate 更新为 Thu, 24 Dec 2026 00:12:01 GMT。
+- **media-kol 100→100（+2/−2 cap）：** SadlyItsBradley NOT a fire hazard 2135811586153660897；nathie Apple smart glasses 2135796157469143414。丢掉最旧 2 条：Dilmerv 2126550410022298038、Dilmerv 2126451174521942146。media-kol lastBuildDate 更新为 Thu, 24 Dec 2026 00:12:01 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-24 00:00 BJT official +1、media-kol +1（e8a934d）。
 
 ## 本轮：2026-12-24 00:00 BJT
 
