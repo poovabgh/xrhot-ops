@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-24 00:07 PST（例行 16:00 BJT 2026-12-24）。
+最后在本文件手工更新：2026-12-24 08:02 PST（例行 00:00 BJT 2026-12-25）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 24 Dec 2026 08:06:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Thu, 24 Dec 2026 16:01:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Thu, 24 Dec 2026 08:06:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,16 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-25 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-24，无变更）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：RokidGlobal、BeatSaber。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 7 条 guid 均为最新版本，无作者编辑。
+- RokidGlobal most_recent 2135932384310919296 → 2136129791258743194。since_id 后 2 条原创，均留下：2136114709883396460（2026-12-24T15:00:08.000Z）“Santa’s taking five. The tinsel can wait. Wishing you a peaceful Christmas Eve in good company. — Team Rokid”，Rokid 圣诞夜问候，配图为 Rokid 品牌圣诞图，未点名非 XR 产品，拿不准留下；图片 t.co 换成 https://x.com/RokidGlobal/status/2136114709883396460/photo/1 。2136129791258743194（2026-12-24T16:00:04.000Z）“If you could capture just one moment from your POV this Christmas Eve, what would it be? 🎄”，圣诞夜 POV 互动帖，配图标注 “Shot on Rokid Glasses 2”，Rokid 眼镜拍摄，XR 相关，留下；图片 t.co 换成 https://x.com/RokidGlobal/status/2136129791258743194/photo/1 。两条各自会话内无作者自回复。edit_history 均仅自身。
+- BeatSaber most_recent 2135364741333651714 → 2136104363353411760。since_id 后 1 条原创 2136104363353411760（2026-12-24T14:19:01.000Z）“Wishing you all a comfy, cozy, combo-filled Christmas!”，Beat Saber 圣诞问候，VR 游戏官方号，拿不准留下；图片 t.co 换成 https://x.com/BeatSaber/status/2136104363353411760/photo/1 。标题按原文顺序照录，含装饰表情行，换行以空格连接。会话内仅根帖，无自回复。edit_history 仅自身。
+- **official 100→100（+3/−3 cap）：** 新增 RokidGlobal POV 圣诞互动 2136129791258743194、RokidGlobal 圣诞夜问候 2136114709883396460、BeatSaber 圣诞问候 2136104363353411760。丢掉最旧 3 条：VRChat 2131035189400723708 “Get your free Santa Hat Accessory in VRChat!”、getVITURE 2131026151262900290 “Upgrade your Kiroshis, choom!”、BeatSaber 2131025727214526651 “The music video for Duality features dozens of Slipknot fans destroying the house around them.”。official lastBuildDate 更新为 Thu, 24 Dec 2026 16:01:46 GMT。
+- **media-kol 100 不变（+0）：** 无新帖，lastBuildDate 保持 Thu, 24 Dec 2026 08:06:42 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-24 16:00 BJT official +1、media-kol +2（2e0212a）。
 
 ## 本轮：2026-12-24 16:00 BJT
 
