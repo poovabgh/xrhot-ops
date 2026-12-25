@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-24 16:10 PST（例行 08:00 BJT 2026-12-25）。
+最后在本文件手工更新：2026-12-25 04:12 PST（例行 20:00 BJT 2026-12-25）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 25 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Fri, 25 Dec 2026 12:12:07 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Fri, 25 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-25 20:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（16:00 BJT 2026-12-25）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：XREAL_Global、VRChat、ARealityEvent。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、BeatSaber、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 9 条 guid 均为最新版本，无作者编辑。
+- XREAL_Global most_recent 2136159974829224158 → 2136397934765690891。`get_users_posts` 以 since_id 2136159974829224158 拉取 result_count=0，时间线与 from:XREAL_Global 搜索也未列出更新帖；按 most_recent id 直接取帖得到原创 2136397934765690891（2026-12-25T09:45:34.000Z）“Get More Out of XREAL AURA with These Power User Tips 👓”，XREAL AURA 的 DP-in 连接技巧，XR 设备相关，留下。replying_to 为空，conversation_id 即本帖，不是回复；正文无 t.co，附图未写入正文。会话内无作者自回复。edit_history 仅自身。
+- VRChat most_recent 2136159982575829208 → 2136386494072078456。since_id 后 1 条原创 2136386494072078456（2026-12-25T09:00:06.000Z）“Yukkuri Reimu and Yukkuri Marisa, fan-made Touhou Project avatars created with permission from Team Shanghai Alice, are now in VRChat!”，VRChat Avatar Marketplace 新形象，XR 应用内容，留下；视频 t.co 换成 https://x.com/VRChat/status/2136386494072078456/video/1 。会话内回复均来自其他用户，无作者自回复。edit_history 仅自身。
+- ARealityEvent most_recent 2135999467904221452 → 2136383749193335053。该条是纯转发 RT @realityhackmit 申请延期，不收。since_id 后无原创入库。
+- **official 100→100（+2/−2 cap）：** 新增 XREAL_Global AURA Power User Tips 2136397934765690891、VRChat Yukkuri 形象 2136386494072078456。丢掉最旧 2 条：VRChat 2131469064165818369 “AI continues to be a hotly debated topic around VRChat.”、getVITURE 2131468560295743680 “THE BLADE WINS. THE BEAST AWAKENS. ⚔️”。official lastBuildDate 更新为 Fri, 25 Dec 2026 12:12:07 GMT。
+- **media-kol 100 不变（+0）：** 无入库。media-kol lastBuildDate 保持 Fri, 25 Dec 2026 00:10:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-25 08:00 BJT official +8、media-kol +3（50c0a51）。
 
 ## 本轮：2026-12-25 08:00 BJT
 
