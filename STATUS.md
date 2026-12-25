@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-25 04:12 PST（例行 20:00 BJT 2026-12-25）。
+最后在本文件手工更新：2026-12-25 08:03 PST（例行 00:00 BJT 2026-12-26）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 25 Dec 2026 12:12:07 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Fri, 25 Dec 2026 16:03:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Fri, 25 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,18 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-26 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-25）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：RokidGlobal、VRChat、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、BeatSaber、ARealityEvent、nathie。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 9 条 guid 均为最新版本，无作者编辑。
+- RokidGlobal most_recent 2136159982509015123 → 2136477063246966959。since_id 后 1 条原创 2136477063246966959（2026-12-25T15:00:00.000Z）“Santa brought the ribbon. We brought the frames. 🎁 Merry Christmas from the Rokid team!”，Rokid 镜框圣诞问候并提到 1 月 5 日直播，XR 设备相关，留下；图片 t.co 换成 https://x.com/RokidGlobal/status/2136477063246966959/photo/1 。conversation_id 即本帖，不是回复；会话内无作者自回复。edit_history 仅自身。
+- VRChat most_recent 2136386494072078456 → 2136483466225094712。该条是纯转发 RT @ShopowVR，不收。since_id 后原创 result_count=0，无入库。
+- Dilmerv most_recent 2136273677570424924 → 2136489536595415501。该条是转发自己的 2136175464313938414，不收。since_id（feed max 2136175464313938414）后原创 result_count=0；其余为回复别人，不收。
+- SadlyItsBradley most_recent 2136311095744766195 → 2136442458754126268。该条是回复 @blax_blah “HUH”，不收。exclude 后最新原创仍是已在 12:00 BJT 丢弃的 2136311095744766195（非 XR 个人圣诞视频说明），无更新原创入库。
+- **official 100→100（+1/−1 cap）：** 新增 RokidGlobal 圣诞问候 2136477063246966959。丢掉最旧 1 条：getVITURE 2131486438760018228 “The official Cyberpunk: @edgerunners 2 XR/AR glasses, unboxed. ⚡”。official lastBuildDate 更新为 Fri, 25 Dec 2026 16:03:20 GMT。
+- **media-kol 100 不变（+0）：** 无入库。media-kol lastBuildDate 保持 Fri, 25 Dec 2026 00:10:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-25 20:00 BJT official +2（c6cfb80）。
 
 ## 本轮：2026-12-25 20:00 BJT
 
