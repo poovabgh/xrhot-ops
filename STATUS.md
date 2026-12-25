@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-24 08:02 PST（例行 00:00 BJT 2026-12-25）。
+最后在本文件手工更新：2026-12-24 16:10 PST（例行 08:00 BJT 2026-12-25）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 24 Dec 2026 16:01:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 24 Dec 2026 08:06:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Fri, 25 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Fri, 25 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,24 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-25 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-25）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、Play_for_dream、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、htcvive、pimaxofficial、PICOXR_Dev、MetaVRDevs、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 7 条 guid 均为最新版本，无作者编辑。
+- PICOXR most_recent 2135782499901231105 → 2136163067507380250。since_id 后 1 条原创 2136163067507380250（2026-12-24T18:12:17.000Z）“You're laughing out loud, making faces, reacting to your friends... but your avatar doesn't even smile.”，虚拟形象表情与 2027-01-06 直播预告，XR 相关，留下；视频 t.co 换成 https://x.com/PICOXR/status/2136163067507380250/video/1 。会话内无作者自回复。
+- BigscreenVR most_recent 2135899944448139363 → 2136243099886342634。since_id 后 2 条原创，均留下：2136218795668894036（2026-12-24T21:53:44.000Z）“Introducing Eyetracking 2.0 for Bigscreen Beyond 2e.”，Beyond 2e 眼动追踪更新，XR 相关；链接换成 https://www.youtube.com/watch?v=INJ4sGB3Jx0 ，图片 t.co 换成 https://x.com/BigscreenVR/status/2136218795668894036/photo/1 。该条 edit_history 为 2136204132587565385 → 2136218795668894036，入库的是最新版本。2136243099886342634（2026-12-24T23:30:19.000Z）“ASTEROID FIELD”，VRChat 世界 WorldsBeyond · 006，XR 内容，留下；世界链接换成 https://vrchat.com/home/world/wrld_df15c8a3-a14e-413f-a9ca-3d922d03f300 ，四张图片 t.co 换成 photo/1–photo/4。两条会话内无作者自回复。
+- XREAL_Global most_recent 2135374820875395254 → 2136159974829224158。since_id 后 1 条原创 2136159974829224158（2026-12-24T18:00:00.000Z）“Last call to save up to $200 on XREAL AURA!”，XREAL AURA / Android XR 眼镜促销，留下；正文取 note_tweet 全文，图片 t.co 换成 https://x.com/XREAL_Global/status/2136159974829224158/photo/1 。会话内无作者自回复。
+- RokidGlobal most_recent 2136129791258743194 → 2136159982509015123。since_id 后 1 条原创 2136159982509015123（2026-12-24T18:00:02.000Z）“Find Rokid at CES 2027, January 6–9.”，Rokid CES 与 Rokid Color，XR 相关，留下；图片 t.co 换成 https://x.com/RokidGlobal/status/2136159982509015123/photo/1 。会话内无作者自回复。
+- getVITURE most_recent 2135799434076168441 → 2136159715654582595。since_id 后 1 条原创 2136159715654582595（2026-12-24T17:58:58.000Z）“Some people hang Christmas lights.”，VITURE 圣诞促销，链接页标题为 XR/AR glasses，留下；链接换成 https://viture.com/christmas 与 https://viture.us/christmas ，视频 t.co 换成 https://x.com/getVITURE/status/2136159715654582595/video/1 。会话内无作者自回复。
+- Play_for_dream most_recent 2135923597365666080 → 2136159989140173133。since_id 后 1 条原创 2136159989140173133（2026-12-24T18:00:04.000Z）“California Christmas = sunshine.”，VR / VRChat 圣诞世界，留下；世界链接换成 https://vrch.at/wrld_3d2d87b4-dad7-4bac-b276-5a54531f8420 ，视频 t.co 换成 https://x.com/Play_for_dream/status/2136159989140173133/video/1 。会话内无作者自回复。
+- VRChat most_recent 2135828248009626095 → 2136159982575829208。since_id 后 1 条原创 2136159982575829208（2026-12-24T18:00:02.000Z）“We've gotten a few questions about whether streamers can broadcast the bbno$ performance in VRChat.”，VRChat 演出转播说明，XR 应用内容，留下；正文取 note_tweet 全文，链接换成 https://twitch.tv/vrchat 。会话内无作者自回复。
+- nathie most_recent 2135853254961774740 → 2136205609162899932。since_id 后 1 条原创 2136205609162899932（2026-12-24T21:01:20.000Z）“Merry Christmas and to everyone unwrapping their first VR headset, welcome to the family.”，VR 头显，留下；图片 t.co 换成 https://x.com/nathie/status/2136205609162899932/photo/1 。edit_history 最新版本即该 guid。会话内无作者自回复。
+- Dilmerv most_recent 2135910029744296078 → 2136184091011874952。最新 2136184091011874952 是回复 @moxous1，不收。since_id 后 2 条原创，均留下：2136170562598916302（2026-12-24T18:42:04.000Z）“I just added Xbox controller support to my Hand Skate game!”，Hand Skate 此前已作为 Meta VR Glasses 游戏收录，留下；两张图片 t.co 换成 photo/1 与 photo/2。2136175464313938414（2026-12-24T19:01:33.000Z）“Honestly, I’m so grateful for this XR & indie dev community!”，XR 开发社区圣诞问候，留下；正文取 note_tweet 全文。会话内作者回复是对其他用户的回复，不合成进原帖。
+- SadlyItsBradley most_recent 2135995984144695774 → 2136232537068609673。since_id 后 4 条，均不收：2136188000904315293 “My robot vacuum/mop is creating a frozen lake inside my house..”、自回复 2136188333609086997 “Video about this and my other holiday projects are being edited right now”、2136210233412223201 “Jumpscared by a damn fish..”、引用自身的 2136232537068609673 “Ice Fishing inside my apartment… in Florida!”。均为博主生活/假期装置，不是 XR，丢弃。
+- **official 100→100（+8/−8 cap）：** 新增 BigscreenVR ASTEROID FIELD 2136243099886342634、BigscreenVR Eyetracking 2.0 2136218795668894036、PICOXR avatar 直播预告 2136163067507380250、Play_for_dream VR 圣诞 2136159989140173133、VRChat bbno$ 转播说明 2136159982575829208、RokidGlobal CES 2027 2136159982509015123、XREAL_Global AURA 促销 2136159974829224158、getVITURE 圣诞促销 2136159715654582595。丢掉最旧 8 条：MetaVRDevs 2131459255769387444 “Thanks for building with us at @droidconLondon 2026!”、BeatSaber 2131456543983841503 “How To Build A Stage for the Heaviest Songs in Beat Saber”、getVITURE 2131433373210120352 “Meet the Next Big Leap at CES 2027. 👀”、pimaxofficial 2131301231654023438 “Field of view has two numbers.”、MetaVRDevs 2131155638806028411 “One Android game. Three spatial windows. 👾”、MetaVR_Official 2131080290139529641 “AMC+ is now on Meta Quest!”、VRChat 2131071784569213380 “bbno$ LIVE IN VRCHAT”、RokidGlobal 2131041252187525520 “Gift the future. 🎁”。official lastBuildDate 更新为 Fri, 25 Dec 2026 00:10:00 GMT。
+- **media-kol 100→100（+3/−3 cap）：** 新增 nathie 首台 VR 头显圣诞 2136205609162899932、Dilmerv XR 社区圣诞 2136175464313938414、Dilmerv Hand Skate Xbox 手柄 2136170562598916302。丢掉最旧 3 条：Dilmerv 2126730423275344135 “Screenshot Saturday for XR devs!”、SadlyItsBradley 2126712082175610978 “When hair is in your face but don’t want to grease up the VR gloves that cost thousands of dollars”、Dilmerv 2126707835245408261 “XR devs using Codex, Muse, or Claude for Quest?”。media-kol lastBuildDate 更新为 Fri, 25 Dec 2026 00:10:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-25 00:00 BJT official +3（220b27c）。
 
 ## 本轮：2026-12-25 00:00 BJT
 
