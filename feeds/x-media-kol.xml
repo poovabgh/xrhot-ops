@@ -4,8 +4,32 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Fri, 25 Dec 2026 00:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:06:06 GMT</lastBuildDate>
     
+    <item>
+      <title>Nothing beats the excitement of unboxing your first VR headset on Christmas Eve.</title>
+      <link>https://x.com/nathie/status/2136605257333645793</link>
+      <guid isPermaLink="false">2136605257333645793</guid>
+      <pubDate>Fri, 25 Dec 2026 23:29:24 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[Nothing beats the excitement of unboxing your first VR headset on Christmas Eve. https://x.com/nathie/status/2136605257333645793/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Merry Christmas, nerds!</title>
+      <link>https://x.com/SadlyItsBradley/status/2136564556533236198</link>
+      <guid isPermaLink="false">2136564556533236198</guid>
+      <pubDate>Fri, 25 Dec 2026 20:47:40 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[Merry Christmas, nerds! new video is out!
+
+I let friends from all over the world decorate my real life Christmas tree... from within VR!
+
+AND I figured out how to go ice fishing in my apartment using a robot vacuum, a virtual chainsaw, and a face computer
+
+https://youtu.be/NDgAMmNDLBk
+
+Update: 3D is now enabled for the video on the official YouTube app on various AR/VR platforms]]></content:encoded>
+    </item>
     <item>
       <title>Merry Christmas and to everyone unwrapping their first VR headset, welcome to the family.</title>
       <link>https://x.com/nathie/status/2136205609162899932</link>
@@ -932,7 +956,7 @@ Nearly double the light emission than the displays inside Apple Vision Pro
 This allows for better motion clarity
 https://x.com/SadlyItsBradley/status/2128019416843510184/photo/1]]></content:encoded>
     </item>
-        <item>
+    <item>
       <title>I’ve been noticing a lot more people jumping into XR!</title>
       <link>https://x.com/Dilmerv/status/2127801876708032735</link>
       <guid isPermaLink="false">2127801876708032735</guid>
@@ -1265,67 +1289,6 @@ Meta Interaction SDK
 
 Have you used any of these components in your own experiences?
 https://x.com/Dilmerv/status/2126807535671812464/video/1]]></content:encoded>
-    </item>
-    <item>
-      <title>How to get better results from Codex, Muse, or Claude as an XR dev 👇</title>
-      <link>https://x.com/Dilmerv/status/2126790823824027648</link>
-      <guid isPermaLink="false">2126790823824027648</guid>
-      <pubDate>Sat, 28 Nov 2026 21:30:20 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[How to get better results from Codex, Muse, or Claude as an XR dev 👇
-
-You don't need a longer prompt.
-
-You need the agent to understand your project, and a way to check its own work.
-
-What actually helps:
-
-- Start with one feature, one bug, or one refactor
-- Ask for a plan before it writes code
-- Give it your engine version, target device, and the exact files
-- Let it run the build, the tests, and read the logs
-
-The official tools that make this easier:
-
-- metavr init to set up the Meta VR skills (34 of them) and the metavr MCP server
-- Meta XR Operator / Meta XR Simulator, so it can test without a headset every time
-- Immersive Debugger, when you want to inspect the app on-device
-
-The simple loop:
-
-small task → plan → build → verify → next change.
-
-💡 What's one habit that made your agent more reliable?]]></content:encoded>
-    </item>
-    <item>
-      <title>Hey Devs! Want to get started with Meta VR development?</title>
-      <link>https://x.com/Dilmerv/status/2126753307255328854</link>
-      <guid isPermaLink="false">2126753307255328854</guid>
-      <pubDate>Sat, 28 Nov 2026 19:01:16 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Hey Devs! Want to get started with Meta VR development?
-
-Pick a tech stack, then add the SDKs and tools that fit what you're making. 👇
-https://x.com/Dilmerv/status/2126753307255328854/video/1
-
-The main tech stacks:
-
-- Unity
-- Unreal Engine
-- Meta Spatial SDK, or an existing Android app
-- Web and PWAs, including WebXR and the Immersive Web SDK
-- Native and OpenXR
-
-A few SDKs and tools I like to highlight:
-
-- Meta XR Core SDK, or the Meta XR All-in-One SDK to jumpstart
-- Meta XR Interaction SDK
-- Mixed Reality Utility Kit (MRUK)
-- Meta XR Operator / Meta XR Simulator
-- Meta VR CLI (metavr) and the official agent skills
-- Immersive Debugger
-
-💡 Which path are you starting with?]]></content:encoded>
     </item>
 </channel>
 </rss>

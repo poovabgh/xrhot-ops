@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-25 08:03 PST（例行 00:00 BJT 2026-12-26）。
+最后在本文件手工更新：2026-12-25 16:06 PST（例行 08:00 BJT 2026-12-26）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 25 Dec 2026 16:03:20 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Fri, 25 Dec 2026 00:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Sat, 26 Dec 2026 00:06:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Sat, 26 Dec 2026 00:06:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,20 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-26 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-26）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、BigscreenVR、RokidGlobal、Play_for_dream、nathie、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、htcvive、XREAL_Global、getVITURE、pimaxofficial、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、Dilmerv。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 8 条 guid 均为最新版本，无作者编辑。
+- PICOXR most_recent 2136163067507380250 → 2136507426178252896。since_id 后 1 条原创 2136507426178252896（2026-12-25T17:00:39.000Z）“We couldn’t wait for snow, so we made it fall indoors with a little magic. ❄️”，PICO Space Pro 预告与 1 月 6 日直播，XR 设备相关，留下；视频 t.co 换成 https://x.com/PICOXR/status/2136507426178252896/video/1 。conversation_id 即本帖，会话内无作者自回复。edit_history 仅自身。
+- BigscreenVR most_recent 2136277273133408273 → 2136605466746843467。since_id 后 1 条原创 2136605466746843467（2026-12-25T23:30:14.000Z）“ORGANISM”，VRChat 世界 WorldsBeyond · 007，XR 内容，留下；世界链接换成 https://vrchat.com/home/world/wrld_de53549a-20cf-4c6f-abea-dcda197e1e16 ，4 张图片换成 /photo/1–/photo/4。会话内回复均来自他人，无作者自回复。edit_history 仅自身。
+- RokidGlobal most_recent 2136477063246966959 → 2136522374782890052。since_id 后 1 条原创 2136522374782890052（2026-12-25T18:00:03.000Z）“Which icon caught your eye first?”，Rokid Color 显示第二支预告，XR 设备相关，留下；YouTube t.co 换成 https://youtube.com/live/Hv_G9gJb7rc?feature=share ，视频换成 /video/1。会话内回复均来自他人，无作者自回复。edit_history 仅自身。
+- Play_for_dream most_recent 2136159989140173133 → 2136522362191253960。since_id 后 1 条原创 2136522362191253960（2026-12-25T18:00:00.000Z）“🎄 Merry Christmas from PLAY FOR DREAM!”，CES 2027 首次展示 PLAY FOR DREAM 4 / PCVR，XR 设备与展会，留下；长帖用 note_tweet 全文，图片 t.co 换成 https://x.com/Play_for_dream/status/2136522362191253960/photo/1 。会话内回复来自他人，无作者自回复。edit_history 仅自身。
+- nathie most_recent 2136281448206463175 → 2136605257333645793。since_id 后 2 条：原创 2136605257333645793（2026-12-25T23:29:24.000Z）“Nothing beats the excitement of unboxing your first VR headset on Christmas Eve.”，首次 VR 头显开箱，留下；视频 t.co 换成 /video/1。回复 2136578561133760896 回复 @krazyykrunal，不收。会话内无作者自回复。edit_history 仅自身。
+- SadlyItsBradley most_recent 2136442458754126268 → 2136609428803883009。since_id 后原创留下 1 条：2136564556533236198（2026-12-25T20:47:40.000Z）“Merry Christmas, nerds! new video is out!”，从 VR 里装饰现实圣诞树、face computer，XR 相关，留下；YouTube t.co 换成 https://youtu.be/NDgAMmNDLBk 。其自回复 2136609428803883009（2026-12-25T23:45:58.000Z）“Update: 3D is now enabled for the video on the official YouTube app on various AR/VR platforms”按自串帖合成追加到该条正文末尾。其余为回复他人（2136584819463307391 @blax_blah、2136566156693733745 @tedatsx）、纯转发 RT @XRarchitect 2136514870371889577，以及自回复 2136533606340182429（回复此前已丢弃的 2136311095744766195，不单独入库），不收。
+- **official 100→100（+4/−4 cap）：** 新增 BigscreenVR ORGANISM 2136605466746843467、RokidGlobal Rokid Color 第二支预告 2136522374782890052、Play_for_dream CES 2027 / PLAY FOR DREAM 4 圣诞预告 2136522362191253960、PICOXR PICO Space Pro 室内飘雪预告 2136507426178252896。丢掉最旧 4 条：MetaVRDevs 2131547340578459723 “🏆 The Meta VR Start Developer Competition 2026 winners are in!”；VRChat 2131535754262388739 “Reminder: you can watch free Hatsune Miku performances on VRChat in 15 minutes! #HatsuneMikuYOZORA”；MetaVR_Official 2131502459042574712 “HBO Max is now on Meta Quest! 🍿”；MetaVRDevs 2131491711713231200 “December VR updates 🎁”。official lastBuildDate 更新为 Sat, 26 Dec 2026 00:06:06 GMT。
+- **media-kol 100→100（+2/−2 cap）：** 新增 nathie 首次 VR 头显开箱 2136605257333645793、SadlyItsBradley 圣诞视频 2136564556533236198（合成自回复 2136609428803883009）。丢掉最旧 2 条：Dilmerv 2126790823824027648 “How to get better results from Codex, Muse, or Claude as an XR dev 👇”；Dilmerv 2126753307255328854 “Hey Devs! Want to get started with Meta VR development?”。media-kol lastBuildDate 更新为 Sat, 26 Dec 2026 00:06:06 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-26 00:00 BJT official +1（0cc1bba）。
 
 ## 本轮：2026-12-26 00:00 BJT
 
