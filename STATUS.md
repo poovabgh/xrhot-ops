@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-25 16:06 PST（例行 08:00 BJT 2026-12-26）。
+最后在本文件手工更新：2026-12-26 04:10 PST（例行 20:00 BJT 2026-12-26）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sat, 26 Dec 2026 00:06:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Sat, 26 Dec 2026 12:10:54 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Sat, 26 Dec 2026 00:06:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,15 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-26 20:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（16:00 BJT 2026-12-26）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：VRChat。equal-watermark 跳过：MetaVR_Official、MetaVRDevs、PICOXR、PICOXR_Dev、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、magicleap、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 8 条 guid 均为最新版本，无作者编辑。
+- VRChat most_recent 2136483466225094712 → 2136748855345471972。since_id（feed max 2136386494072078456）后 exclude replies+retweets 得 1 条原创 2136748855345471972（2026-12-26T09:00:00.000Z）“The Cosmic Princess Kaguya! performance in VRChat is going live in 3 hours!”，VRChat 内 Cosmic Princess Kaguya! 演出即将开始，XR 内容，留下；链接 t.co 换成 https://vrch.at/kaguya-x ，图片 t.co 换成 https://x.com/VRChat/status/2136748855345471972/photo/1 。conversation_id 即本帖，会话内无作者自回复。edit_history 仅自身。上一 watermark 2136483466225094712 仍是纯转发 RT @ShopowVR，不收。
+- **official 100→100（+1/−1 cap）：** 新增 VRChat Cosmic Princess Kaguya! 演出预告 2136748855345471972。丢掉最旧 1 条：PICOXR_Dev 2131616171640430911 “Cool vid fr!”。official lastBuildDate 更新为 Sat, 26 Dec 2026 12:10:54 GMT。
+- **media-kol 100 不变（+0）。** media-kol lastBuildDate 仍为 Sat, 26 Dec 2026 00:06:06 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-26 08:00 BJT official +4、media-kol +2（47d9634）。
 
 ## 本轮：2026-12-26 08:00 BJT
 
