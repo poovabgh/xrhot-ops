@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-26 04:10 PST（例行 20:00 BJT 2026-12-26）。
+最后在本文件手工更新：2026-12-26 16:08 PST（例行 08:00 BJT 2026-12-27）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sat, 26 Dec 2026 12:10:54 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sat, 26 Dec 2026 00:06:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Sun, 27 Dec 2026 00:08:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Sun, 27 Dec 2026 00:08:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,20 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-27 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-27）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、RokidGlobal、BeatSaber、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 8 条 guid 均为最新版本，无作者编辑。
+- BigscreenVR most_recent 2136605466746843467 → 2136967858471248304。since_id 后 2 条原创，均留下：2136967858471248304（2026-12-26T23:30:15.000Z）“Ritual”，VRChat WorldsBeyond · 008 世界介绍，XR 内容，留下；世界链接 t.co 换成 https://vrchat.com/home/world/wrld_d2aad3fe-5d0f-45fc-9778-68c497dc5a5f ，图片按既有 WorldsBeyond 条目分行写成 /photo/1 至 /photo/4。2136951686447120860（2026-12-26T22:25:59.000Z）“We have Base Stations, we have better Eye Tracking, but we also have A SALE going on RIGHT NOW.”，Bigscreen Beyond 2/2e 促销，XR 设备，留下；商店 t.co 换成 https://store.bigscreenvr.com ，图片 t.co 换成 /photo/1。两条会话内均无作者自回复。edit_history 仅自身。
+- RokidGlobal most_recent 2136522374782890052 → 2136884750996344899。since_id 后 1 条原创 2136884750996344899（2026-12-26T18:00:00.000Z）“Two streets, one turn.”，Rokid Color 步行导航，XR 眼镜，留下；直播 t.co 换成 https://youtube.com/live/Hv_G9gJb7rc?feature=share ，图片 t.co 换成 /photo/1。会话内无作者自回复。edit_history 仅自身。
+- BeatSaber most_recent 2136104363353411760 → 2136905141936623653。since_id 后 1 条原创 2136905141936623653（2026-12-26T19:21:02.000Z）“To everyone who unwrapped a new headset and is starting their Beat Saber journey this week: welcome to the family!”，新头显用户的 Beat Saber，XR 游戏，留下；图片 t.co 换成 /photo/1。会话内无作者自回复。edit_history 仅自身。
+- nathie most_recent 2136800075997237443 → 2136926425760288969。since_id（feed max 2136605257333645793）后 1 条原创 2136926425760288969（2026-12-26T20:45:36.000Z）“Looks like the PICO Space Pro just leaked ahead of CES 2027 with the US store listing a starting price of $2,599 and a shipping window in late January.”，PICO Space Pro 价格与发货，XR 设备，留下；来源 t.co 换成 https://www.reddit.com/r/virtualreality/s/gmUmz9J3Kp ，图片 t.co 换成 /photo/1 与 /photo/2。该帖编辑过，edit_history 2136926248970649631 → 2136926425760288969，入库用当前版本 id。会话内无作者自回复。
+- Dilmerv most_recent 2136489536595415501 → 2136965774703255879。该最新 id 是回复 @staticisgucci，不收。since_id 后原创 4 条：2136931334840857049（2026-12-26T21:05:07.000Z）“At the end of the day, if you want to change your life, it starts with YOU!”，励志闲聊并泛提 AI 与开发工具，未直接涉及 XR，丢弃。2136892393488056442（2026-12-26T18:30:22.000Z）“Heading into 2027, lightweight devices like Meta VR Glasses have me thinking a lot about "pick up and play" XR”，Meta VR Glasses 与 MR 微体验，留下；自回复 2136892394490527951 “I’ll go first: I am building a table-top skateboarding game hands-first...”按自串帖合成追加到正文末尾。会话内其余作者回复是回复他人（@NCarney_14、@maxbatt、@moxous1），不合成。根帖视频 t.co 不在 note_tweet 全文中，未另加。2136892394490527951 是自回复，不单独入库。2136873152575643693（2026-12-26T17:13:55.000Z）“Honestly, some of my favorite projects started during a quiet week like this, just tinkering with a weird mechanic...”，未写明是否 XR，拿不准留下。其会话内作者回复 2136875314265669889 是回复 @FrancescoCiull4，不合成。
+- SadlyItsBradley most_recent 2136630377401766265 → 2136928958331396397。该最新 id 是纯转发 RT @hunter_spatial，不收。since_id 后原创：2136865427116491245（2026-12-26T16:43:13.000Z）“I’m just going to say it”，写自己多年痴迷 AR/VR 等爱好，AR/VR 相关，留下。会话内作者回复 2136867256856666555 是回复 @DK15779516，不合成。2136629792862785981（2026-12-26T01:06:53.000Z）“This comment is truly hilarious even WITH context 😅”，配图是关于 robot vacuum snow lake chainsaw fishing 的评论，此前 12:00 BJT 2026-12-26 已看图，属非 XR 假期装置评论，继续不收。自回复 2136609428803883009 已在 08:00 BJT 2026-12-26 合成进已入库的 2136564556533236198，不重复追加、不单独入库。
+- **official 100→100（+4/−4 cap）：** 新增 BigscreenVR Ritual 2136967858471248304、BigscreenVR Beyond 促销 2136951686447120860、BeatSaber 新头显用户欢迎 2136905141936623653、RokidGlobal Rokid Color 步行导航 2136884750996344899。丢掉最旧 4 条：pimaxofficial 2132167828509708569 “11 years of Pimax, and our biggest price drop yet.”、BeatSaber 2132164549340024988 “Rock Mixtape 2 hits hard.”、RokidGlobal 2132128421249728830 “🎄 Christmas Giveaway: Match & Win 1 of 3 Rokid AI Glasses Style 👓”、BeatSaber 2131828956982620399 “Our mappers are the true rockstars behind these heavy hitters! ⭐”。official lastBuildDate 更新为 Sun, 27 Dec 2026 00:08:06 GMT。
+- **media-kol 100→100（+4/−4 cap）：** 新增 nathie PICO Space Pro 泄露价格 2136926425760288969、Dilmerv Meta VR Glasses pick up and play（合成自回复 2136892394490527951）2136892393488056442、Dilmerv 安静一周做小项目 2136873152575643693、SadlyItsBradley AR/VR 爱好与 AI 工具 2136865427116491245。丢掉最旧 4 条：Dilmerv 2126866258842792118 “If you're learning XR dev and it feels hard right now, that's a good sign.”、Dilmerv 2126855057291259964 “It’s been a while since I made a YouTube video, but I’m excited to record a recap of the VR/XR dev tools we launched this year!”、Dilmerv 2126809630252700079 “Honestly, this year still doesn't feel real.”、Dilmerv 2126807535671812464 “Unity XR devs, here’s a simple hands-first wrist menu for Quest and Meta VR Glasses! 👇”。media-kol lastBuildDate 更新为 Sun, 27 Dec 2026 00:08:06 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-26 20:00 BJT official +1（08a1f1e）。
 
 ## 本轮：2026-12-26 20:00 BJT
 
