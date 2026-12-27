@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-26 20:08 PST（例行 12:00 BJT 2026-12-27）。
+最后在本文件手工更新：2026-12-27 08:07 PST（例行 00:00 BJT 2026-12-28）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sun, 27 Dec 2026 00:08:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sun, 27 Dec 2026 04:08:41 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Sun, 27 Dec 2026 16:07:10 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Sun, 27 Dec 2026 16:07:10 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-28 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-27）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：pimaxofficial、nathie、Dilmerv。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：199/200 仍在。nathie 2136926425760288969 “Looks like the PICO Space Pro just leaked ahead of CES 2027...” 两次按 id 查询均为 Not Found，且不在 nathie 近期时间线中，按作者删帖从 media-kol 去掉。多版本 edit_history 的 9 条仍在 guid 均为最新版本，无作者编辑。
+- pimaxofficial most_recent 2135993672139202669 → 2137216640718950734。该最新 id 是原创 2137216640718950734（2026-12-27T15:58:49.000Z）“Now live: Our Fireside Chat with Iron Rebellion & Sim With Motion, on 10 Years of Building a VR Mech Game”，VR 机甲游戏十年开发对谈，XR 内容，留下。t.co 换成 https://youtu.be/FRn-rbtEelI 。会话内无作者自回复。edit_history 仅自身。since watermark 后仅此 1 条。
+- nathie most_recent 2136926425760288969 → 2137213387226398845。该最新 id 是回复 @krazyykrunal，不收。since watermark 后原创 1 条，留下：2137208763656352110（2026-12-27T15:27:31.000Z）“Meta VR glasses running Muse are gonna be wild.”，Meta VR 眼镜，留下。图片 t.co 换成 https://x.com/nathie/status/2137208763656352110/photo/1 。会话内无作者自回复。edit_history 仅自身。
+- Dilmerv most_recent 2137041623444054143 → 2137189040030134603。该最新 id 是转发自己的旧帖 2136892393488056442 “Heading into 2027, lightweight devices like Meta VR Glasses...”，纯转发，不收。另有回复 2137185963264925799 回复 @jigsawnightapp “Thank you!”，以及回复 2137180978254930180 回复 @_LucasRizzotto，均不收。since watermark 后无原创，入库 0。
+- **official 100→100（+1/−1 cap）：** 新增 pimaxofficial Fireside Chat / Iron Rebellion VR Mech Game 2137216640718950734。丢掉最旧 1 条：XREAL_Global 2132373210700402791 “We hear you 👀”。official lastBuildDate 更新为 Sun, 27 Dec 2026 16:07:10 GMT。
+- **media-kol 100→100（+1/−1 删帖）：** 新增 nathie Meta VR glasses running Muse 2137208763656352110。去掉作者已删除的 nathie 2136926425760288969。未因上限再丢最旧条目。media-kol lastBuildDate 更新为 Sun, 27 Dec 2026 16:07:10 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-27 12:00 BJT media-kol +2（1f9ce74）。
 
 ## 本轮：2026-12-27 12:00 BJT
 
