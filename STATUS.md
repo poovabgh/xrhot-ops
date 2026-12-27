@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-26 16:08 PST（例行 08:00 BJT 2026-12-27）。
+最后在本文件手工更新：2026-12-26 20:08 PST（例行 12:00 BJT 2026-12-27）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Sun, 27 Dec 2026 00:08:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sun, 27 Dec 2026 00:08:06 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Sun, 27 Dec 2026 04:08:41 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,16 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-27 12:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-27）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 9 条 guid 均为最新版本，无作者编辑。
+- Dilmerv most_recent 2136965774703255879 → 2137036959319212424。该最新 id 是回复 @Nullx2n_n “Thanks!”，不收。since watermark 后原创 2 条，均留下：2137033393137496339（2026-12-27T03:50:39.000Z）“My tabletop skateboarding VR/MR prototype now supports both hand tracking and Xbox controllers!”，桌面滑板 VR/MR 原型支持手势与 Xbox 手柄，XR 应用，留下；note_tweet 全文以 “watch this video.” 结尾，视频 t.co 不在全文中，未另加。会话内无作者自回复。edit_history 仅自身。2137018917310943317（2026-12-27T02:53:08.000Z）“With all the buzz around GPT-6.3 Astra, I recreated Daniel Beauchamp’s VR mech demo this weekend to see if I could replicate his results.”，用 GPT-6.3 Astra 复刻 VR mech demo，WebXR 与手势追踪，留下；该帖编辑过，edit_history 2137018742546841734 → 2137018796418420755 → 2137018917310943317，入库用当前版本 id。自回复 2137019651309924762 “Here’s the longer version of the demo!...”与 2137020854261416009 “This also shows you the differences...”按自串帖合成追加到正文末尾，媒体 t.co 分别换成 https://x.com/Dilmerv/status/2137019651309924762/video/1 与 https://x.com/Dilmerv/status/2137020854261416009/photo/1 。根帖视频 t.co 不在 note_tweet 全文中，未另加。会话内其余回复来自他人，不合成。另有回复 2136989078608613631 回复 @terenzeyuen “💪💯”，不收。
+- SadlyItsBradley most_recent 2136928958331396397 → 2136998105643954337。该最新 id 是回复 @Tengoto2 “Genius!”，不收。since watermark 后无原创，入库 0。
+- **official 100 不变（+0）。** official lastBuildDate 仍为 Sun, 27 Dec 2026 00:08:06 GMT。
+- **media-kol 100→100（+2/−2 cap）：** 新增 Dilmerv 桌面滑板 VR/MR 原型 2137033393137496339、Dilmerv VR mech demo（合成自回复 2137019651309924762 与 2137020854261416009）2137018917310943317。丢掉最旧 2 条：Dilmerv 2126964514859983357 “Game dev tip for XR devs 👇”、Dilmerv 2126874706036863321 “Well, I got the studio ready to shoot a new XR video tomorrow.”。media-kol lastBuildDate 更新为 Sun, 27 Dec 2026 04:08:41 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-27 08:00 BJT official +4、media-kol +4（5f0a6b9）。
 
 ## 本轮：2026-12-27 08:00 BJT
 

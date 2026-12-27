@@ -4,8 +4,39 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Sun, 27 Dec 2026 00:08:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:08:41 GMT</lastBuildDate>
     
+    <item>
+      <title>My tabletop skateboarding VR/MR prototype now supports both hand tracking and Xbox controllers!</title>
+      <link>https://x.com/Dilmerv/status/2137033393137496339</link>
+      <guid isPermaLink="false">2137033393137496339</guid>
+      <pubDate>Sun, 27 Dec 2026 03:50:39 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[My tabletop skateboarding VR/MR prototype now supports both hand tracking and Xbox controllers!
+
+I also added a little passthrough window that follows your hands so you can see the Xbox Nano Controller through UI and 3D objects. Pretty cool to see both input methods in action, watch this video.]]></content:encoded>
+    </item>
+    <item>
+      <title>With all the buzz around GPT-6.3 Astra, I recreated Daniel Beauchamp’s VR mech demo this weekend to see if I could replicate his results.</title>
+      <link>https://x.com/Dilmerv/status/2137018917310943317</link>
+      <guid isPermaLink="false">2137018917310943317</guid>
+      <pubDate>Sun, 27 Dec 2026 02:53:08 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[With all the buzz around GPT-6.3 Astra, I recreated Daniel Beauchamp’s VR mech demo this weekend to see if I could replicate his results. I added a few tweaks, & honestly, it blew me away! 🤯
+
+I had it recreate a VR mech demo. It even built the 3D models from scratch, and everything runs in the browser!
+
+- Persistent mode
+- Rust + WebAssembly
+- WebGPU + WebXR
+- Hand Tracking 
+
+The whole thing took about 4-5 hours of going back and forth with prompts.
+
+Here’s the longer version of the demo! I asked Astra to make it look and feel as close to a AAA game as possible and show the entire mech before I climb into the cockpit! https://x.com/Dilmerv/status/2137019651309924762/video/1
+
+This also shows you the differences between models created during the first 2-3 prompts vs iteration improvement passes. https://x.com/Dilmerv/status/2137020854261416009/photo/1]]></content:encoded>
+    </item>
     <item>
       <title>Looks like the PICO Space Pro just leaked ahead of CES 2027 with the US store listing a starting price of $2,599 and a shipping window in late January.</title>
       <link>https://x.com/nathie/status/2136926425760288969</link>
@@ -1228,31 +1259,6 @@ Meta VR CLI talks to the headset, Meta XR Operator / Meta XR Simulator, and the 
 Codex, Muse, or Claude gets a lot more useful when it can use both. One drives the project. The other can install a build, launch it, and check the result.
 
 💡 Which one did you set up first?]]></content:encoded>
-    </item>
-    <item>
-      <title>Game dev tip for XR devs 👇</title>
-      <link>https://x.com/Dilmerv/status/2126964514859983357</link>
-      <guid isPermaLink="false">2126964514859983357</guid>
-      <pubDate>Sun, 29 Nov 2026 09:00:32 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Game dev tip for XR devs 👇
-
-Build the core mechanic first, alone, in a very rough scene.
-
-Grabbing, throwing, pinching, or your own unique mechanic: if it doesn't feel good with nothing around it, no amount of art or levels will save it.
-
-For my last 5 prototypes, that's been my flow. A very rough scene, all focus on the core mechanic, and everything else built after.
-
-The key is building the fun first, because that's the reason people come back to your game.]]></content:encoded>
-    </item>
-    <item>
-      <title>Well, I got the studio ready to shoot a new XR video tomorrow.</title>
-      <link>https://x.com/Dilmerv/status/2126874706036863321</link>
-      <guid isPermaLink="false">2126874706036863321</guid>
-      <pubDate>Sun, 29 Nov 2026 03:03:39 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Well, I got the studio ready to shoot a new XR video tomorrow. The camera, mic, recorder, and lighting are all good to go. Honestly, it feels strange to be recording again since it’s been more than two months. 😅
-https://x.com/Dilmerv/status/2126874706036863321/photo/1]]></content:encoded>
     </item>
 </channel>
 </rss>
