@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-28 04:03 PST（例行 20:00 BJT 2026-12-28）。
+最后在本文件手工更新：2026-12-28 08:07 PST（例行 00:00 BJT 2026-12-29）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Mon, 28 Dec 2026 12:03:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Mon, 28 Dec 2026 16:07:08 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Mon, 28 Dec 2026 00:16:56 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-29 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-28）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、getVITURE、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、RokidGlobal、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 8 条仍在 guid 均为最新版本，无作者编辑。
+- BigscreenVR most_recent 2137330208743305468 → 2137576646165352485。since watermark 后 2 条均为回复别人：2137576646165352485（2026-12-28T15:49:21.000Z）回复 @RCSRex “It is!”；2137576154093760622（2026-12-28T15:47:24.000Z）回复 @Seffyface。exclude replies+retweets 后 result_count=0。入库 0。
+- getVITURE most_recent 2136159715654582595 → 2137578862548578320。since watermark 后原创 1 条，留下：2137578862548578320（2026-12-28T15:58:09.000Z）“You, but mini.”，VITURE Liquid × @MeshyAI，把照片做成房间里的 3D 形象，链接说明为 VITURE 眼镜上的 XR 软件平台，XR 相关，留下。链接 t.co 换成 https://viture.us/Liquid ，视频 t.co 换成 https://x.com/getVITURE/status/2137578862548578320/video/1 。conversation_id 即本帖，会话内无作者自回复。edit_history 仅自身。
+- SadlyItsBradley most_recent 2137312529097310287 → 2137579489609568736。since watermark 后 2 条均为回复别人：2137579489609568736（2026-12-28T16:00:39.000Z）回复 @Samson143VR；2137536556168565074（2026-12-28T13:10:03.000Z）回复 @CMGVR。exclude replies+retweets 后 result_count=0。入库 0。
+- **official 100→100（+1/−1 cap）：** 新增 getVITURE You, but mini. 2137578862548578320。丢掉最旧 1 条：getVITURE 2132573854362914872 “The Sweetest Screen of the Season. 🍪”。official lastBuildDate 更新为 Mon, 28 Dec 2026 16:07:08 GMT。
+- **media-kol 100 不变（+0）：** 无新帖入库，无删帖，无作者编辑。media-kol lastBuildDate 仍为 Mon, 28 Dec 2026 00:16:56 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-28 20:00 BJT official +1（d0ab3d7）。
 
 ## 本轮：2026-12-28 20:00 BJT
 
