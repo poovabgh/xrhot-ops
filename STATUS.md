@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-27 16:17 PST（例行 08:00 BJT 2026-12-28）。
+最后在本文件手工更新：2026-12-27 20:10 PST（例行 12:00 BJT 2026-12-28）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Mon, 28 Dec 2026 00:16:56 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Mon, 28 Dec 2026 04:10:23 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Mon, 28 Dec 2026 00:16:56 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,16 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-28 12:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-28）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：htcvive、RokidGlobal。equal-watermark 跳过：MetaVR_Official、PICOXR、BigscreenVR、XREAL_Global、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 8 条仍在 guid 均为最新版本，无作者编辑。
+- htcvive most_recent 2135545035244347464 → 2137361101406802189。since watermark 后 1 条：2137361101406802189（2026-12-28T01:32:51.000Z）纯转发 @Knoxlabs 的 VIVE Focus Vision Wired Bundle 帖 2135783493200228770，纯转发不收。入库 0。
+- RokidGlobal most_recent 2136884750996344899 → 2137387592215863298。since watermark 后原创 1 条，留下：2137387592215863298（2026-12-28T03:18:07.000Z）“You practiced your order.”，Rokid Color 把实时翻译放进视野，AI 眼镜，留下。YouTube t.co 换成 https://youtube.com/live/Hv_G9gJb7rc?feature=share ，图片 t.co 换成 https://x.com/RokidGlobal/status/2137387592215863298/photo/1 。会话内无作者自回复。edit_history 仅自身。
+- **official 100→100（+1/−1 cap）：** 新增 RokidGlobal You practiced your order 2137387592215863298。丢掉最旧 1 条：PICOXR 2132521449558839627 “Today it’s possible to rebuild your favorite games with AI.”。official lastBuildDate 更新为 Mon, 28 Dec 2026 04:10:23 GMT。
+- **media-kol 100 不变（+0）：** 无新帖入库，无删帖，无作者编辑。media-kol lastBuildDate 仍为 Mon, 28 Dec 2026 00:16:56 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-28 08:00 BJT official +2、media-kol +2（26f9ed6）。
 
 ## 本轮：2026-12-28 08:00 BJT
 
