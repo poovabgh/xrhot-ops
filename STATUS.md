@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-27 20:10 PST（例行 12:00 BJT 2026-12-28）。
+最后在本文件手工更新：2026-12-28 04:03 PST（例行 20:00 BJT 2026-12-28）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Mon, 28 Dec 2026 04:10:23 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Mon, 28 Dec 2026 12:03:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Mon, 28 Dec 2026 00:16:56 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,16 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-28 20:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（16:00 BJT 2026-12-28）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：XREAL_Global、RokidGlobal。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 8 条仍在 guid 均为最新版本，无作者编辑。
+- XREAL_Global most_recent 2137447574378561641 → 2137475809728159920。get_users_posts 以 since_id 2137447574378561641 拉取 result_count=0，时间线与 from:XREAL_Global 搜索也未列出更新帖；按 most_recent id 直接取帖得到原创 2137475809728159920（2026-12-28T09:08:40.000Z）“Get More Out of XREAL AURA with These Power User Tips 👓”，XREAL AURA 的 DP-in 连接技巧，XR 设备相关，留下。正文与已入库的 2136397934765690891 相同，但是新的帖子 ID，按 guid 去重后作为新条目入库。replying_to 为空，conversation_id 即本帖，不是回复；正文无 t.co。会话内无作者自回复。edit_history 仅自身。
+- RokidGlobal most_recent 2137387592215863298 → 2137466923768254830。since watermark 后 1 条：2137466923768254830（2026-12-28T08:33:21.000Z）回复 @DutchMartin “Yes! 😊 Rokid Color features full-color displays for both eyes.”，回复别人的帖子不收。入库 0。
+- **official 100→100（+1/−1 cap）：** 新增 XREAL_Global Get More Out of XREAL AURA with These Power User Tips 2137475809728159920。丢掉最旧 1 条：MetaVRDevs 2132539546277736499 “How should your Meta Quest app's UI adapt to the Meta VR Glasses field of view?”。official lastBuildDate 更新为 Mon, 28 Dec 2026 12:03:42 GMT。
+- **media-kol 100 不变（+0）：** 无新帖入库，无删帖，无作者编辑。media-kol lastBuildDate 仍为 Mon, 28 Dec 2026 00:16:56 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-28 12:00 BJT official +1（c3ff6b8）。16:00 BJT 2026-12-28 一轮无内容变化，未提交，STATUS 未单独记录。
 
 ## 本轮：2026-12-28 12:00 BJT
 
