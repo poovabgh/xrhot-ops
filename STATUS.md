@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-27 08:07 PST（例行 00:00 BJT 2026-12-28）。
+最后在本文件手工更新：2026-12-27 16:17 PST（例行 08:00 BJT 2026-12-28）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Sun, 27 Dec 2026 16:07:10 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sun, 27 Dec 2026 16:07:10 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Mon, 28 Dec 2026 00:16:56 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Mon, 28 Dec 2026 00:16:56 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-28 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-28）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 8 条仍在 guid 均为最新版本，无作者编辑。
+- BigscreenVR most_recent 2136967858471248304 → 2137330208743305468。since watermark 后 6 条。原创留下 2 条：2137330208743305468（2026-12-27T23:30:06.000Z）“Steps of Time (時間の階段)”，VRChat 世界（WorldsBeyond · 009），XR 应用内容，留下；世界链接 t.co 换成 https://vrchat.com/home/world/wrld_c3cf550b-b987-45ef-8b96-cc61fa6c2fde ，4 张图换成 /photo/1–/photo/4。2137219454568431705（2026-12-27T16:10:00.000Z）“It's finally happening!”，正文未点名产品，视频为 Bigscreen Beyond 头显与配件介绍（眼部压力、面罩、VRChat 形象、替代头带等），XR 设备，留下；视频 t.co 换成 https://x.com/BigscreenVR/status/2137219454568431705/video/1 。会话内作者回复均为回复他人，不合成。其余为纯转发 2137317163459625168（RT 自己的 SteamVR Base Stations 旧帖）及回复他人，不收。两条 edit_history 均仅自身。
+- Dilmerv most_recent 2137189040030134603 → 2137292564592246797。该最新 id 是纯转发自己的旧帖 2137033393137496339，不收。since watermark 后原创 1 条：2137251290107552038（2026-12-27T18:16:30.000Z）“How many of you remember typing a “.” in Visual Studio and thinking IntelliSense was the coolest thing ever?”，主要内容是编程发展史与编程基础，仅一句顺带提到 demo 里在 VR 中碰撞，XR 只是背景，丢弃。自回复 2137251292724748331 同属该串，不单独入库。另有纯转发 2137245427103928376，以及回复 2137258817767555078、2137226250112680131，不收。入库 0。
+- SadlyItsBradley most_recent 2136998105643954337 → 2137312529097310287。该最新 id 是回复 @RindoWentNuts，不收。since watermark 后原创留下 2 条：2137253762872021024（2026-12-27T18:26:19.000Z）“I released my last few videos in high quality 3D”，面向 AR/VR 头显的高质量 3D 视频，留下；YouTube t.co 换成 https://youtu.be/NDgAMmNDLBk 。自回复 2137253764927033674 “It’s still a bit of a nightmare to view them...”按自串帖合成追加到正文末尾。会话内其余作者回复是回复他人，不合成。2137228734881022034（2026-12-27T16:46:52.000Z）“A true testament that VR is going through an organic growth stage rather than the opposite”，引用 CircuitLord 的 VR Showcase / VR mods 预告，VR 相关，留下；引用链接换成 https://x.com/CircuitLord/status/2137150218055659858 ，正文末附“引用 @CircuitLord：”及被引全文，被引图片 t.co 换成 /photo/1。其余为纯转发 RT @NxtWebXR 2137298305856033133，以及回复他人，不收。两条 edit_history 均仅自身。
+- **official 100→100（+2/−2 cap）：** 新增 BigscreenVR Steps of Time 2137330208743305468、BigscreenVR It's finally happening 2137219454568431705。丢掉最旧 2 条：RokidGlobal 2132490797232631896 “Hi Rokid 1.19.0 is here.”、BeatSaber 2132489865388347528 “Monday. Alarm goes off. Body says no. Bullet For My Valentine says: 🔊”。official lastBuildDate 更新为 Mon, 28 Dec 2026 00:16:56 GMT。
+- **media-kol 100→100（+2/−2 cap）：** 新增 SadlyItsBradley 高质量 3D 视频（合成自回复 2137253764927033674）2137253762872021024、SadlyItsBradley VR organic growth（引用 CircuitLord）2137228734881022034。丢掉最旧 2 条：Dilmerv 2127103884690604115 “Honestly, after seeing so many Meta VR Start Developer Competition submissions and videos here, I'm so inspired!”、Dilmerv 2127077682756178057 “Honestly, Unity CLI and Meta VR CLI do different jobs, and I still see XR devs mix them up.”。media-kol lastBuildDate 更新为 Mon, 28 Dec 2026 00:16:56 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-28 00:00 BJT official +1、media-kol +1 并去掉删帖（269d7dc）。
 
 ## 本轮：2026-12-28 00:00 BJT
 

@@ -4,8 +4,42 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Sun, 27 Dec 2026 16:07:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:16:56 GMT</lastBuildDate>
     
+    <item>
+      <title>I released my last few videos in high quality 3D</title>
+      <link>https://x.com/SadlyItsBradley/status/2137253762872021024</link>
+      <guid isPermaLink="false">2137253762872021024</guid>
+      <pubDate>Sun, 27 Dec 2026 18:26:19 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[I released my last few videos in high quality 3D
+
+It’s an insane amount of effort for little payoff, but I do it because I’m quite passionate to reward actual AR/VR to watch them in their HMDs..
+
+AND it shows off my projects way better than 2D videos can!
+
+https://youtu.be/NDgAMmNDLBk
+
+It’s still a bit of a nightmare to view them. The best scenario is your AR/VR platform having an official YouTube app
+
+Meta Quest, visionOS, AndroidXR, and Pico are all confirmed to work
+
+PCVR and Steam Frame require Yt-dlp workarounds.. one day I hope to resolve this friction]]></content:encoded>
+    </item>
+    <item>
+      <title>A true testament that VR is going through an organic growth stage rather than the opposite</title>
+      <link>https://x.com/SadlyItsBradley/status/2137228734881022034</link>
+      <guid isPermaLink="false">2137228734881022034</guid>
+      <pubDate>Sun, 27 Dec 2026 16:46:52 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[A true testament that VR is going through an organic growth stage rather than the opposite https://x.com/CircuitLord/status/2137150218055659858
+
+引用 @CircuitLord：Join me on January 6th for my first VR Showcase!
+
+I'll be revealing my TWO new VR mods, and major updates to some of my other projects
+
+Merry Christmas, and I'll see you guys next year! https://x.com/CircuitLord/status/2137150218055659858/photo/1]]></content:encoded>
+    </item>
     <item>
       <title>Meta VR glasses running Muse are gonna be wild.</title>
       <link>https://x.com/nathie/status/2137208763656352110</link>
@@ -1228,35 +1262,6 @@ If you've got an old prototype in a folder, this is a great time to give it anot
 
 💡 What old project would you want to bring into MR?
 https://x.com/Dilmerv/status/2127130682337964348/video/1]]></content:encoded>
-    </item>
-    <item>
-      <title>Honestly, after seeing so many Meta VR Start Developer Competition submissions and videos here, I'm so inspired!</title>
-      <link>https://x.com/Dilmerv/status/2127103884690604115</link>
-      <guid isPermaLink="false">2127103884690604115</guid>
-      <pubDate>Sun, 29 Nov 2026 18:14:20 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Honestly, after seeing so many Meta VR Start Developer Competition submissions and videos here, I'm so inspired!
-
-So many incredible ideas: hands-first games, creative tools, and experiences I wouldn't have thought of.
-
-👏To everyone who built something: you should be proud 🏆 Winners will be announced on December 11!
-https://x.com/Dilmerv/status/2127103884690604115/photo/1]]></content:encoded>
-    </item>
-    <item>
-      <title>Honestly, Unity CLI and Meta VR CLI do different jobs, and I still see XR devs mix them up.</title>
-      <link>https://x.com/Dilmerv/status/2127077682756178057</link>
-      <guid isPermaLink="false">2127077682756178057</guid>
-      <pubDate>Sun, 29 Nov 2026 16:30:13 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Honestly, Unity CLI and Meta VR CLI do different jobs, and I still see XR devs mix them up.
-
-Unity CLI talks to the editor. Play mode, builds, project commands.
-
-Meta VR CLI talks to the headset, Meta XR Operator / Meta XR Simulator, and the official agent skills.
-
-Codex, Muse, or Claude gets a lot more useful when it can use both. One drives the project. The other can install a build, launch it, and check the result.
-
-💡 Which one did you set up first?]]></content:encoded>
     </item>
 </channel>
 </rss>
