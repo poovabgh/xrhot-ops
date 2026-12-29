@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-28 08:07 PST（例行 00:00 BJT 2026-12-29）。
+最后在本文件手工更新：2026-12-28 16:07 PST（例行 08:00 BJT 2026-12-29）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Mon, 28 Dec 2026 16:07:08 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Mon, 28 Dec 2026 00:16:56 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Tue, 29 Dec 2026 00:07:04 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Tue, 29 Dec 2026 00:07:04 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,23 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-29 08:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（00:00 BJT 2026-12-29）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、PICOXR、BigscreenVR、RokidGlobal、Play_for_dream、VRChat、nathie、Dilmerv、SadlyItsBradley。equal-watermark 跳过：htcvive、XREAL_Global、getVITURE、pimaxofficial、PICOXR_Dev、MetaVRDevs、magicleap、BeatSaber、ARealityEvent。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 8 条仍在 guid 均为最新版本，无作者编辑。
+- MetaVR_Official most_recent 2135873491995898329 → 2137642530648813890。since watermark 后 1 条：2137642530648813890（2026-12-28T20:11:09.000Z）回复 @ihate_chris “You get it.”，回复别人的帖子不收。入库 0。
+- PICOXR most_recent 2136507426178252896 → 2137594638429036993。since watermark 后原创 1 条，留下：2137594638429036993（2026-12-28T17:00:51.000Z）“Sometimes, you just want more stories and a better experience.”，PICO Space Pro 私人影院与 2027-01-06 YouTube 直播，XR 设备相关，留下。视频 t.co 换成 https://x.com/PICOXR/status/2137594638429036993/video/1 。会话内无作者自回复。edit_history 仅自身。
+- BigscreenVR most_recent 2137576646165352485 → 2137692620302508313。since watermark 后原创 1 条，留下：2137692620302508313（2026-12-28T23:30:11.000Z）“Minasoko no Machi (水底の街夢の残響)”，VRChat 世界（WorldsBeyond · 010），XR 应用内容，留下。世界链接 t.co 换成 https://vrchat.com/home/world/wrld_db0a4502-b097-4979-a7e2-16119cc5895a ，4 张图换成 /photo/1–/photo/4。会话内无作者自回复。edit_history 仅自身。
+- RokidGlobal most_recent 2137466923768254830 → 2137609531211305255。since watermark 后原创 1 条，留下：2137609531211305255（2026-12-28T18:00:01.000Z）“You’re on a call at a café, listening for your name at the counter.”，Rokid Color 开放式扬声器与通话界面，并预告 1 月 5 日发布，AI 眼镜，留下。图片 t.co 换成 https://x.com/RokidGlobal/status/2137609531211305255/photo/1 。会话内无作者自回复。edit_history 仅自身。
+- Play_for_dream most_recent 2137424001656033542 → 2137609528459841724。since watermark 后原创 1 条，留下：2137609528459841724（2026-12-28T18:00:01.000Z）“✨ What could the next generation of PCVR look like?”，PLAY FOR DREAM 4 与 CES 2027，XR 设备相关，留下。长帖取 note_tweet 全文。图片 t.co 换成 https://x.com/Play_for_dream/status/2137609528459841724/photo/1 。会话内无作者自回复。edit_history 仅自身。
+- VRChat most_recent 2136748855345471972 → 2137614921193882001。since watermark 后引用帖 1 条，留下：2137614921193882001（2026-12-28T18:21:26.000Z）“The members of HOLOSTARS English are going head-to-head in VRC BOXING in VRChat!”，VRChat 内容活动，留下。YouTube t.co 换成 https://www.youtube.com/live/U9WTxplj9dE ，引用链接换成 https://x.com/HOLOSTARSen/status/2129775451631477094 ，正文末附「引用 @HOLOSTARSen：」及被引全文（被引 YouTube 换成 https://youtube.com/live/U9WTxplj9dE?feature=share ，图片换成 /photo/1）。会话内无作者自回复。edit_history 仅自身。
+- nathie most_recent 2137213387226398845 → 2137594770339901486。该最新 id 是自回复 2137594770339901486 “Check out the full game here:”。根帖原创 2137594129458647415（2026-12-28T16:58:49.000Z）“This VR game fills your entire house with lava and traps turning it into one giant virtual obstacle course.”，VR 游戏，留下；自回复合成进该条。视频 t.co 换成 https://x.com/nathie/status/2137594129458647415/video/1 ，自回复链接换成 https://www.meta.com/experiences/floor-fall-the-floor-is-lava/1651110609311305/ 。edit_history 仅自身。
+- Dilmerv most_recent 2137292564592246797 → 2137700406209994757。since watermark 后 13 条。原创留下 1 条：2137645284050325846（2026-12-28T20:22:05.000Z）“I worked on my VR/MR game A LOT through the holidays.”，VR/MR 游戏开发，留下；自回复 2137653440725840340 合成进该条。视频分别换成 https://x.com/Dilmerv/status/2137645284050325846/video/1 与 https://x.com/Dilmerv/status/2137653440725840340/video/1 。丢弃原创 2 条：2137678135542063242 “I spend a lot of time developing apps and games...”与 2137698534761844769 “Open Unity or whichever game engine you’re using for agentic development.”，主要内容是通用 agentic 开发与编程工作方式，未涉及 XR，丢弃。其余为回复别人或纯转发（含转发自己的旧帖 2137251290107552038），不收。入库 1。
+- SadlyItsBradley most_recent 2137579489609568736 → 2137638651408392331。since watermark 后 3 条：纯转发 2137638651408392331（RT @weeklyvote Dance Maniax in VR）与 2137627329321205905（RT @Alientrap play doh），不收；原创 2137634532429885711（2026-12-28T19:39:22.000Z）“robot vacuum and mop went brrrr”，扫地机器人生活内容，非 XR，丢弃。入库 0。
+- **official 100→100（+5/−5 cap）：** 新增 BigscreenVR Minasoko no Machi 2137692620302508313、VRChat HOLOSTARS English VRC BOXING 2137614921193882001、RokidGlobal café call 2137609531211305255、Play_for_dream next generation of PCVR 2137609528459841724、PICOXR private cinema / PICO Space Pro 2137594638429036993。丢掉最旧 5 条：BigscreenVR 2132911650072305969、Play_for_dream 2132898490498036185、PICOXR 2132883583195128171、XREAL_Global 2132807908647657646、XREAL_Global 2132681239148765300。official lastBuildDate 更新为 Tue, 29 Dec 2026 00:07:04 GMT。
+- **media-kol 100→100（+2/−2 cap）：** 新增 Dilmerv VR/MR game holidays 2137645284050325846、nathie VR game lava obstacle course 2137594129458647415。丢掉最旧 2 条：nathie 2127159474695917691、Dilmerv 2127130682337964348。media-kol lastBuildDate 更新为 Tue, 29 Dec 2026 00:07:04 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-29 00:00 BJT official +1（8efcfea）。
 
 ## 本轮：2026-12-29 00:00 BJT
 

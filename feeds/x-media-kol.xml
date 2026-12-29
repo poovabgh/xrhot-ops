@@ -4,8 +4,28 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Mon, 28 Dec 2026 00:16:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:07:04 GMT</lastBuildDate>
     
+    <item>
+      <title>I worked on my VR/MR game A LOT through the holidays.</title>
+      <link>https://x.com/Dilmerv/status/2137645284050325846</link>
+      <guid isPermaLink="false">2137645284050325846</guid>
+      <pubDate>Mon, 28 Dec 2026 20:22:05 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[I worked on my VR/MR game A LOT through the holidays. I know I can make the game super realistic with the tools we have today, but I love simplicity, and right now I am very focused on making the game super fun. This video shows you all the tricks available in the game. https://x.com/Dilmerv/status/2137645284050325846/video/1
+
+Here is also an example of the falling animation, the first prompt did something basic and then iterating / applying taste improved it dramatically. https://x.com/Dilmerv/status/2137653440725840340/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>This VR game fills your entire house with lava and traps turning it into one giant virtual obstacle course.</title>
+      <link>https://x.com/nathie/status/2137594129458647415</link>
+      <guid isPermaLink="false">2137594129458647415</guid>
+      <pubDate>Mon, 28 Dec 2026 16:58:49 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[This VR game fills your entire house with lava and traps turning it into one giant virtual obstacle course. https://x.com/nathie/status/2137594129458647415/video/1
+
+Check out the full game here: https://www.meta.com/experiences/floor-fall-the-floor-is-lava/1651110609311305/]]></content:encoded>
+    </item>
     <item>
       <title>I released my last few videos in high quality 3D</title>
       <link>https://x.com/SadlyItsBradley/status/2137253762872021024</link>
@@ -1234,34 +1254,6 @@ Before your first prompt, run these two:
 Now it knows your engine and your headset from the very first prompt.
 
 Which agent are you pairing them with? 👇]]></content:encoded>
-    </item>
-    <item>
-      <title>This VR game lets you go fishing on your table</title>
-      <link>https://x.com/nathie/status/2127159474695917691</link>
-      <guid isPermaLink="false">2127159474695917691</guid>
-      <pubDate>Sun, 29 Nov 2026 21:55:14 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[This VR game lets you go fishing on your table
-https://x.com/nathie/status/2127159474695917691/video/1
-
-Learn more here: https://www.linkedin.com/posts/robin-pultera_jewelrydesignerdesk-gamedesignerdesk-ugcPost-7531397895095279618-Z5-9/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABAjfqABWNmYe9_DTlmkArg_8t7O0DtIme4]]></content:encoded>
-    </item>
-    <item>
-      <title>Honestly, the most fun I've had with Muse Code wasn't a brand new idea.</title>
-      <link>https://x.com/Dilmerv/status/2127130682337964348</link>
-      <guid isPermaLink="false">2127130682337964348</guid>
-      <pubDate>Sun, 29 Nov 2026 20:00:49 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Honestly, the most fun I've had with Muse Code wasn't a brand new idea.
-
-It was bringing a game I built years ago back as a mixed reality tabletop.
-
-The tools I used were Muse Code, Unity CLI, Meta VR CLI, and the Meta SDKs. The part that mattered most was still my taste: what should stay, what should feel like a tabletop, and when it was good enough to test on a headset.
-
-If you've got an old prototype in a folder, this is a great time to give it another life.
-
-💡 What old project would you want to bring into MR?
-https://x.com/Dilmerv/status/2127130682337964348/video/1]]></content:encoded>
     </item>
 </channel>
 </rss>
