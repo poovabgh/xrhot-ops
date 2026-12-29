@@ -4,8 +4,26 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Tue, 29 Dec 2026 00:07:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:07:46 GMT</lastBuildDate>
     
+    <item>
+      <title>I’m adding VR ↔ MR transitions to Hand Skate, along with a new skate park builder that lets you design your own park around the layout of your room!</title>
+      <link>https://x.com/Dilmerv/status/2137752907764379821</link>
+      <guid isPermaLink="false">2137752907764379821</guid>
+      <pubDate>Tue, 29 Dec 2026 03:29:45 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[I’m adding VR ↔ MR transitions to Hand Skate, along with a new skate park builder that lets you design your own park around the layout of your room! 🛹 I’ll show you guys more soon! https://x.com/Dilmerv/status/2137752907764379821/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>Wake up babe, direct emission RGB Micro-OLED commercial viability gloating just dropped</title>
+      <link>https://x.com/SadlyItsBradley/status/2137720802472800375</link>
+      <guid isPermaLink="false">2137720802472800375</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:10 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[Wake up babe, direct emission RGB Micro-OLED commercial viability gloating just dropped
+
+https://global.samsungdisplay.com/31510 https://x.com/SadlyItsBradley/status/2137720802472800375/photo/1 https://x.com/SadlyItsBradley/status/2137720802472800375/photo/2]]></content:encoded>
+    </item>
     <item>
       <title>I worked on my VR/MR game A LOT through the holidays.</title>
       <link>https://x.com/Dilmerv/status/2137645284050325846</link>
@@ -1225,35 +1243,6 @@ I'm excited to see how these experiences work on a lightweight device, and perso
 https://x.com/Dilmerv/status/2127245801235869939/photo/1
 
 📌 Curious to learn more about the projects? The project gallery is now open. https://start-developer-competition-26.devpost.com/project-gallery]]></content:encoded>
-    </item>
-    <item>
-      <title>Honestly, the best thing you can do this week is ship something small.</title>
-      <link>https://x.com/Dilmerv/status/2127224879527153665</link>
-      <guid isPermaLink="false">2127224879527153665</guid>
-      <pubDate>Mon, 30 Nov 2026 02:15:07 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Honestly, the best thing you can do this week is ship something small.
-
-Not the dream project. Just one scene, one interaction, one short video.
-
-Small builds turn into big ones, and every one teaches you something that you can’t learn by just planning! 😉]]></content:encoded>
-    </item>
-    <item>
-      <title>Hey guys, quick XR agent setup tip 💡</title>
-      <link>https://x.com/Dilmerv/status/2127175806531039653</link>
-      <guid isPermaLink="false">2127175806531039653</guid>
-      <pubDate>Sun, 29 Nov 2026 23:00:07 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[Hey guys, quick XR agent setup tip 💡
-
-Before your first prompt, run these two:
-
->  unity setup claude (or codex) gives your agent Unity's official plugin
->  metavr init gives it the Meta VR skills
-
-Now it knows your engine and your headset from the very first prompt.
-
-Which agent are you pairing them with? 👇]]></content:encoded>
     </item>
 </channel>
 </rss>

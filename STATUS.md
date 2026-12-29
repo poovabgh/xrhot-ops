@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-28 16:07 PST（例行 08:00 BJT 2026-12-29）。
+最后在本文件手工更新：2026-12-28 20:07 PST（例行 12:00 BJT 2026-12-29）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Tue, 29 Dec 2026 00:07:04 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Tue, 29 Dec 2026 00:07:04 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Tue, 29 Dec 2026 04:07:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,15 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-29 12:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（08:00 BJT 2026-12-29）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：Play_for_dream、Dilmerv、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 7 条仍在 guid 均为最新版本，无作者编辑。
+- Play_for_dream most_recent 2137609528459841724 → 2137740587420078169。since watermark 后 1 条：2137740587420078169（2026-12-29T02:40:47.000Z）回复 @Vgin_Lamb “We're bringing a different approach to the next generation of PCVR”，回复别人的帖子不收。入库 0。
+- Dilmerv most_recent 2137700406209994757 → 2137755391345959085。since watermark 后 3 条：2137755391345959085（2026-12-29T03:39:37.000Z）回复 @karanganesan，不收；2137703095085961651（2026-12-29T00:11:49.000Z）回复别人关于 one-shot games / 开发标准，不收；原创 1 条留下：2137752907764379821（2026-12-29T03:29:45.000Z）“I’m adding VR ↔ MR transitions to Hand Skate, along with a new skate park builder that lets you design your own park around the layout of your room!”，VR/MR 游戏内容，留下。视频 t.co 换成 https://x.com/Dilmerv/status/2137752907764379821/video/1 。会话内无作者自回复。edit_history 仅自身。
+- SadlyItsBradley most_recent 2137638651408392331 → 2137747119762989344。since watermark 后 6 条，其中回复 4 条、纯转发 1 条（RT @kanetaaaaa SUMMER RECALL），均不收。原创 1 条留下：2137720802472800375（2026-12-29T01:22:10.000Z）“Wake up babe, direct emission RGB Micro-OLED commercial viability gloating just dropped”，链接为 Samsung Display 与 Everysight 合作开发 AR 眼镜 OLEDoS 显示方案，XR 显示技术，留下。文章 t.co 换成 https://global.samsungdisplay.com/31510 ，2 张图换成 /photo/1、/photo/2。会话内作者回复均为回复别人，不是自串，未合成。edit_history 仅自身。
+- **official 100→100（+0）：** 无新入库。official lastBuildDate 保持 Tue, 29 Dec 2026 00:07:04 GMT。
+- **media-kol 100→100（+2/−2 cap）：** 新增 Dilmerv Hand Skate VR ↔ MR transitions 2137752907764379821、SadlyItsBradley direct emission RGB Micro-OLED 2137720802472800375。丢掉最旧 2 条：Dilmerv 2127224879527153665 “Honestly, the best thing you can do this week is ship something small.”、Dilmerv 2127175806531039653 “Hey guys, quick XR agent setup tip 💡”。media-kol lastBuildDate 更新为 Tue, 29 Dec 2026 04:07:46 GMT。
 
 ## 本轮：2026-12-29 08:00 BJT
 
