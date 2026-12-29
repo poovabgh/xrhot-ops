@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-29 00:11 PST（例行 16:00 BJT 2026-12-29）。
+最后在本文件手工更新：2026-12-29 08:10 PST（例行 00:00 BJT 2026-12-30）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Tue, 29 Dec 2026 00:07:04 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Tue, 29 Dec 2026 16:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Tue, 29 Dec 2026 08:11:02 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,19 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-30 00:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（20:00 BJT 2026-12-29）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：PICOXR、RokidGlobal、getVITURE、BeatSaber、SadlyItsBradley。equal-watermark 跳过：MetaVR_Official、htcvive、BigscreenVR、XREAL_Global、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、ARealityEvent、nathie、Dilmerv。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 7 条仍在 guid 均为最新版本，无作者编辑。
+- PICOXR most_recent 2137594638429036993 → 2137943381707837929。since feed max 后原创 1 条留下：2137943381707837929（2026-12-29T16:06:37.000Z）“Heading to CES? Register for a chance to try PICO Space Pro hands-on and join our other events.”，引用自己的 PICO Space Pro CES 预告 2135057924527411645，XR 设备/展会，留下。报名 t.co 换成 https://bit.ly/4k78DHa；引用链接 t.co 换成 https://x.com/PICOXR/status/2135057924527411645，正文末附引用 @PICOXR 原文。会话内无作者自回复。edit_history 仅自身。
+- RokidGlobal most_recent 2137609531211305255 → 2137936867849085072。since feed max 后原创 1 条留下：2137936867849085072（2026-12-29T15:40:44.000Z）“7 days to go. Follow the glint to the camera at the corner of the Rokid Color frame. 📷”，Rokid Color 全彩 AI 眼镜发布倒计时，AI 眼镜，留下。直播 t.co 换成 https://youtube.com/live/Hv_G9gJb7rc?feature=share；视频 t.co 换成 https://x.com/RokidGlobal/status/2137936867849085072/video/1。会话内无作者自回复。edit_history 仅自身。
+- getVITURE most_recent 2137578862548578320 → 2137935381148393957。since feed max 后 3 条。原创留下 1 条：2137915614429934062（2026-12-29T14:16:17.000Z）“GTA 6. 174 inches. Zero TVs. And we're just getting started. 😎”，引用 @BenGeskin 用 VITURE Beast XR 眼镜玩 GTA 6，XR 眼镜，留下。引用 t.co 换成 https://x.com/BenGeskin/status/2137732914519658929，正文末附引用原文，视频换成 /video/1。自回复 2137935381148393957（2026-12-29T15:34:50.000Z）“One update to the CES line: it launches online on January 5, 9 AM ET.”，回复仍在 feed 中的自己的根帖 2134030441434796168，按自串帖合成规则追加到该条正文末尾；标题、guid、pubDate、link 不变；报名 t.co 换成 https://viture.com/BigLeap。自回复 2137932975232721247（2026-12-29T15:25:16.000Z）回复自己的 2131433373210120352，该根帖已在 2026-12-25 00:00 BJT 因 100 条上限移出 official，不作为新条目入库，也不恢复已移出条目。会话内无其他作者自回复。edit_history 仅自身。
+- BeatSaber most_recent 2136905141936623653 → 2137895666139447652。since feed max 后原创 1 条留下：2137895666139447652（2026-12-29T12:57:01.000Z）“Not sure where to start? Here’s every way to play! #BeatSaberBasics”，Beat Saber 玩法介绍，VR 游戏内容，留下。长帖取 note_tweet 全文，图片 t.co 换成 https://x.com/BeatSaber/status/2137895666139447652/photo/1。会话内无作者自回复。edit_history 仅自身。
+- SadlyItsBradley most_recent 2137747119762989344 → 2137924950061359236。exclude replies,retweets 后 result_count=0。since watermark 后 3 条均为纯转发：RT @roxya_83 2137924950061359236、RT @NyabsiVR 2137902289872695686、RT @dtupper 2137902217935880592，不收。入库 0。
+- **official 100→100（+4/−4 cap）：** 新增 PICOXR CES / PICO Space Pro 2137943381707837929、RokidGlobal Rokid Color 倒计时 2137936867849085072、getVITURE GTA 6 / 174 inches 2137915614429934062、BeatSaber every way to play 2137895666139447652；另 getVITURE 2134030441434796168 thread-append 自回复 2137935381148393957（不占条数）。丢掉最旧 4 条：getVITURE 2132928873713062190 ““I tested a lot of smart glasses in 2026, and (The Beast) were some of my absolute favorites.””、MetaVR_Official 2132927929310974024 “No matter your interests, Meta Quest has a way to help you get more into what you’re into.”、VRChat 2132917210821656870 “The Makeship VRCat Second Edition plushie has extended the campaign deadline to Dec 25!”、MetaVRDevs 2132915523428270423 “A rubberband sparked a galaxy. 🌌”。official lastBuildDate 更新为 Tue, 29 Dec 2026 16:10:00 GMT。
+- **media-kol 100→100（+0）：** 无新入库。media-kol lastBuildDate 保持 Tue, 29 Dec 2026 08:11:02 GMT。
+- 除上述 thread-append 外，已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-29 16:00 BJT media-kol +2（44c7615）。
 
 ## 本轮：2026-12-29 16:00 BJT
 
