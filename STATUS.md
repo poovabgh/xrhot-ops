@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-28 20:07 PST（例行 12:00 BJT 2026-12-29）。
+最后在本文件手工更新：2026-12-29 00:11 PST（例行 16:00 BJT 2026-12-29）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Tue, 29 Dec 2026 00:07:04 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Tue, 29 Dec 2026 04:07:46 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Tue, 29 Dec 2026 08:11:02 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,13 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-29 16:00 BJT
+
+- 预检 18 账号。对比基准是上一轮（12:00 BJT 2026-12-29）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：Dilmerv。equal-watermark 跳过：MetaVR_Official、PICOXR、htcvive、BigscreenVR、XREAL_Global、RokidGlobal、getVITURE、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent、nathie、SadlyItsBradley。无 most_recent 低于 watermark。另对两路 feed 全部 200 个 guid 做了存在性核对：200/200 仍在，无删帖。多版本 edit_history 的 7 条仍在 guid 均为最新版本，无作者编辑。
+- Dilmerv most_recent 2137755391345959085 → 2137815025247302133。since watermark 后 4 条：2137815025247302133（2026-12-29T07:36:35.000Z）回复 @IndieGameDAV，不收；2137777437887107582（2026-12-29T05:07:13.000Z）回复 @Scobleizer，不收。原创留下 2 条：2137790490858946687（2026-12-29T05:59:05.000Z）“Here is the VR version showing the Xbox Nano Controller passthrough mask and tracking with hands.”，VR 版 Xbox Nano Controller 透视遮罩与手部追踪，XR 设备/交互，留下；视频 t.co 换成 https://x.com/Dilmerv/status/2137790490858946687/video/1 。2137777319372808673（2026-12-29T05:06:45.000Z）“Tonight I tweaked the Xbox controller mappings in Hand Skate, improved how tricks feel, and fixed a bunch of bugs.”，Hand Skate VR 游戏更新，XR 应用内容，留下；长帖取 note_tweet 全文，视频 t.co 换成 https://x.com/Dilmerv/status/2137777319372808673/video/1 。两条会话内作者回复均为回复别人，不是自串，未合成。edit_history 均仅自身。
+- **official 100→100（+0）：** 无新入库。official lastBuildDate 保持 Tue, 29 Dec 2026 00:07:04 GMT。
+- **media-kol 100→100（+2/−2 cap）：** 新增 Dilmerv Xbox Nano Controller VR passthrough 2137790490858946687、Dilmerv Hand Skate Xbox controller mappings 2137777319372808673。丢掉最旧 2 条：Dilmerv 2127281565927391514 “Hey guys, you can set Meta XR Operator / Meta XR Simulator as the OpenXR runtime from the terminal (Meta VR CLI 1.7+):”、Dilmerv 2127245801235869939 “Honestly, I've been browsing through the Meta VR Start project gallery today, and the projects are 🤯”。media-kol lastBuildDate 更新为 Tue, 29 Dec 2026 08:11:02 GMT。
 
 ## 本轮：2026-12-29 12:00 BJT
 
