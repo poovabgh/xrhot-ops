@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-29 16:20 PST（例行 08:00 BJT 2026-12-30）。
+最后在本文件手工更新：2026-12-29 20:16 PST（例行 12:00 BJT 2026-12-30）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 30 Dec 2026 00:20:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Wed, 30 Dec 2026 04:15:51 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Wed, 30 Dec 2026 00:20:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,18 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-30 12:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 搜索。对比基准是上一轮（08:00 BJT 2026-12-30）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：BigscreenVR、XREAL_Global、Play_for_dream、BeatSaber。equal-watermark 或未见更新活动：MetaVR_Official、PICOXR、htcvive、RokidGlobal、getVITURE、pimaxofficial、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、ARealityEvent、nathie、Dilmerv、SadlyItsBradley。PICOXR_Dev、htcvive、ARealityEvent 的 watermark 仍是转发自身 id，Latest 显示被转发原帖的较早 id，打开 watermark 仍在，无新活动。两路 feed 全部 200 个 guid 仍在，无删帖。已用当前公开嵌入正文核对仍保留条目，无作者编辑。
+- BigscreenVR most_recent 2138054993299288097 → 2138057346974708101。该新帖是纯转发 @ChappellTardis “Watched Project Hail Mary with oomf in @BigscreenVR”，纯转发不收。入库 0。
+- XREAL_Global most_recent 2137475809728159920 → 2137707710489710958。该新帖是纯转发 @impress_watch 的 XREAL AURA 评测，纯转发不收。入库 0。
+- Play_for_dream most_recent 2137740587420078169 → 2138103950842994764。since watermark 后 2 条均为回复别人：2138103950842994764（2026-12-30T02:44 UTC）回复 @RN_himazin；2138103832521654728（2026-12-30T02:44 UTC）回复 @Timingplanet_。回复别人的帖子不收。入库 0。
+- BeatSaber most_recent 2137895666139447652 → 2138066542138925433。原创留下 1 条：2138066542138925433（2026-12-30T00:16:01.000Z）“🎊🎊 MUSIC OF 2026 🎊🎊”，Beat Saber 2026 年曲库新增回顾，VR 游戏内容，留下。图片补为 https://x.com/BeatSaber/status/2138066542138925433/photo/1 。会话内无作者自回复。
+- **official 100→100（+1/−1 cap）：** 新增 BeatSaber MUSIC OF 2026 2138066542138925433。丢掉最旧 1 条：pimaxofficial 2133151935108988960 “See what's next in PC VR.”。official lastBuildDate 更新为 Wed, 30 Dec 2026 04:15:51 GMT。
+- **media-kol 100→100（+0）：** 无新入库。media-kol lastBuildDate 保持 Wed, 30 Dec 2026 00:20:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-30 08:00 BJT official +5、media-kol +1（0fd930a）。
 
 ## 本轮：2026-12-30 08:00 BJT
 
