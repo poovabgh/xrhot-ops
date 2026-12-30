@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-29 08:10 PST（例行 00:00 BJT 2026-12-30）。
+最后在本文件手工更新：2026-12-29 16:20 PST（例行 08:00 BJT 2026-12-30）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Tue, 29 Dec 2026 16:10:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Tue, 29 Dec 2026 08:11:02 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Wed, 30 Dec 2026 00:20:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Wed, 30 Dec 2026 00:20:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,21 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-30 08:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 搜索。对比基准是上一轮（00:00 BJT 2026-12-30）的 most_recent watermark。最新 id 高于该 watermark 且本轮已拉取：MetaVR_Official、BigscreenVR、RokidGlobal、getVITURE、nathie、Dilmerv、SadlyItsBradley。equal-watermark 或未见更新活动：PICOXR、htcvive、XREAL_Global、pimaxofficial、Play_for_dream、PICOXR_Dev、MetaVRDevs、magicleap、VRChat、BeatSaber、ARealityEvent。两路 feed 全部 200 个 guid 仍在，无删帖。已核对条目正文与当前页面一致，无作者编辑。
+- MetaVR_Official most_recent 2137642530648813890 → 2137957685844738144。原创留下 1 条：2137957685844738144（2026-12-29T17:03:28.000Z）“Bad Omens, Avenged Sevenfold, Pierce the Veil, and more! Rock Mixtape 2: Heavy Hitters just landed on @BeatSaber 🤘”，Beat Saber 曲包，XR 应用内容，留下。视频补为 https://x.com/MetaVR_Official/status/2137957685844738144/video/1 。会话内无作者自回复。
+- BigscreenVR most_recent 2137692620302508313 → 2138054993299288097。原创留下 1 条：2138054993299288097（2026-12-29T23:30:08.000Z）“Olympia Nights”，VRChat 世界（WorldsBeyond · 011），XR 应用内容，留下。世界链接换成 https://vrchat.com/home/world/wrld_a4ef4165-681c-4f3b-a293-839aebcbc434 ；4 张图片补为 photo/1 至 photo/4。会话内无作者自回复。
+- RokidGlobal most_recent 2137936867849085072 → 2138032319336153125。原创留下 2 条：2137971913980870890（2026-12-29T18:00:00.000Z）“If you had five minutes with Rokid Color at CES, what would you test first?”，Rokid Color 与 CES，AI 眼镜/展会，留下；2138032319336153125（2026-12-29T22:00:02.000Z）“Blue by the sea. Green leaves beneath a sky full of bubbles. A field of gold.”，征集 Rokid 眼镜拍摄照片，AI 眼镜，留下。两条各有 1 张图片，分别补为 photo/1。会话内无作者自回复。
+- getVITURE most_recent 2137935381148393957 → 2137986524876791848。原创留下 1 条：2137986522540581180（2026-12-29T18:58:03.000Z）“That's not a 6.”，VITURE “The next big leap” 于 January 5 发布预告，并链到 https://viture.com/BigLeap ，XR 眼镜，留下。视频补为 /video/1。自回复 2137986524876791848（2026-12-29T18:58:04.000Z）“What do you think is coming? Wild theories welcome.”，按自串帖合成规则追加到该条正文末尾。另有回复别人的 2137984527939367102 “One more week!”，不收。
+- nathie most_recent 2137594770339901486 → 2137980946225717280。原创留下 1 条：2137980946225717280（2026-12-29T18:35:54.000Z）“Excited to be heading to CES 2027. If you're working on the next generation of immersive technology or wearables, let’s connect!”，CES 沉浸式技术，拿不准留下。图片补为 photo/1。会话内无作者自回复。
+- Dilmerv most_recent 2137827228322770992 → 2138037174792802798。该新帖是回复 @dragonsdicegame “Not yet, I may share a link soon here or in Discord.”，回复别人的帖子不收。入库 0。
+- SadlyItsBradley most_recent 2137924950061359236 → 2138024842482036888。该新帖是回复 @anshelsag “Yeah, I did find that weird lmao”，回复别人的帖子不收。入库 0。
+- **official 100→100（+5/−5 cap）：** 新增 BigscreenVR Olympia Nights 2138054993299288097、RokidGlobal 2026 色彩照片征集 2138032319336153125、getVITURE That's not a 6 2137986522540581180（含自回复 2137986524876791848）、RokidGlobal Rokid Color CES 2137971913980870890、MetaVR_Official Rock Mixtape 2 2137957685844738144。丢掉最旧 5 条：XREAL_Global 2133149549179064645 “We hear you 👀”、BeatSaber 2132993113903800349 “New to Beat Saber? 🤘”、VRChat 2132992002656481411 “VRChat’s New Year’s Eve performance includes bbno$ and… Ironmouse?!”、MetaVR_Official 2132974165674385602 “Holiday plans: finally getting everyone online at the same time 🎮”、BeatSaber 2132942667470266709 “🎬 Our new Dev Bloq is live!”。official lastBuildDate 更新为 Wed, 30 Dec 2026 00:20:00 GMT。
+- **media-kol 100→100（+1/−1 cap）：** 新增 nathie CES 2027 2137980946225717280。丢掉最旧 1 条：SadlyItsBradley 2127307693186482534 “Bringing home a little keepsake from Prague”。media-kol lastBuildDate 更新为 Wed, 30 Dec 2026 00:20:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-30 00:00 BJT official +4（7e33f1c）。
 
 ## 本轮：2026-12-30 00:00 BJT
 
