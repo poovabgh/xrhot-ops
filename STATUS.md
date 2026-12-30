@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-29 20:16 PST（例行 12:00 BJT 2026-12-30）。
+最后在本文件手工更新：2026-12-30 04:08 PST（例行 20:00 BJT 2026-12-30）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 30 Dec 2026 04:15:51 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Wed, 30 Dec 2026 12:07:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Wed, 30 Dec 2026 00:20:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,16 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-30 20:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一轮（16:00 BJT 2026-12-30）的 most_recent watermark。上一轮全局最新仍是 Play_for_dream 回复 2138103950842994764。本轮 Latest 顶部出现 2 条更新的帖：pimaxofficial 原创 2138226950170628279，以及 RokidGlobal 回复 2138212708377882675。其余账号的最新可见帖不高于 16:00 watermark。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 16:00 快照相比，oEmbed 正文无变化，无作者编辑。
+- pimaxofficial most_recent 2137216640718950734 → 2138226950170628279。原创留下 1 条：2138226950170628279（2026-12-30T10:53:25.000Z）“Meet the creators at CES 2027.”，Pimax CES 2027 创作者见面活动，XR 展会内容，留下。链接展开为 https://www.pimax.com/explore/blogs/meet-the-creators-vr-meet-greets-at-ces-2027 。4 张图片补为 photo/1 至 photo/4。会话内无作者自回复。该账号在此之前没有其他更新帖。
+- RokidGlobal most_recent 2138032319336153125 → 2138212708377882675。该新帖是回复 @RKSAXENA2026 的客服说明，回复别人的帖子不收。入库 0。
+- **official 100→100（+1/−1 cap）：** 新增 pimaxofficial Meet the creators at CES 2027 2138226950170628279。丢掉最旧 1 条：magicleap 2133170283460628782 “Our custom-built simulation tools help engineers explore more waveguide design possibilities, identify promising candidates faster, and make better use of development time.”。official lastBuildDate 更新为 Wed, 30 Dec 2026 12:07:42 GMT。
+- **media-kol 100→100（+0）：** 无新入库。media-kol lastBuildDate 保持 Wed, 30 Dec 2026 00:20:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-30 12:00 BJT official +1（29d6fbe）。16:00 BJT 无内容变化，未提交。
 
 ## 本轮：2026-12-30 12:00 BJT
 
