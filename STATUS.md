@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-30 04:08 PST（例行 20:00 BJT 2026-12-30）。
+最后在本文件手工更新：2026-12-30 08:14 PST（例行 00:00 BJT 2026-12-31）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 30 Dec 2026 12:07:42 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Wed, 30 Dec 2026 16:13:44 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Wed, 30 Dec 2026 00:20:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,17 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-31 00:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一轮（20:00 BJT 2026-12-30）的 most_recent watermark。上一轮全局最新是 pimaxofficial 原创 2138226950170628279。本轮 Latest 顶部出现 6 条更新的帖：getVITURE 自回复 2138303599205880171、getVITURE 原创 2138303598476104029、VRChat 原创 2138302223448744317、RokidGlobal 原创 2138289022762143794、getVITURE 回复 2138279161479467412、getVITURE 回复 2138279067732386129。其余账号的最新可见帖不高于 20:00 watermark。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 20:00 快照及当前 feed 正文相比，无作者编辑。
+- getVITURE most_recent 2137986524876791848 → 2138303599205880171。原创留下 1 条：2138303598476104029（2026-12-30T15:58:00.000Z）“Lights on. ⚡”，VITURE Luma Cyber Ultra × Cyberpunk: Edgerunners 2 Collector's Edition 开始发货，XR 眼镜，留下。链接展开为 http://cyberpunk.viture.com 。视频补为 /video/1。自回复 2138303599205880171（2026-12-30T15:58:00.000Z）“What's on its way: translucent blue frames, a blue collector's case with a red interior, a character-art lens cloth and a sticker pack.”，按自串帖合成规则追加到该条正文末尾，图片补为该自回复的 photo/1。另有回复别人的 2138279161479467412 “Yes you will! 😎” 与 2138279067732386129 “Stay tuned next week!”，回复别人的帖子不收。
+- VRChat most_recent 2137614921193882001 → 2138302223448744317。原创留下 1 条：2138302223448744317（2026-12-30T15:52:32.000Z）“New Year's Eve Content is now live in VRChat! It's starting to look a little 2003...”，VRChat 新年内容，XR 应用内容，留下。视频补为 /video/1。会话内无作者自回复。
+- RokidGlobal most_recent 2138212708377882675 → 2138289022762143794。原创留下 1 条：2138289022762143794（2026-12-30T15:00:05.000Z）“Your playlist and the city, together. Listen with open ears and see what’s playing on Rokid Color.”，Rokid Color 直播预告，AI 眼镜，留下。链接展开为 https://youtube.com/live/Hv_G9gJb7rc?feature=share 。图片补为 photo/1。会话内无作者自回复。
+- **official 100→100（+3/−3 cap）：** 新增 getVITURE Lights on. 2138303598476104029（含自回复 2138303599205880171）、VRChat New Year's Eve Content 2138302223448744317、RokidGlobal Your playlist and the city 2138289022762143794。丢掉最旧 3 条：VRChat 2133266781187846266 “Have you visited Virtual Market (Vket) yet? ❄️”、MetaVR_Official 2133266439650062498 “Watch your favorites with select movies now in 3D on Peacock through Meta Quest.”、RokidGlobal 2133200480297800154 “Rokid is officially in the Middle East! 🇦🇪”。official lastBuildDate 更新为 Wed, 30 Dec 2026 16:13:44 GMT。
+- **media-kol 100→100（+0）：** 无新入库。media-kol lastBuildDate 保持 Wed, 30 Dec 2026 00:20:00 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-30 20:00 BJT official +1（978e8b4）。
 
 ## 本轮：2026-12-30 20:00 BJT
 
