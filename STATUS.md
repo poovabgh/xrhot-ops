@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-30 08:14 PST（例行 00:00 BJT 2026-12-31）。
+最后在本文件手工更新：2026-12-30 16:15 PST（例行 08:00 BJT 2026-12-31）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Wed, 30 Dec 2026 16:13:44 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Wed, 30 Dec 2026 00:20:00 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Thu, 31 Dec 2026 00:15:22 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Thu, 31 Dec 2026 00:15:22 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,22 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-31 08:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一轮（00:00 BJT 2026-12-31）的 most_recent watermark。上一轮全局最新是 getVITURE 自回复 2138303599205880171。本轮 Latest 顶部出现 34 条更新的帖，从 BigscreenVR 原创 2138417401964449957 到 nathie 回复 2138315756206989776。其余账号的最新可见帖不高于 00:00 watermark。未出现在这 40 条里的账号：MetaVRDevs、PICOXR_Dev、htcvive、XREAL_Global、pimaxofficial、Play_for_dream、magicleap、BeatSaber、ARealityEvent。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 00:00 快照相比，重叠条目的 oEmbed 正文无作者编辑。
+- BigscreenVR 原创留下 1 条：2138417401964449957（2026-12-30T23:30:13.000Z）“Gion Street (祇園通り)”，VRChat 世界 WorldsBeyond · 012，XR 应用内容，留下。4 张图补为 photo/1–4。会话内无作者自回复。
+- Dilmerv 原创留下 1 条：2138365628021170267（2026-12-30T20:04:29.000Z）“I haven’t had the guts to share this because I thought I’d have figured it out by now.”，附 X Article，文章讨论 VR/MR 原型与开发教学，留下。文章链接展开为 https://x.com/i/article/2138357902582964224 。自回复 2138366681504436342 按自串帖合成追加到正文末尾。另有回复别人的 2138391579249566000、2138385116808523929，不收。
+- VRChat 留下 2 条：引用帖 2138364511547457622（2026-12-30T20:00:03.000Z）“pull up to the @bbnomula concert on VRChat feat. @ironmouse”，VRChat 新年演唱会，留下，被引 @bbnomula 2138343557102727243 “pull up @ironmouse” 附在正文后；原创 2138348065371152752（2026-12-30T18:54:42.000Z）“The VRChat Entertainment Network schedule is here!”，留下。链接分别展开为 https://vrch.at/nye27-x 与 https://www.discovervr.chat/nye-guide 。另有回复别人的 2138361942788227109，不收。
+- getVITURE 原创留下 1 条：2138348912570441809（2026-12-30T18:58:04.000Z）“Hardware is only half of the story. ⚡”，SpaceWalker / Liquid，XR 软件，留下。链接为 https://viture.com/BigLeap 。视频补为 /video/1。另有回复别人的 2138354384589488130、2138351372353593682、2138334185148350906，不收。
+- PICOXR 原创留下 1 条：2138346298386386996（2026-12-30T18:47:40.000Z）“What makes you put your headset back on, time and time again?”，CES XR 面板，留下。自回复 2138346424647725558 按自串帖合成追加到正文末尾。
+- nathie 原创留下 1 条：2138338240361095321（2026-12-30T18:15:39.000Z）“This VR experience sets your entire house on fire and challenges you to escape before it's too late.”，VR 体验，留下。视频补为 /video/1。自回复 2138341321647820811 “You can wishlist the app here:” 合成追加，链接展开为 Meta Quest 商店页。另有回复别人的帖，不收。
+- SadlyItsBradley 原创留下 1 条：2138325237498528130（2026-12-30T17:23:59.000Z）“Everyone is seeing/playing a ton of Flat to VR mods”，Flat to AR，留下。视频补为 /video/1。其余更新帖是回复别人，不收。
+- MetaVR_Official 原创留下 1 条：2138319155363225701（2026-12-30T16:59:49.000Z）“College Football Playoff Quarterfinals kick off the New Year 🏈 …”，Meta Quest TV app 沉浸式 180°，XR 应用内容，留下。链接为 https://go.meta.me/3XWpSU9 。图片补为 photo/1。
+- **official 100→100（+6/−6 cap）：** 新增 BigscreenVR Gion Street 2138417401964449957、VRChat bbnomula concert 2138364511547457622、getVITURE Hardware is only half of the story 2138348912570441809、VRChat Entertainment Network schedule 2138348065371152752、PICOXR headset back on 2138346298386386996（含自回复 2138346424647725558）、MetaVR_Official College Football Playoff 2138319155363225701。丢掉最旧 6 条：RokidGlobal 2133577963526652027 “Quick glance.”、BeatSaber 2133565430535000229 “Even the phones in the crowd are moshing.”、BigscreenVR 2133390246889029916 “Don't Delay!”、VRChat 2133338439374217636 “so how are those Steam Replays”、BigscreenVR 2133297360868376582 “What's the first thing you're gonna play if you win one? (other than @VRChat , which you'll obviously play first).”、MetaVRDevs 2133268034517422100 “If you're prototyping VR interactions in Unity, Muse Code and Meta VR CLI can help you get to a playable version sooner.”。official lastBuildDate 更新为 Thu, 31 Dec 2026 00:15:22 GMT。
+- **media-kol 100→100（+3/−3 cap）：** 新增 Dilmerv 2138365628021170267（含自回复 2138366681504436342）、nathie 2138338240361095321（含自回复 2138341321647820811）、SadlyItsBradley 2138325237498528130。丢掉最旧 3 条：Dilmerv 2127436911484850477 “📣 A quick reminder that Arcade Hoops is a VR/MR hands-first game I built & shipped a few months ago entirely with agentic workflows.”、Dilmerv 2127402547166015652 “XR Devs, here’s another great tip!”、Dilmerv 2127377137178980521 “📣 XR Devs, here’s a great tip! 🕶️”。media-kol lastBuildDate 更新为 Thu, 31 Dec 2026 00:15:22 GMT。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2026-12-31 00:00 BJT official +3（fa9c0c3）。
 
 ## 本轮：2026-12-31 00:00 BJT
 

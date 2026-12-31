@@ -4,8 +4,48 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Wed, 30 Dec 2026 00:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:15:22 GMT</lastBuildDate>
     
+    <item>
+      <title>I haven’t had the guts to share this because I thought I’d have figured it out by now.</title>
+      <link>https://x.com/Dilmerv/status/2138365628021170267</link>
+      <guid isPermaLink="false">2138365628021170267</guid>
+      <pubDate>Wed, 30 Dec 2026 20:04:29 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[I haven’t had the guts to share this because I thought I’d have figured it out by now.
+
+After 1,000+ YouTube videos across multiple channels, I’ve never been more excited about development, yet I’m struggling to create YouTube content about it. 👇 https://x.com/i/article/2138357902582964224
+
+I saw your discussions about this topic @doomdave @xrdevrob and I feel very much the same way. Here're my thoughts.
+
+cc: @TheJinXR @SkarredGhost @ValemVR]]></content:encoded>
+    </item>
+    <item>
+      <title>This VR experience sets your entire house on fire and challenges you to escape before it's too late.</title>
+      <link>https://x.com/nathie/status/2138338240361095321</link>
+      <guid isPermaLink="false">2138338240361095321</guid>
+      <pubDate>Wed, 30 Dec 2026 18:15:39 GMT</pubDate>
+      <dc:creator>nathie</dc:creator>
+      <content:encoded><![CDATA[This VR experience sets your entire house on fire and challenges you to escape before it's too late.
+https://x.com/nathie/status/2138338240361095321/video/1
+
+You can wishlist the app here: https://www.meta.com/experiences/your-house-is-on-fire/2451556485326846/?hwsh=XKIoD3ptMD&utm_source=twilight&utm_medium=SHARE&utm_parent=SHARING&utm_cohort=ORGANIC_UNKNOWN]]></content:encoded>
+    </item>
+    <item>
+      <title>Everyone is seeing/playing a ton of Flat to VR mods</title>
+      <link>https://x.com/SadlyItsBradley/status/2138325237498528130</link>
+      <guid isPermaLink="false">2138325237498528130</guid>
+      <pubDate>Wed, 30 Dec 2026 17:23:59 GMT</pubDate>
+      <dc:creator>SadlyItsBradley</dc:creator>
+      <content:encoded><![CDATA[Everyone is seeing/playing a ton of Flat to VR mods
+
+But what about Flat to AR mods!?
+
+Well, this is a WIP project I’ve been building for Drunken Goddess Reflux
+
+It still has a bit to go, but is designed as a life-sized shared space volume to still multitask with your other apps!
+https://x.com/SadlyItsBradley/status/2138325237498528130/video/1]]></content:encoded>
+    </item>
     <item>
       <title>Excited to be heading to CES 2027.</title>
       <link>https://x.com/nathie/status/2137980946225717280</link>
@@ -1172,66 +1212,6 @@ Super grateful to everyone who has taken my courses over the years. I’ll conti
       <pubDate>Mon, 30 Nov 2026 16:22:42 GMT</pubDate>
       <dc:creator>nathie</dc:creator>
       <content:encoded><![CDATA[Been testing a pretty sick piece of tech lately. Hoping to share a video with you all this week!]]></content:encoded>
-    </item>
-    <item>
-      <title>📣 A quick reminder that Arcade Hoops is a VR/MR hands-first game I built &amp; shipped a few months ago entirely with agenti</title>
-      <link>https://x.com/Dilmerv/status/2127436911484850477</link>
-      <guid isPermaLink="false">2127436911484850477</guid>
-      <pubDate>Mon, 30 Nov 2026 16:17:40 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[📣 A quick reminder that Arcade Hoops is a VR/MR hands-first game I built & shipped a few months ago entirely with agentic workflows. NOT with a single prompt, but by taking a feature-based approach, building, testing, and refining one feature at a time!
-
-📌 Here’s the tech stack I used:
-
-• Unity + a variety of Meta XR SDKs
-• Claude + Muse Code
-• Meta VR CLI
-• Agent skills to create and upload all the required metadata to our Developer Portal
-
-One thing I’ve learned from building with AI agents is that breaking down your ideas into smaller features gives you so much more control over the quality of the experience.
-
-AI can help you move incredibly fast, but your vision, taste, and attention to detail are still extremely important!
-https://x.com/Dilmerv/status/2127436911484850477/video/1
-
-🏀 Try it completely for free from here https://www.meta.com/experiences/arcade-hoops/27787222314211289]]></content:encoded>
-    </item>
-    <item>
-      <title>XR Devs, here’s another great tip!</title>
-      <link>https://x.com/Dilmerv/status/2127402547166015652</link>
-      <guid isPermaLink="false">2127402547166015652</guid>
-      <pubDate>Mon, 30 Nov 2026 14:01:07 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[XR Devs, here’s another great tip!
-
-Want your virtual objects to appear in the same physical location every time you launch your MR app?
-
-Use Meta’s Spatial Anchors and persist them with:
-
-var result = await anchor.SaveAnchorAsync();
-
-Once saved successfully, store the anchor’s UUID and use it to load and localize the anchor in your next session.
-
-Very useful for persistent Mixed Reality experiences!
-https://x.com/Dilmerv/status/2127402547166015652/video/1]]></content:encoded>
-    </item>
-    <item>
-      <title>📣 XR Devs, here’s a great tip! 🕶️</title>
-      <link>https://x.com/Dilmerv/status/2127377137178980521</link>
-      <guid isPermaLink="false">2127377137178980521</guid>
-      <pubDate>Mon, 30 Nov 2026 12:20:08 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[📣 XR Devs, here’s a great tip! 🕶️
-
-Did you know you can place virtual content on real-world surfaces using live depth without requiring a Scene Model scan?
-
-Simply add the EnvironmentRaycastManager component and use:
-
-if (raycastManager.Raycast(ray, out var hit))
-
-Then use hit.point and hit.normal to position and align your prefab with the real-world surface.
-
-Super useful when building dynamic Mixed Reality experiences!
-https://x.com/Dilmerv/status/2127377137178980521/video/1]]></content:encoded>
     </item>
 </channel>
 </rss>
