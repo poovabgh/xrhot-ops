@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-31 00:18 PST（例行 16:00 BJT 2026-12-31）。
+最后在本文件手工更新：2026-12-31 04:08 PST（例行 20:00 BJT 2026-12-31）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 31 Dec 2026 08:17:57 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Thu, 31 Dec 2026 12:08:19 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Thu, 31 Dec 2026 08:17:57 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,13 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-31 20:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一有记录轮次（16:00 BJT 2026-12-31）写入的最新帖 ARealityEvent 原创 2138542140498333762。本轮 Latest 从最新帖一直看到该水位，水位之前有 2 条更新的帖，水位本身是第 3 条，其后又记录了 3 条更旧的帖。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 16:00 BJT 的 oEmbed 快照相比，重叠条目正文无作者编辑；16:00 新写入的 6 条，oEmbed 可见正文与 feed 开头一致。
+- official 留下 2 条，100→100：PICOXR 引用帖 2138592611086868635（2026-12-31T11:06:26.000Z）“Are you a developer and visiting @CES ? Register to get a chance to participate in our Live Vibe-Coding Challenge!”，CES 开发者 Live Vibe-Coding Challenge，引用 @PICOXR_Dev 2138591915906048312，留下。被引正文附在“引用 @PICOXR_Dev：”之后，被引图片补为 photo/1。PICOXR_Dev 原创 2138591915906048312（2026-12-31T11:03:40.000Z）“From AI prompts to #CES2027 🚀”，PICO Space Pro Showdown 空间应用与游戏，留下。链接为 https://mdrnlogic.usttp.larksuite.com/share/base/form/shrutxktiOZ6KOSA4lbvg59ILJb 。图片补为 photo/1。两条均无自回复。因上限去掉最旧 2 条：VRChat 2133669223717056642、MetaVRDevs 2133640053327114266。
+- media-kol 留下 0 条，100 不变，未改 lastBuildDate。
+- 不收：无。水位之前的 2 条都是上述官方帖，无回复别人、无纯转发。
 
 ## 本轮：2026-12-31 16:00 BJT
 
