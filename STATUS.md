@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-31 04:08 PST（例行 20:00 BJT 2026-12-31）。
+最后在本文件手工更新：2026-12-31 08:13 PST（例行 00:00 BJT 2027-01-01）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 31 Dec 2026 12:08:19 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Thu, 31 Dec 2026 16:13:12 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Thu, 31 Dec 2026 08:17:57 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,13 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2027-01-01 00:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一有记录轮次（20:00 BJT 2026-12-31）的最新帖 PICOXR 引用帖 2138592611086868635。本轮 Latest 从最新帖一直看到该水位，水位之前有 5 条更新的帖，水位本身是第 6 条，其后又记录了 3 条更旧的帖。重新加载 Latest 后，最新帖仍是 getVITURE 原创 2138665991169093768，没有更新的帖。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 20:00 BJT 的 oEmbed 快照相比，重叠条目正文无作者编辑；20:00 新写入的 2 条，oEmbed 可见正文与 feed 开头一致。
+- official 留下 4 条，100→100：getVITURE 原创 2138665991169093768（2026-12-31T15:58:01.000Z）“First one light. Then the whole block. ⚡”，VITURE Luma Cyber Ultra × Cyberpunk: Edgerunners 2，留下。链接展开为 https://cyberpunk.viture.com/ 。视频补为 video/1。RokidGlobal 原创 2138651465187271057（2026-12-31T15:00:18.000Z）“I’ve added the chocolate chips. What’s next?”，Rokid Color 语音助手直播预告，留下。链接为 https://youtube.com/live/Hv_G9gJb7rc?feature=share 。图片补为 photo/1。getVITURE 引用帖 2138637628782293109（2026-12-31T14:05:19.000Z）“Wait for the lights. ⚡️”，引用 @HYPEBEAST 2138568348476784769 开箱 VITURE Luma Cyber Ultra XR/AR Glasses，留下。被引正文附在“引用 @HYPEBEAST：”之后，被引视频补为 video/1。BeatSaber 原创 2138634083898925286（2026-12-31T13:51:14.000Z）“Who else is bringing in 2027 with #BeatSaber?”，留下。视频补为 video/1。四条均无自回复。因上限去掉最旧 4 条：BeatSaber 2133998487188451360、VRChat 2133985985130106937、pimaxofficial 2133858327176106468、MetaVR_Official 2133715612840976488。
+- media-kol 留下 0 条，100 不变，未改 lastBuildDate。
+- 不收：nathie 回复 2138614610152599785（回复 @MassenburgLisa，“Hidden gems, hopefully!”），回复别人，不收。
 
 ## 本轮：2026-12-31 20:00 BJT
 
