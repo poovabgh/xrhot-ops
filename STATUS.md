@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-30 16:15 PST（例行 08:00 BJT 2026-12-31）。
+最后在本文件手工更新：2026-12-31 00:18 PST（例行 16:00 BJT 2026-12-31）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 31 Dec 2026 00:15:22 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 31 Dec 2026 00:15:22 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Thu, 31 Dec 2026 08:17:57 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Thu, 31 Dec 2026 08:17:57 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,14 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2026-12-31 16:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一有记录轮次（08:00 BJT 2026-12-31）的最新帖 BigscreenVR 原创 2138417401964449957。12:00 BJT 一轮未改 feed、未更新本文件。本轮 Latest 从最新帖一直看到该水位，共 23 条更新的帖，水位本身是第 24 条。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 12:00 BJT 的 oEmbed 快照相比，重叠条目正文无作者编辑。
+- official 留下 2 条，100→100：VRChat 原创 2138530606225174674（2026-12-31T07:00:03.000Z）“u up? 👀”，VRChat 新年跨时区活动，留下。链接只在卡片中，t.co 展开为 https://vrch.at/nye27-x ，接在正文冒号后。VRChat 原创 2138496620203212909（2026-12-31T04:45:00.000Z）“enjoy some flare art”，bbnomula 在 VRChat 的新年演唱会时间与免费道具，留下。链接为 http://vrch.at/nye27-x 。图片补为 photo/1。因上限去掉最旧 2 条：PICOXR 2133638026811396372、getVITURE 2133589285940957678。
+- media-kol 留下 4 条，100→100：ARealityEvent 原创 2138542140498333762（2026-12-31T07:45:53.000Z）“This week in the Weekly Spatial 👇”，XR in 2026 year in review，留下。链接为 https://na2.hubs.ly/H09TXZj0 。视频补为 /video/1。Dilmerv 原创 2138505618076184772（2026-12-31T05:20:45.000Z）“I’m heading to MIT Reality Hack in late January, and I’m doing everything I can to finish up my latest mixed reality game, Hand Skate, before then!”，混合现实游戏 Hand Skate，留下。Dilmerv 原创 2138500367705104393（2026-12-31T04:59:53.000Z）“Just ran `metavr perf capture --app handskate --mode vr --duration 30000`”，Hand Skate VR 性能，留下。图片补为 photo/1。Dilmerv 原创 2138490881032454170（2026-12-31T04:22:11.000Z）“I’ve been polishing the hand gestures for tricks in Hand Skate, and honestly, they feel so much better!”，Hand Skate 手势，留下。视频补为 /video/1。自回复 2138492161704558893 按自串帖合成追加到正文末尾。
+- 不收：Dilmerv 原创 2138504275072524419 “The more I work with AI agents, the more I realize it’s all about the little things.”，通用 AI agents，未直接涉及 XR，丢弃。其余更新帖是回复别人，不收：Dilmerv 2138515441958191556、2138512711155921229、2138508844628410754、2138506365937352964、2138504714912403567、2138495067950375119、2138467241117327473、2138466862736494796、2138466576341066207、2138466377401004521、2138459811666960475；SadlyItsBradley 2138512703346135082、2138501152920768924、2138497953476304921、2138446014600388996。无纯转发，无引用帖。
+- 因上限去掉 media-kol 最旧 4 条：SadlyItsBradley 2128019416843510184、Dilmerv 2127801876708032735、Dilmerv 2127780714884301187、nathie 2127438180995760215。
 
 ## 本轮：2026-12-31 08:00 BJT
 

@@ -4,8 +4,60 @@
     <title>X · XR 媒体和 KOL</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>ARealityEvent / nathie / Dilmerv / SadlyItsBradley 的帖子</description>
-    <lastBuildDate>Thu, 31 Dec 2026 00:15:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:17:57 GMT</lastBuildDate>
     
+    <item>
+      <title>This week in the Weekly Spatial 👇</title>
+      <link>https://x.com/ARealityEvent/status/2138542140498333762</link>
+      <guid isPermaLink="false">2138542140498333762</guid>
+      <pubDate>Thu, 31 Dec 2026 07:45:53 GMT</pubDate>
+      <dc:creator>ARealityEvent</dc:creator>
+      <content:encoded><![CDATA[This week in the Weekly Spatial 👇
+XR in 2026: the year in review, and how XR is speeding up physical AI
+
+🔗 Subscribe: https://na2.hubs.ly/H09TXZj0
+
+Happy New Year to all our readers! 🎉
+
+#WeeklySpatial #XR #SpatialAI #PhysicalAI
+https://x.com/ARealityEvent/status/2138542140498333762/video/1]]></content:encoded>
+    </item>
+    <item>
+      <title>I’m heading to MIT Reality Hack in late January, and I’m doing everything I can to finish up my latest mixed reality game, Hand Skate, before then!</title>
+      <link>https://x.com/Dilmerv/status/2138505618076184772</link>
+      <guid isPermaLink="false">2138505618076184772</guid>
+      <pubDate>Thu, 31 Dec 2026 05:20:45 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[I’m heading to MIT Reality Hack in late January, and I’m doing everything I can to finish up my latest mixed reality game, Hand Skate, before then! 
+
+It would be so much fun to demo it during my talk and share a few things I’ve learned along the way. I may even get to test it on Meta VR Glasses and possibly share some insights with you guys! 🕶️🚀]]></content:encoded>
+    </item>
+    <item>
+      <title>Just ran `metavr perf capture --app handskate --mode vr --duration 30000`</title>
+      <link>https://x.com/Dilmerv/status/2138500367705104393</link>
+      <guid isPermaLink="false">2138500367705104393</guid>
+      <pubDate>Thu, 31 Dec 2026 04:59:53 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[Just ran `metavr perf capture --app handskate --mode vr --duration 30000`
+
+And the game feels so smooth now! totally recommended if you've some time and create a new branch before you start `git checkout -b fixes/optimizations`
+https://x.com/Dilmerv/status/2138500367705104393/photo/1]]></content:encoded>
+    </item>
+    <item>
+      <title>I’ve been polishing the hand gestures for tricks in Hand Skate, and honestly, they feel so much better!</title>
+      <link>https://x.com/Dilmerv/status/2138490881032454170</link>
+      <guid isPermaLink="false">2138490881032454170</guid>
+      <pubDate>Thu, 31 Dec 2026 04:22:11 GMT</pubDate>
+      <dc:creator>Dilmerv</dc:creator>
+      <content:encoded><![CDATA[I’ve been polishing the hand gestures for tricks in Hand Skate, and honestly, they feel so much better! 
+
+I also added the “Christ Air” trick you see in this video. You really have to time your gestures just right to pull it off! I’ve added some advanced settings to adjust the airtime, which has helped me find that sweet spot where the physics feel just right.
+
+Any thoughts? Anything you think I could improve? Drop your questions below, as I’ll be covering this in my upcoming YouTube video! 👇
+https://x.com/Dilmerv/status/2138490881032454170/video/1
+
+The idea here is to have a game I can play during my work flights next year without having to carry my VR Controllers. Instead, I can use hands or optionally I could use an Xbox Nano Controller. Why? this is experimentation to find out what works and I'll use those findings for future recommendations as I talk to devs.]]></content:encoded>
+    </item>
     <item>
       <title>I haven’t had the guts to share this because I thought I’d have figured it out by now.</title>
       <link>https://x.com/Dilmerv/status/2138365628021170267</link>
@@ -1156,62 +1208,6 @@ I say this as someone whose tried this HMD and a few of the other upcoming ones.
       <dc:creator>SadlyItsBradley</dc:creator>
       <content:encoded><![CDATA[I feel personally targeted by this image
 https://x.com/SadlyItsBradley/status/2128022417604042970/photo/1]]></content:encoded>
-    </item>
-    <item>
-      <title>Pico Space Pro’s Micro-OLED displays deliver 9,000 nits from their displays</title>
-      <link>https://x.com/SadlyItsBradley/status/2128019416843510184</link>
-      <guid isPermaLink="false">2128019416843510184</guid>
-      <pubDate>Wed, 02 Dec 2026 06:52:20 GMT</pubDate>
-      <dc:creator>SadlyItsBradley</dc:creator>
-      <content:encoded><![CDATA[Pico Space Pro’s Micro-OLED displays deliver 9,000 nits from their displays
-
-Nearly double the light emission than the displays inside Apple Vision Pro
-
-This allows for better motion clarity
-https://x.com/SadlyItsBradley/status/2128019416843510184/photo/1]]></content:encoded>
-    </item>
-    <item>
-      <title>I’ve been noticing a lot more people jumping into XR!</title>
-      <link>https://x.com/Dilmerv/status/2127801876708032735</link>
-      <guid isPermaLink="false">2127801876708032735</guid>
-      <pubDate>Tue, 01 Dec 2026 16:27:54 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[I’ve been noticing a lot more people jumping into XR! Some are coding using traditional development tools, while others have never coded in their lives but have such great taste that what they’re building with AI is incredible!
-
-All I have to say is: WELCOME! 👏
-
-I truly believe this could be one of the best moves in your career.
-
-I’m incredibly bullish on XR, not because I work at Meta, but because I’ve felt this way for a very long time. I truly believe next year is going to be incredible and bigger than ever for XR! 🚀🕶️]]></content:encoded>
-    </item>
-    <item>
-      <title>📣 Hey all, I’ve officially retired all courses at Learn XR.</title>
-      <link>https://x.com/Dilmerv/status/2127780714884301187</link>
-      <guid isPermaLink="false">2127780714884301187</guid>
-      <pubDate>Tue, 01 Dec 2026 15:03:49 GMT</pubDate>
-      <dc:creator>Dilmerv</dc:creator>
-      <content:encoded><![CDATA[📣 Hey all, I’ve officially retired all courses at Learn XR. I went from offering paid courses before joining Meta, to making them free, to now no longer offering them at all.
-
-This decision is really about staying focused on my goals and removing any distractions.
-
-What’s crazy is that I also did all of this work agentically! I had an AI agent handle the entire migration:
-
-- Migrating content to a new hosting provider where my blog was already hosted.
-- Preserving all my content pages on http://LearnXR.io, including my blog.
-- Updating DNS configurations.
-- Canceling my LMS hosting service.
-
-This will also save me quite a bit of money, as all my courses have been free for the past two years, and hosting the LMS wasn’t cheap!
-
-Super grateful to everyone who has taken my courses over the years. I’ll continue sharing my knowledge and passion for XR with the developer community!]]></content:encoded>
-    </item>
-    <item>
-      <title>Been testing a pretty sick piece of tech lately.</title>
-      <link>https://x.com/nathie/status/2127438180995760215</link>
-      <guid isPermaLink="false">2127438180995760215</guid>
-      <pubDate>Mon, 30 Nov 2026 16:22:42 GMT</pubDate>
-      <dc:creator>nathie</dc:creator>
-      <content:encoded><![CDATA[Been testing a pretty sick piece of tech lately. Hoping to share a video with you all this week!]]></content:encoded>
     </item>
 </channel>
 </rss>
