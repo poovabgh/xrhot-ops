@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-31 08:13 PST（例行 00:00 BJT 2027-01-01）。
+最后在本文件手工更新：2026-12-31 16:08 PST（例行 08:00 BJT 2027-01-01）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Thu, 31 Dec 2026 16:13:12 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Thu, 31 Dec 2026 08:17:57 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Fri, 01 Jan 2027 00:08:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Fri, 01 Jan 2027 00:08:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,13 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2027-01-01 08:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一有记录轮次（00:00 BJT 2027-01-01）的最新帖 getVITURE 原创 2138665991169093768。本轮 Latest 从最新帖一直看到该水位，水位之前有 17 条更新的帖，水位本身是第 18 条，其后又记录了 3 条更旧的帖。重新加载 Latest 后，最新帖仍是 BigscreenVR 原创 2138779799187505421，没有更新的帖。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 00:00 BJT 的 oEmbed 快照相比，重叠条目正文无作者编辑；00:00 新写入的 4 条，oEmbed 可见正文与 feed 开头一致。
+- official 留下 5 条，100→100：BigscreenVR 原创 2138779799187505421（2026-12-31T23:30:15.000Z）“Nel Blu”，VRChat 世界介绍，留下。链接展开为 https://vrchat.com/home/world/wrld_f52da313-d9fc-42e2-82fd-4f17d9236ce5 。4 张图片补为 photo/1–photo/4。BigscreenVR 原创 2138760382282178791（2026-12-31T22:13:06.000Z）“Our Holiday Sale ends tomorrow, January 1!”，Bigscreen Beyond 2e 假期促销，留下。链接为 https://store.bigscreenvr.com 。图片补为 photo/1。getVITURE 原创 2138711331381592090（2026-12-31T18:58:11.000Z）“Remember where it is. 📍”，Clue 3 of 5，留下。链接为 https://viture.com/BigLeap 。视频补为 video/1。VRChat 原创 2138696698251624732（2026-12-31T18:00:02.000Z）“Thank you for joining the Cosmic Princess Kaguya!”，VRChat 演出，留下。链接为 https://vrch.at/kaguya-x 。视频补为 video/1。PICOXR 原创串帖 2138681818719129961（2026-12-31T17:00:55.000Z）“First looks come with first reactions.”，PICO Space Pro 首次体验，留下，并合成自回复 2138682100106526760 “If not, join us live on YouTube on Jan 6, 11:30 am PT”。链接保留 https://bit.ly/49No6r7 。视频补为 video/1。五条均无其他自回复。因上限去掉最旧 5 条：PICOXR_Dev 2134176721175969835、VRChat 2134076255624638611、MetaVR_Official 2134038146933526880、VRChat 2134030945422336089、getVITURE 2134030441434796168。
+- media-kol 留下 2 条，100→100：nathie 原创 2138694317531074792（2026-12-31T17:50:34.000Z）“My simple prediction for 2027: VR will be declared dead again.”，直接谈 VR，留下。SadlyItsBradley 原创 2138685985625870725（2026-12-31T17:17:28.000Z）“Many people asked about this, so I figured I’d show a rough draft”，room scale AR，留下。视频补为 video/1。因上限去掉最旧 2 条：SadlyItsBradley 2128035768438595885、SadlyItsBradley 2128022417604042970。
+- 不收：nathie 回复 2138777582581830042（回复 @insta360，“Colour me intrigued”）；VRChat 回复 2138761677399322677（回复 @wuushie，“CONGRATS!”）；VRChat 回复 2138761621656723550（回复 @cassidy_prather 和 @2Pish181332，“shape”）；nathie 回复 2138753095974744451（回复 @RaelFreshdex，仅 GIF）；nathie 回复 2138750530197352794（回复 @lucataco，仅 GIF）；getVITURE 回复 2138721394099667314（回复 @Arsen51217271，“That's a very specific guess.”）；SadlyItsBradley 回复 2138696526721679854（回复 @wendylmao4，“holy shit”）；SadlyItsBradley 回复 2138686140840583453（回复 @DeeJzNuts）；nathie 回复 2138684204967661835（回复 @PICOXR）；PICOXR 自回复 2138682100106526760 已合成进 2138681818719129961，不单列。
 
 ## 本轮：2027-01-01 00:00 BJT
 
