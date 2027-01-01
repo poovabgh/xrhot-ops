@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2027-01-01 00:16 PST（例行 16:00 BJT 2027-01-01）。
+最后在本文件手工更新：2027-01-01 08:05 PST（例行 00:00 BJT 2027-01-02）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 01 Jan 2027 08:15:58 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Fri, 01 Jan 2027 16:05:10 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Fri, 01 Jan 2027 08:15:58 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,15 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2027-01-02 00:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一轮（20:00 BJT 2027-01-01，无内容变化未提交）的最新帖 RokidGlobal 原创 2138908096541987241。本轮 Latest 从最新帖一直看到该水位，水位之前有 2 条更新的帖，水位本身是第 3 条，其后又记录了 3 条更旧的帖。重新加载 Latest 后，最新帖仍是 getVITURE 原创 2139028373888458998，没有更新的帖。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 20:00 BJT 的 oEmbed 快照相比，重叠条目正文无作者编辑。
+- official 留下 1 条，100→100：getVITURE 原创 2139028373888458998（2027-01-01T15:58:00.000Z）“Happy New Year. 🥂 Four more days to keep a secret. It's going to be a long weekend. Sign up so you don't miss it when it lands:”，接续 BigLeap 线索活动，VITURE 官方预告，拿不准留下。链接 t.co 展开为 https://viture.com/BigLeap 。媒体 t.co 展开为 /video/1。打开帖子后 0 条回复，无作者自回复。不是引用帖。因上限去掉最旧 1 条：BigscreenVR 2134687057499054503 “Only 40 Hours left to enter!”。official lastBuildDate 更新为 Fri, 01 Jan 2027 16:05:10 GMT。
+- media-kol 100 不变（+0）：无新入库。media-kol lastBuildDate 保持 Fri, 01 Jan 2027 08:15:58 GMT。
+- 不收：Dilmerv 回复 2139023980996734988（回复 @laziuskayeXR，“Likewise and I wish you the best in 2027 & beyond! 🎉”），回复别人不收。无纯转发。水位之后的 3 条更旧帖是上一轮已记录的回复：VRChat 回复 2138908003277619485（回复 @XiexeVR）；Dilmerv 回复 2138907126143828466（回复 @SkarredGhost）；Dilmerv 回复 2138887881758535927（回复 @FrancescoCiull4）。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2027-01-01 16:00 BJT official +4、media-kol +2（6d720ab）。20:00 BJT 2027-01-01 无内容变化，未提交。
 
 ## 本轮：2027-01-01 16:00 BJT
 
