@@ -4,7 +4,18 @@
     <title>X · XR 官方账号</title>
     <link>https://github.com/poovabgh/xrhot-ops</link>
     <description>MetaVR_Official / PICOXR / htcvive / BigscreenVR / XREAL_Global / RokidGlobal / getVITURE / pimaxofficial / Play_for_dream / PICOXR_Dev / MetaVRDevs / magicleap / VRChat / BeatSaber 的帖子</description>
-    <lastBuildDate>Fri, 01 Jan 2027 00:08:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:11:28 GMT</lastBuildDate>
+    <item>
+      <title>bbno$ performance feat. ironmouse going live in about an hour!</title>
+      <link>https://x.com/VRChat/status/2138842650279059925</link>
+      <guid isPermaLink="false">2138842650279059925</guid>
+      <pubDate>Fri, 01 Jan 2027 03:40:00 GMT</pubDate>
+      <dc:creator>VRChat</dc:creator>
+      <content:encoded><![CDATA[bbno$ performance feat. ironmouse going live in about an hour! 
+
+See you on VRChat or on Twitch!
+https://x.com/VRChat/status/2138842650279059925/photo/1]]></content:encoded>
+    </item>
     <item>
       <title>Nel Blu</title>
       <link>https://x.com/BigscreenVR/status/2138779799187505421</link>
@@ -1413,24 +1424,6 @@ So this is basically now a @VRCFins fan account.
       <pubDate>Sat, 19 Dec 2026 19:01:17 GMT</pubDate>
       <dc:creator>BeatSaber</dc:creator>
       <content:encoded><![CDATA[4 AM. The bar is empty. It’s just you and that one friend who refuses to give up the karaoke mic. 🎤💀 https://x.com/BeatSaber/status/2134363458392965266/video/1]]></content:encoded>
-    </item>
-    <item>
-      <title>“Design for the window, not the world.” 💡</title>
-      <link>https://x.com/PICOXR_Dev/status/2134177488733655182</link>
-      <guid isPermaLink="false">2134177488733655182</guid>
-      <pubDate>Sat, 19 Dec 2026 06:42:19 GMT</pubDate>
-      <dc:creator>PICOXR_Dev</dc:creator>
-      <content:encoded><![CDATA[“Design for the window, not the world.” 💡
-
-Love this approach to designing for Shared Space. Sometimes, a great spatial experience is about doing less, but doing it well. https://x.com/vtech_studio/status/2133178643631538643
-
-引用 @vtech_studio：I built a calm focus room that lives as a spatial window on PICO — not an app that takes over your headset. 🧘
-
-Pico Focus Room: a 4s-in / 4s-out breathing ring + 25-minute focus timer, in Kotlin with the PICO Spatial SDK. Two verified projects in, and the biggest lesson so far: design for the window, not the world — fewer elements, larger type, one clear action.
-
-What would make a focus window genuinely useful in-headset for you?
-
-@PICOXR_Dev #PICOSpaceProgram #SpatialComputing]]></content:encoded>
     </item>
 </channel>
 </rss>

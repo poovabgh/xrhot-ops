@@ -1,12 +1,12 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-31 16:08 PST（例行 08:00 BJT 2027-01-01）。
+最后在本文件手工更新：2026-12-31 20:11 PST（例行 12:00 BJT 2027-01-01）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 01 Jan 2027 00:08:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-official.xml | 100 | Fri, 01 Jan 2027 04:11:28 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
 | x-media-kol.xml | 100 | Fri, 01 Jan 2027 00:08:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
@@ -15,6 +15,15 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2027-01-01 12:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一有记录轮次（08:00 BJT 2027-01-01）的最新帖 BigscreenVR 原创 2138779799187505421。本轮 Latest 从最新帖一直看到该水位，水位之前有 1 条更新的帖，水位本身是第 2 条，其后又记录了 3 条更旧的帖。重新加载 Latest 后，最新帖仍是 VRChat 原创 2138842650279059925，没有更新的帖。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 08:00 BJT 的 oEmbed 快照相比，重叠条目正文无作者编辑；08:00 新写入的 7 条，oEmbed 正文与当时拉取的 oEmbed 一致。
+- official 留下 1 条，100→100：VRChat 原创 2138842650279059925（2027-01-01T03:40:00.000Z）“bbno$ performance feat. ironmouse going live in about an hour!”，VRChat 演出预告，留下。无外链。1 张图片补为 photo/1。会话内无作者自回复。因上限去掉最旧 1 条：PICOXR_Dev 2134177488733655182 ““Design for the window, not the world.” 💡”。official lastBuildDate 更新为 Fri, 01 Jan 2027 04:11:28 GMT。
+- media-kol 100 不变（+0）：无新入库。media-kol lastBuildDate 保持 Fri, 01 Jan 2027 00:08:13 GMT。
+- 不收：无本轮新增的回复或纯转发。水位之后的 3 条更旧帖是上一轮已记录的回复：nathie 回复 2138777582581830042（回复 @insta360，“Colour me intrigued”）；VRChat 回复 2138761677399322677（回复 @wuushie，“CONGRATS!”）；VRChat 回复 2138761621656723550（回复 @cassidy_prather 和 @2Pish181332，“shape”）。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2027-01-01 08:00 BJT official +5、media-kol +2（0e91f24）。
 
 ## 本轮：2027-01-01 08:00 BJT
 
