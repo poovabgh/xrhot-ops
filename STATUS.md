@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2026-12-31 20:11 PST（例行 12:00 BJT 2027-01-01）。
+最后在本文件手工更新：2027-01-01 00:16 PST（例行 16:00 BJT 2027-01-01）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 01 Jan 2027 04:11:28 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Fri, 01 Jan 2027 00:08:13 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Fri, 01 Jan 2027 08:15:58 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Fri, 01 Jan 2027 08:15:58 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,15 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2027-01-01 16:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一有记录轮次（12:00 BJT 2027-01-01）的最新帖 VRChat 原创 2138842650279059925。本轮 Latest 从最新帖一直看到该水位，水位之前有 12 条更新的帖，水位本身是第 13 条，其后又记录了 3 条更旧的帖。重新加载 Latest 后，最新帖仍是 RokidGlobal 原创 2138908096541987241，没有更新的帖。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 12:00 BJT 的 oEmbed 快照相比，重叠条目正文无作者编辑；12:00 新写入的 VRChat 2138842650279059925，oEmbed 正文与当时拉取的 oEmbed 一致。
+- official 留下 4 条，100→100：RokidGlobal 原创 2138908096541987241（2027-01-01T08:00:03.000Z）“Happy 2027! 🎆 Thank you for sharing your corner of the world with us this past year. We’re glad you’re here.”，官方账号新年问候，未写明具体产品，拿不准留下。无外链。1 张图片补为 photo/1。会话内无作者自回复。VRChat 引用帖 2138882297139179926（2027-01-01T06:17:32.000Z）“oh also fyi: if you're in a world with a *locked* player, you'll see it too.”，引用自己的 2138879429992710498，VRChat 世界与跨年内容，留下；被引文字附在正文后，链接展开为 https://www.discovervr.chat/nye-guide 。会话内作者回复是回复 @XiexeVR，不合成。VRChat 引用帖 2138879429992710498（2027-01-01T06:06:09.000Z）“it's ok. we go again. check the replay at 11:45 PT on Twitch”，引用 @bbnomula 2138877900829135077 “my bad”，VRChat 跨年演出回放，留下；链接展开为 https://www.discovervr.chat/nye-guide 。自回复 2138879431787639282 “anyway brb gonna go pour water on the servers. that's what you're supposed to do, right”按自串帖合成追加到正文末尾。VRChat 原创 2138877495386517897（2027-01-01T05:58:27.000Z）“uhhh @bbnomula kinda took down our servers.”，VRChat 跨年演出导致服务器压力，留下。无外链、无媒体。已查看的回复中无作者自回复。因上限去掉最旧 4 条：BigscreenVR 2134431128740344294 “Storm Drain”、BigscreenVR 2134419764265255096 “We just set the all-time record in @BigscreenVR company history for shipments in a single day!”、BigscreenVR 2134416756768919959 “Starting today, we're going to post a daily series of @VRChat worlds we love.”、BeatSaber 2134363458392965266 “4 AM.”。official lastBuildDate 更新为 Fri, 01 Jan 2027 08:15:58 GMT。
+- media-kol 留下 2 条，100→100：Dilmerv 原创 2138882743799079416（2027-01-01T06:19:19.000Z）“As we wrap up 2026, I just want to say THANK YOU to the XR community and beyond! ❤️”，感谢 XR 社区、VR 开发与 Meta Connect，留下。无外链。1 张图片补为 photo/1。会话内作者回复是回复 @FrancescoCiull4，不合成。SadlyItsBradley 原创 2138870284635471932（2027-01-01T05:29:48.000Z）“first power outage of 2027, while hanging out with friends in VRChat..”，提到在 VRChat 和朋友相处，是否只是生活闲聊拿不准，留下。无外链、无媒体。会话内无作者自回复。因上限去掉最旧 2 条：ARealityEvent 2128142169747980300 “Shipped an XR app? Bring it to @PICOXR.”、nathie 2128078479799337053 “So the PICO Space Pro is very comfortable and a pleasure for the eyeballs.”。media-kol lastBuildDate 更新为 Fri, 01 Jan 2027 08:15:58 GMT。
+- 不收：本轮新增的回复 6 条，无纯转发。VRChat 回复 2138908003277619485（回复 @XiexeVR，“no overlays while the music is cookin”）；Dilmerv 回复 2138907126143828466（回复 @SkarredGhost）；Dilmerv 回复 2138887881758535927（回复 @FrancescoCiull4）；VRChat 回复 2138881203185062302（回复 @dtupper，“:3”）；VRChat 自回复 2138879431787639282 已合成进 2138879429992710498，不单列；SadlyItsBradley 回复 2138869697575821767（回复 @DeeJzNuts，“Effin’ beautiful”）。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2027-01-01 12:00 BJT official +1（02fd9fa）。
 
 ## 本轮：2027-01-01 12:00 BJT
 
