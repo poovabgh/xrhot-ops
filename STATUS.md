@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2027-01-01 16:15 PST（例行 08:00 BJT 2027-01-02）。
+最后在本文件手工更新：2027-01-01 20:08 PST（例行 12:00 BJT 2027-01-02）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
 | x-official.xml | 100 | Sat, 02 Jan 2027 00:14:43 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Sat, 02 Jan 2027 00:14:43 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-media-kol.xml | 100 | Sat, 02 Jan 2027 04:08:44 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,15 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2027-01-02 12:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一轮（08:00 BJT 2027-01-02）的最新帖 VRChat 原创 2139149681590743361。本轮 Latest 从最新帖一直看到该水位，水位之前有 6 条更新的帖，水位本身是第 7 条，其后又记录了 3 条更旧的帖。重新加载 Latest 后，最新帖仍是 Dilmerv 回复 2139185386631094686，没有更新的帖。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 08:00 BJT 的 oEmbed 快照相比，重叠条目正文无作者编辑。
+- official 100 不变（+0）：无新入库。official lastBuildDate 保持 Sat, 02 Jan 2027 00:14:43 GMT。
+- media-kol 留下 1 条，100→100：SadlyItsBradley 原创串帖 2139179803026886708（2027-01-02T01:59:43.000Z）“Dynamic and environmental lighting, projected textures, transition effects which send virtual objects between your room into hers…”，AR 玩法与 VR 交互，留下。视频补为 /video/1。自回复 2139179974645194890（2027-01-02T02:00:24.000Z）“The ability for the game to be able to place life sized and fully interactive artwork onto your walls is also truly special”，视频补为该回复的 /video/1，按自串帖合成规则追加到该条正文。自回复 2139184990722437533（2027-01-02T02:20:20.000Z）“reflux.. not reflex.. damn autocorrect 🤮”，无媒体，继续合成进同一条。会话内作者自回复仅这两条，其余 3 条回复来自其他用户。因上限去掉最旧 1 条：SadlyItsBradley 2128890211514122580 “Ive spent the last three years using a headset as my main computing interFACE”。media-kol lastBuildDate 更新为 Sat, 02 Jan 2027 04:08:44 GMT。
+- 不收（回复别人）：Dilmerv 回复 2139185386631094686（回复 @Davx44710196）；Dilmerv 回复 2139184244337643776（回复 @zbowling）；Dilmerv 回复 2139163808887390313（回复 @CLRans82）。SadlyItsBradley 自回复 2139179974645194890 与 2139184990722437533 已合成进原创，不单列。无纯转发，无引用帖。水位之后的 3 条更旧帖是上一轮已记录的：BigscreenVR 原创 2139142176345145656；Dilmerv 回复 2139104399003934768；Dilmerv 原创 2139100229505044882。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2027-01-02 08:00 BJT official +6、media-kol +3（bcdc68f）。
 
 ## 本轮：2027-01-02 08:00 BJT
 
