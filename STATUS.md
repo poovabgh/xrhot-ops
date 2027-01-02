@@ -1,13 +1,13 @@
 # STATUS — XRHOT X 采集状态
 
-最后在本文件手工更新：2027-01-01 08:05 PST（例行 00:00 BJT 2027-01-02）。
+最后在本文件手工更新：2027-01-01 16:15 PST（例行 08:00 BJT 2027-01-02）。
 
 ## 订阅现状
 
 | Feed | Items | lastBuildDate (GMT) | Raw URL |
 |------|------:|---------------------|---------|
-| x-official.xml | 100 | Fri, 01 Jan 2027 16:05:10 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
-| x-media-kol.xml | 100 | Fri, 01 Jan 2027 08:15:58 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
+| x-official.xml | 100 | Sat, 02 Jan 2027 00:14:43 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml |
+| x-media-kol.xml | 100 | Sat, 02 Jan 2027 00:14:43 GMT | https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml |
 
 核对命令：
 
@@ -15,6 +15,15 @@
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-official.xml | grep -c '<item>'
 curl -sL https://raw.githubusercontent.com/poovabgh/xrhot-ops/main/feeds/x-media-kol.xml | grep -c '<item>'
 ```
+
+## 本轮：2027-01-02 08:00 BJT
+
+- 预检 18 账号，使用已登录 X 账号 @poovabgha 的网页 Latest 合并搜索。对比基准是上一轮（00:00 BJT 2027-01-02）的最新帖 getVITURE 原创 2139028373888458998。本轮 Latest 从最新帖一直看到该水位，水位之前有 18 条更新的帖，水位本身是第 19 条，其后又记录了 3 条更旧的帖。重新加载 Latest 后，最新帖仍是 VRChat 原创 2139149681590743361，没有更新的帖。两路 feed 全部 200 个 guid 的公开 oEmbed 均为 200，无删帖。与 00:00 BJT 的 oEmbed 快照相比，重叠 199 条正文无作者编辑；00:00 新写入的 getVITURE 2139028373888458998，oEmbed 正文与当时入库文字一致。
+- official 留下 6 条，100→100：VRChat 原创 2139149681590743361（2027-01-02T00:00:02.000Z）“Cosmic Princess Kaguya! TSUKUYOMI KANSHA-SAI ～MECHA-UMA PANCAKE PARTY~ FREE VRChat concert is going live in three hours!”，VRChat 演唱会，XR 应用内容，留下。链接 t.co 展开为 https://vrch.at/kaguya-x 。1 张图片补为 photo/1。无作者自回复。BigscreenVR 原创 2139142176345145656（2027-01-01T23:30:12.000Z）“Astral Bounds”，VRChat 世界，XR 应用内容，留下。世界链接换成 https://vrchat.com/home/world/wrld_34693736-118a-4a1f-9b4d-95b866ed83a7 。4 张图片补为 photo/1 至 photo/4。无作者自回复。BeatSaber 原创 2139062919232938312（2027-01-01T18:15:16.000Z）“Our 2027 forecast: 100% chance of Flux. ⚡ Spring can't come soon enough.”，Beat Saber 内容预告，留下。视频补为 /video/1。无作者自回复。Play_for_dream 原创 2139059089984332169（2027-01-01T18:00:03.000Z）“🎉 Hello, 2027!”，CES 2027 首次公开展示 PLAY FOR DREAM 4，PCVR 头显与展会，留下。1 张图片补为 photo/1。无作者自回复。getVITURE 原创 2139058572969517368（2027-01-01T17:58:00.000Z）“$2027? Nope, that's just the year. 😉”，猜价活动，并提到 January 5 发布，XR 眼镜，留下。链接换成 http://viture.com 与 http://viture.com/BigLeap 。视频补为 /video/1。自回复 2139059495422861389（2027-01-01T18:01:40.000Z）“Rather guess on Reddit? That counts, too, and the full rules are there:”，链接换成 https://viture.us/GuessOnReddit ，按自串帖合成规则追加到该条正文末尾。VRChat 原创 2139057354603683869（2027-01-01T17:53:09.000Z）“New Year's in VRChat with @bbnomula and @ironmouse shattered official records (and the servers...)”，VRChat 跨年活动，留下。1 张图片补为 photo/1。无作者自回复。因上限去掉最旧 6 条：BigscreenVR 2135155911496962421 “Complex 7”；BeatSaber 2135066110873481618 “Meet the artist behind the skull.”；PICOXR 2135057924527411645 “The PICO Space Pro announcement is coming to CES on January 6, 2027.”；BigscreenVR 2135049633089069283 “Our biggest holiday sale ever 🎄”；BigscreenVR 2134793513443483956 “Audio Orbs”；BeatSaber 2134692057931305348 “Which Rock Mixtape 2: Heavy Hitters map is this? 🤔”。official lastBuildDate 更新为 Sat, 02 Jan 2027 00:14:43 GMT。
+- media-kol 留下 3 条，100→100：Dilmerv 原创 2139100229505044882（2027-01-01T20:43:31.000Z）“Working on a new video right now, I’ll start posting updates as I work on it and my goal is to do less polished XR videos this year but more value (takeaways) from what I am personally learning.”，XR 视频，留下。无链接无媒体。无作者自回复。Dilmerv 原创 2139088632795557994（2027-01-01T19:57:27.000Z）“I honestly believe 2027 is going to be a HUGE year for VR! 🔥🕶️”，VR / Meta VR Glasses，留下。2 张图片补为 photo/1 与 photo/2。会话里 Dilmerv 回复的是其他用户，不是自回复，不合成。SadlyItsBradley 原创 2139037074011701532（2027-01-01T16:32:34.000Z）“hey everyone, i am going to do a live stream tomorrow”，直播聊 AR/VR/XR，留下。链接 t.co 展开为 https://youtube.com/live/8uouDJgtTyo 。会话里 Bradley 回复的是其他用户，不合成。因上限去掉最旧 3 条：SadlyItsBradley 2128646650167975985 “Hi I’m Brad and I finished editing a new video”；nathie 2128489299050115345 “I just got to try the real Tony Stark AR glasses and it felt like science fiction becoming a reality”；nathie 2128236094554550486 “So are you buying the new Pico Space Pro?”。media-kol lastBuildDate 更新为 Sat, 02 Jan 2027 00:14:43 GMT。
+- 不收（回复别人）：Dilmerv 回复 2139104399003934768（回复 @JackBohmArt）；Dilmerv 回复 2139096857574097327（回复 @terenzeyuen）；Dilmerv 回复 2139089733548724400（回复 @felix_trz）；nathie 回复 2139084566501511420（回复 @AlexStLouis10）；Dilmerv 回复 2139071919085466101（回复 @felix_trz）；getVITURE 自回复 2139059495422861389 已合成进原创，不单列；SadlyItsBradley 回复 2139054558169190770（回复 @MeganPhukks）；SadlyItsBradley 回复 2139052675488473476（回复 @MeganPhukks）；nathie 回复 2139044409014698456（回复 @jzarkcn_sg）。无纯转发，无引用帖。水位之后的 3 条更旧帖是上一轮已记录的：Dilmerv 回复 2139023980996734988；RokidGlobal 原创 2138908096541987241；VRChat 回复 2138908003277619485。
+- 已发出且仍保留的条目正文未改。
+- 上一有变更档：2027-01-02 00:00 BJT official +1（359198e）。
 
 ## 本轮：2027-01-02 00:00 BJT
 
